@@ -121,11 +121,11 @@ authored:
       draft; comparative positions accurately sourced; not a neutral theological conclusion
     terminology: v2 instrument READY_FOR_HUMAN_MATCHING_REVIEW (Decision 0018), not run; no term adopted
     empirical: designed public experiment packets not run / open; one separately classified historical
-      internal synthetic AR8R pilot is negative at its tested evidential class and supplies no external
+      internal synthetic Restoration-Programme pilot is negative at its tested evidential class and supplies no external
       framework-validation credit
     pdfs: reproducibly built and visually inspected draft artifacts
     legal_publication: open on license, identity, peer review, and external submission
-  ar8r_v11_task7:
+  restoration-programme_v11_task7:
     status: RECONCILIATION_EXPANDED_VALIDATION_AND_INDEPENDENT_REVIEW_REQUIRED
     exact_deferred_source_files: 24
     exact_deferred_source_bytes: 84163
@@ -140,7 +140,7 @@ authored:
     integrated_champion: NO_INTEGRATED_CHAMPION
     meniscus: MENISCUS_NOT_REACHED
     natural_closure: NATURAL_CLOSURE_NOT_REACHED
-  ar8r_v11_task7a:
+  restoration-programme_v11_task7a:
     status: OWNER_PROGRAM_CHARTER_RECORDED_VALIDATION_AND_REREVIEW_REQUIRED
     charter_sha256: f4245d44e79e50c9fbef9173ee22e50795a08b02c027059d4abbae2aef15a0c8
     charter_bytes: 76682
@@ -238,11 +238,11 @@ derived:
   validator_scripts:
   - audit_terminology_matching.py
   - derive_reqpath.py
-  - validate_ar8r_codex_corpus_synthesis_v14.py
-  - validate_ar8r_external_challenges.py
-  - validate_ar8r_reconciliation.py
-  - validate_ar8r_recovery.py
-  - validate_ar8r_six_lane_v14_intake.py
+  - validate_restoration-programme_codex_corpus_synthesis_v14.py
+  - validate_restoration-programme_external_challenges.py
+  - validate_restoration-programme_reconciliation.py
+  - validate_restoration-programme_recovery.py
+  - validate_restoration-programme_six_lane_v14_intake.py
   - validate_argument_map.py
   - validate_arxiv_source_package.py
   - validate_candidate_provenance.py

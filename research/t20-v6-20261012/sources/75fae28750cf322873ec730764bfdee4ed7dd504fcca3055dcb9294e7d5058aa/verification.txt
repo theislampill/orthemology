@@ -1,1 +1,0 @@
-PASS: six independent discriminator groups (exact SymPy).

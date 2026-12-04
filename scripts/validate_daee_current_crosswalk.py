@@ -93,8 +93,8 @@ def main():
         check("file adjudication %s uses a valid disposition" % fa.get("file"),
               fa.get("disposition") in DISPO, repr(fa.get("disposition")))
 
-    # the boundary + adjudication docs exist
-    for rel in [APP + "/CURRENT-RUNTIME-BOUNDARY.md", "docs/project-closure/r7d/DAEE-CURRENT-DELTA-ADJUDICATION.md"]:
+    # the boundary + archive-provenance docs exist
+    for rel in [APP + "/CURRENT-RUNTIME-BOUNDARY.md", "docs/ARCHIVE-PROVENANCE.md"]:
         check("%s exists" % rel, os.path.exists(os.path.join(ROOT, rel)))
 
     print("TOTAL: %d failures" % len(FAILS))

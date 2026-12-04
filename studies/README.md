@@ -1,0 +1,23 @@
+# Consolidated Studies
+
+This directory contains the consolidated Orthemology research corpus—**44 directly readable, subject-organized scholarly chapters** (every chapter `≤ 350 KB`) synthesizing the programme's accumulated mathematics, foundations, epistemology, formal logic, and restoration research.
+
+> **Status:** Research-stage drafts (not peer reviewed; not empirically validated). Individual chapters preserve exact assumptions, proof scopes, negative results, and adoption boundaries. Raw pre-consolidation files (`16,103` files) remain permanently recoverable in Git history; see [docs/CONSOLIDATION-PROOF.md](../docs/CONSOLIDATION-PROOF.md).
+
+## Subject Areas
+
+| Area | Index | Chapters | What it covers |
+|---|---|---:|---|
+| **Mathematics** | [studies/mathematics/](mathematics/README.md) | 19 | Information retained by inquiry, Fisher & Bregman geometry, certificate selection, fixed-codebook bounds, collective inquiry & strategic coordination, compiled controllers, tensor moments, common repair, measure/computability/finite warrant, and physical continuation. |
+| **Foundations** | [studies/foundations/](foundations/README.md) | 8 | Received actuality, productive adequacy, original source unity, explanatory limits, self-knowledge, practical conformance, objective normativity, proper function, rival comparisons, and classical philosophical sources. |
+| **Epistemology** | [studies/epistemology/](epistemology/README.md) | 3 | Recognition, warrant, defeat, restoration, source context, reacquisition, bounded handoff, epistemic tuples, and canonical DAEE formalism. |
+| **Logic** | [studies/logic/](logic/README.md) | 4 | Impredicative encodings, PER semantics, representation fidelity, intensional identity boundaries, finite certification, effective observations, and formal proof audits (paired with [formal/](../formal/README.md)). |
+| **Restoration & Audit Methodology** | [studies/restoration/](restoration/README.md) | 10 | Root authentication factorization, coinductive collapse, matched intervention burdens, blind restoration, hidden matching thresholds, bounded negative synthetic pilot, compositional interface proposals, fibre factorization, specification warrant, and adversarial audit methodology. |
+
+## Core Framework & Companion Works
+- **Main exposition:** [manuscript/orthemma-ortheme-systems-revised-draft.md](../manuscript/orthemma-ortheme-systems-revised-draft.md)
+- **Formal core & lineages:** [theory/orthemic-core-formalization.md](../theory/orthemic-core-formalization.md)
+- **Firewalled metaphysical/theological companions:** [companion/README.md](../companion/README.md)
+- **Lean 4 projects & formal archives:** [formal/README.md](../formal/README.md)
+- **Scientific registries & indices:** [docs/registries/README.md](../docs/registries/README.md)
+- **Reader guides:** [docs/reader/RESEARCH-ATLAS.md](../docs/reader/RESEARCH-ATLAS.md) · [PAPER-CATALOGUE.md](../docs/reader/PAPER-CATALOGUE.md)

@@ -1,0 +1,1239 @@
+# Temporal Learning, Model Transfer, and Hidden Standards
+
+> **Status:** Research-stage consolidated study (not peer reviewed; not empirically validated). Individual theorems, proofs, and philosophical arguments retain their stated assumptions and scope. See [ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for raw historical source packets.
+
+[Studies Index](../README.md) · [Section Index](README.md) · ← Previous: [Collective Inquiry & Strategic Games](collective-inquiry-and-strategic-games.md) · Next: [Recursive Restoration & Compiled Controllers](recursive-restoration-and-revealing-learning.md) →
+
+*Part 2 of Collective Inquiry: progress guarantees, dependent repeated responses, public-warrant transfers, finite-memory learning, and switching innovations.*
+
+---
+
+## 7. Temporal learning, coordinated restoration and model transfer
+
+### 7.1 A mixed equilibrium need not restore a target
+
+Suppose a finite joint response set *S* carries a fixed law μ, sampled independently at each time, and let $`T\subseteq S`$ be a separately supplied target.
+
+**Theorem 14 — Repeated independent deployment.**
+
+```math
+\Pr(\text{eventually always in }T)=1
+\quad\Longleftrightarrow\quad \mu(T)=1.
+```
+
+If $`\mu(T)<1`$, eventual target persistence has probability zero. [5, §7][r5]
+
+**Proof.** A target-supported law remains in the target at every time with probability one. Otherwise the bad probability is some $`p>0`$. For any fixed time *N*, the probability of no bad draw in the next *m* steps is $`(1-p)^m\to0`$. The probability of no bad draw after *N* is zero. Eventual persistence is the countable union of these null events over *N*. ∎
+
+In the two-player agreement game, both players independently mixing $`(1/2,1/2)`$ is Nash. Repeated independent deployment mismatches with probability 1/2 each round and infinitely often almost surely. A shared fair bit choosing (0,0) or (1,1) has the same individual marginals and always agrees. It is a different joint law. Neither mechanism's agreement alone establishes truth, cognitive implementation or the authority of the common signal.
+
+### 7.2 What does guarantee progress?
+
+A separate temporal argument can establish entry and persistence. Suppose a licensed stochastic update process has a nonnegative integer rank *R*, an invariant target, no rank increase outside target, and conditional expected rank decrease at least $`\varepsilon>0`$ after every non-target history. Let τ be first target entry and $`R_0<\infty`$ the fixed initial rank. Then
+
+```math
+\mathbb E\tau\le R_0/\varepsilon,
+\qquad\Pr(\tau<\infty)=1.
+```
+
+**Proof.** Stop the rank at target entry. Conditional expected decrease at step *t* is at least $`\varepsilon\mathbf1\{\tau>t\}`$. Sum expectations through $`n-1`$ and use nonnegativity of the stopped rank:
+
+```math
+\varepsilon\sum_{t=0}^{n-1}\Pr(\tau>t)
+=\varepsilon\mathbb E\min(\tau,n)\le R_0.
+```
+
+Monotone convergence yields the expectation bound and excludes positive probability of infinite entry time. Target invariance supplies persistence. If every non-target transition instead decreases the integer rank strictly, the stronger sure bound $`\tau\le R_0`$ follows. ∎
+
+A geometric self-loop distinguishes the conclusions: it has positive expected progress and almost-sure entry but admits an infinite sequence of idle outcomes. An arbitrary controller switch can also reset a rank. The common progress certificate and its history-relative premises are additional scientific obligations, not consequences of the equilibrium label. [5, §7][r5]
+
+The switching probe supplies a constructive finite repair to that warning. Mode A sends b0→b1→g and mode B sends b1→b0→g, with g absorbing in both. Their ranks on (b0,b1,g) are respectively (2,1,0) and (1,2,0). Each fixed mode reaches g, but choosing A at b0 and B at b1 cycles forever. Retain the current mode and permit a change to mode j only when r_j(s)≤r_current(s) at the current plant state. The current mode always remains permitted, and the chosen plant step then satisfies r_current(s)≥1+r_j(s′) whenever s≠g. Thus the augmented rank strictly decreases until g. The guard blocks exactly the two rank-raising changes A-to-B at b1 and B-to-A at b0. This is one mode choice per plant step, with no silent fairness or Zeno assumption. The source’s uniform edge probabilities only expose the supported transitions to its imported classifier; the direct rank argument concerns all permitted switches, not a favorable randomized schedule. The classifier was not received or run here. [QM-127](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/13e4643d301cf5d8475f453d154d6124b3625d56647cbf140a156b4d0d5a0295/probe_switching.py#L7-L41)
+
+For deterministic finite dynamics, a related result identifies the evaluation that progress tracks. Let *X* be a nonempty finite set, $`G:X\to X`$ a transition and $`W:X\to\mathbb R`$ an independently supplied evaluation. Put $`M=\arg\max W`$. If $`W(Gx)>W(x)`$ outside *M* and $`G(M)\subseteq M`$, every trajectory enters *M* within $`|X\setminus M|`$ transitions and remains there. A pre-entry trajectory cannot repeat a state because *W* strictly rises; there are only that many nonmaximum states. If maxima are additionally fixed pointwise, then $`\mathrm{Fix}(G)=M`$. [6, §4][r6]
+
+Equality of fixed points and maxima alone is weaker. Take $`X=\{0,1,2\}`$, $`W=(1,0,0)`$ and $`G(0)=0,G(1)=2,G(2)=1`$. Its only fixed point is its unique maximum, but the other states cycle forever. Weak ascent permits a nonmaximal fixed point; dropping target closure permits later exit; dropping pointwise fixation can leave a cycle entirely inside the maximizing set. Distinguishing these conditions preserves the difference between convergence of states and satisfaction of a target.
+
+Finally, a finite ordinal-potential game has no infinite strict-improvement path: each unilateral improvement strictly raises one common potential on a finite set. This is the classical finite-improvement property. It does not cover idle transitions, changing games or disturbances without further hypotheses. [15, Lemma 2.3][potential]
+
+### 7.3 The exact cost of incompatible response marginals
+
+The independent-deployment example leaves a constructive question: when can a coordinator retain the agents' specified marginal responses while making their joint response appropriate? Fix finite nonempty response sets A,B, probability laws μ,ν, and a supplied target relation $`R\subseteq A\times B`$. A coupling is a nonnegative joint table κ with those two complete marginals. This section initially permits every pair in $`A\times B`$; hard exclusions are an additional constraint. For $`U\subseteq A`$, let
+
+```math
+R[U]=\{b\in B:\text{some }a\in U\text{ satisfies }(a,b)\in R\},
+\qquad
+\delta(\mu,\nu,R)=
+\max_{U\subseteq A}\bigl(\mu(U)-\nu(R[U])\bigr).
+```
+
+The empty subset gives $`\delta\ge0`$, and $`\delta\le1`$. Zero-probability atoms are allowed in this mathematical statement. [17, §1][r13]
+
+**Theorem (sharp marginal obstruction).** The minimum target-violation probability over all couplings is exactly $`\delta(\mu,\nu,R)`$. In particular, a coupling supported on *R* exists if and only if
+
+```math
+\mu(U)\le\nu(R[U])
+\quad\text{for every }U\subseteq A.
+```
+
+**Proof.** Under any coupling, mass starting in *U* can stay within the relation only by arriving in $`R[U]`$. That arrival region has total capacity $`\nu(R[U])`$, so at least $`\mu(U)-\nu(R[U])`$ of the mass must violate the relation. Maximizing over *U* proves the lower bound.
+
+For attainment, form a finite transportation network. A source supplies row *a* with capacity $`\mu(a)`$, a column *b* drains to the sink with capacity $`\nu(b)`$, and every pair in *R* has a row-to-column edge of capacity 2. A cut of capacity at most one exists. Thus a minimum cut cannot cross a relation edge. If *U* is its source-side row set, its source-side column set must contain $`R[U]`$; among these choices, taking exactly $`R[U]`$ minimizes the cut. Its capacity is
+
+```math
+\sum_{a\notin U}\mu(a)+\sum_{b\in R[U]}\nu(b)
+=1-\mu(U)+\nu(R[U]).
+```
+
+The max-flow/min-cut theorem therefore supplies an *R*-supported subcoupling of mass $`1-\delta`$. [22][flow] Its residual row masses *r*<sub>*a*</sub> and column masses *s*<sub>*b*</sub> are nonnegative and each total δ. If $`\delta=0`$, the subcoupling is already complete. Otherwise add the table $`r_as_b/\delta`$. A positive residual row and positive residual column cannot be related: adding the smaller residual along that relation edge would augment the maximum flow. The added mass therefore lies entirely outside *R*, and its total is exactly δ. Both full marginals are restored. ∎
+
+For binary agreement, $`R=\{(0,0),(1,1)\}`$, the deficit is $`|\mu(0)-\nu(0)|`$. Marginals $`(4/5,1/5)`$ and $`(1/5,4/5)`$ force disagreement probability 3/5. The joint table with masses $`1/5,3/5,0,1/5`$ in the order 00,01,10,11 attains it. Equal fair marginals have zero deficit, even though independent sampling disagrees with probability 1/2. The marginals do not determine the deployed coupling.
+
+The retained effect-calculus control makes the same distinction with raw terms. Its fair expression outputs I and SKK with mass1/2 each. Their independent marginal product gives the raw-unrelated pair mass1/4, whereas the shared coupling gives that pair zero mass. This cross-run relational coupling does not force repeated syntax within one run to share a sample: applying two copies of the expression produces the mixed application with mass1/4. Zero/full weights, the nonreduced weight2/4 and colliding branches are separate exact source controls. They are import-relative proof text, not a new execution or a soundness theorem for every effect implementation. [B141-100](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/13f390fdabb6bfea8bc91a3fedb9320c14b7e4817335759bfba3d5240bfc289e/IndependentEffectControls-attempt1.lean)
+
+#### Licenses and incentives restrict the available couplings
+
+If only pairs in a set $`L\subseteq A\times B`$ are licensed, the admissible joint law must be supported on *L*. The unrestricted deficit remains a lower bound but need not be attainable. With fair binary marginals and target $`R=\{(0,0)\}`$, the unrestricted optimum is 1/2. If (1,1) is forbidden, the marginal equations force both diagonal masses to zero. The only licensed law gives each off-diagonal pair mass 1/2, and its target violation is one. An unavailable completion cannot be repaired by interpreting a probability constraint as permission.
+
+Incentive compatibility is a further condition when the response loci are strategic players. For scalar payoffs u<sub>1</sub>,u<sub>2</sub>, a common recommendation law is a correlated equilibrium when obeying a received recommendation is at least as profitable as switching it. The first player's inequalities are
+
+```math
+\sum_{b\in B}\kappa(a,b)
+\bigl(u_1(a,b)-u_1(a',b)\bigr)\ge0
+\quad(a,a'\in A),
+```
+
+with the corresponding column inequalities for the second player. These are the unconditional form of recommendation-conditional comparisons; a recommendation of zero mass creates no additional obligation. Correlated equilibrium belongs to established game theory. [23][aumann] The information contract here gives each player its own recommendation and the declared game. Additional current private signals, sequential observation of other actions or a richer deviation menu require the appropriate conditional incentive constraints. These inequalities do not automatically cover that enlarged game. [17, §4][r13] [21, §C2][r17]
+
+In matching pennies, let player 1 receive one for agreement and player 2 one for disagreement. A fair diagonal coupling implements agreement perfectly but gives player 2 a profitable deviation from each recommendation. With fixed fair marginals, write the four masses as $`t,1/2-t,1/2-t,t`$. Player 1's obedience requires $`t\ge1/4`$; player 2's requires $`t\le1/4`$. Hence the only compliant joint law is uniform and its agreement-target violation is 1/2. If both players instead receive one for agreement, the diagonal law is an equilibrium. Feasibility of correlation does not determine its incentive properties.
+
+For general binary marginals $`p=\mu(0)`$ and $`q=\nu(0)`$, every coupling is
+
+```math
+\kappa=
+\begin{pmatrix}
+t&p-t\\
+q-t&1-p-q+t
+\end{pmatrix},
+\qquad
+\max(0,p+q-1)\le t\le\min(p,q).
+```
+
+Each hard exclusion forces a cell to zero, and each recommendation inequality gives a linear bound on *t*. Their intersection is a closed interval or is empty. Target-violation mass is affine in *t*, so an endpoint minimizes it whenever the interval is nonempty. Requiring the inequalities under every member of a declared finite collection of payoff standards gives an exact robust version. Averaging standards instead requires its own justified probability interpretation. Neither calculation establishes the authority of the supplied standards.
+
+More generally, let $`\mathcal C`$ be the nonempty compact polytope of couplings satisfying the supplied marginals, licenses and incentive inequalities. Then
+
+```math
+\delta^*=\min_{\kappa\in\mathcal C}\kappa(R^c)
+```
+
+exists and satisfies $`\delta\le\delta^*`$. An empty feasible polytope means that the response contract is not implementable; it is not assigned an artificial infinite violation probability. A selected joint table still needs a realizable sampler and the channels through which recommendations or coordinated actions are implemented.
+
+Pairwise compatibility also falls short of global compatibility. For three binary loci with fair marginals, each pair has a perfectly anticorrelated coupling. No triple can make all three pairs different, since three binary values cannot be pairwise distinct. Every pairwise marginal test passes while the proposed global target is empty. Multiway coordination needs an actual joint law. A shared random source can supply correlation but does not multiply independent evidence or create new permission to coordinate. [17, §5][r13]
+
+### 7.4 Restoration under dependent repeated responses
+
+The stationary independent case in Theorem 14 has an exact extension to history-dependent responses. Let $`(\mathcal F_t)_{t\ge0}`$ be a filtration containing the decision history before the next response. At time *t*, the target *R*<sub>*t*</sub>, response marginals μ<sub>t</sub>,ν<sub>t</sub> and any admissible coupling polytope are measurable with respect to $`\mathcal F_t`$. The realized response pair is recorded by $`\mathcal F_{t+1}`$. In particular,
+
+```math
+V_t=\{(A_t,B_t)\notin R_t\}\in\mathcal F_{t+1},
+\qquad
+p_t=\Pr(V_t\mid\mathcal F_t).
+```
+
+The next pair must have the specified marginals **conditional on this decision history**. Unconditional one-time marginal statements are insufficient. Under this contract $`p_t\ge\delta_t=\delta(\mu_t,\nu_t,R_t)`$, or $`p_t\ge\delta_t^*`$ for the constrained problem. No independence across time is assumed. [17, §2][r13]
+
+**Theorem (adapted-event restoration threshold).** Almost surely,
+
+```math
+\{V_t\text{ occurs only finitely often}\}
+=
+\left\{\sum_{t=0}^{\infty}p_t\lt{}\infty\right\}.
+```
+
+On paths where the compensator diverges, the accumulated violation count is asymptotic to that compensator. This is Lévy's conditional Borel–Cantelli theorem, with the adaptation premise made explicit. [24, Theorem 11][conditional-bc]
+
+**Proof.** Put $`C_n=\sum_{t<n}\mathbf1_{V_t}`$ and $`H_n=\sum_{t<n}p_t`$. The differences $`D_{t+1}=\mathbf1_{V_t}-p_t`$ have conditional mean zero. Since $`H_{t+1}=H_t+p_t`$ is already $`\mathcal F_t`$-measurable,
+
+```math
+Z_n=\sum_{t\lt{}n}\frac{D_{t+1}}{1+H_{t+1}}
+```
+
+is a square-integrable martingale. Its conditional increment variance is at most $`p_t/(1+H_{t+1})^2`$. The decreasing function $`(1+x)^{-2}`$ gives the pathwise bound
+
+```math
+\sum_{t\lt{}n}\frac{p_t}{(1+H_{t+1})^2}
+\le\sum_{t\lt{}n}\int_{H_t}^{H_{t+1}}\frac{dx}{(1+x)^2}
+\le1.
+```
+
+Thus $`\sup_n\mathbb E Z_n^2\le1`$, and the square-integrable martingale convergence theorem gives convergence of *Z*<sub>*n*</sub> almost surely. Fix a path on that convergence event and write $`b_t=1+H_{t+1}`$, a positive nondecreasing sequence.
+
+If $`H_\infty=\infty`$, summation by parts, or equivalently Kronecker's lemma applied to the convergent series $`\sum D_{t+1}/b_t`$, gives
+
+```math
+\frac{C_n-H_n}{1+H_n}\longrightarrow0,
+\qquad
+\frac{C_n}{H_n}\longrightarrow1.
+```
+
+For completeness, this summation argument separates finitely many initial terms from a tail whose partial sums have magnitude at most an arbitrary ε. The weighted tail, divided by its final nondecreasing weight, has magnitude at most $`2\varepsilon`$; the initial contribution tends to zero.
+
+If $`H_\infty<\infty`$, the weights *b*<sub>*t*</sub> are bounded and their total variation is finite. The same summation-by-parts identity now shows that $`\sum D_{t+1}`$ converges: the convergent partial sums of $`D_{t+1}/b_t`$ are multiplied by bounded endpoint weights, and the remaining series is bounded by their supremum times the total variation of *b*<sub>*t*</sub>. Therefore $`C_n=H_n+\sum_{t<n}D_{t+1}`$ has a finite limit. A nondecreasing integer-valued count with a finite limit can increase only finitely often. These two cases establish the event equality. ∎
+
+In particular, a nonsummable deficit forces infinitely many target violations on the event $`\sum_t\delta_t=\infty`$. A fixed positive deficit is sufficient but unnecessary: $`\delta_t=1/(t+2)`$ also has a divergent sum. Conversely, an implementation with summable actual conditional violation probabilities eventually remains in the target almost surely.
+
+For a deterministic schedule of marginals and targets, with every pair available and every selected finite coupling implementable, an eventually-target implementation exists **if and only if** $`\sum_t\delta_t<\infty`$. Necessity follows from the pointwise lower bound. For sufficiency, select a minimizing coupling at each time; its conditional violation probability is exactly δ<sub>t</sub>. The same equivalence holds with $`\delta_t^*`$ for deterministic nonempty licensed or incentive-constrained polytopes. The statement is about the specified schedule and sampler, not existence of a finite-memory realization. In an endogenous context, the current coupling can alter future marginals, polytopes and deficits. Minimizing today's violation does not prove dynamic optimality.
+
+Two elementary schedules make the boundary explicit. Let the first response equal 0 with probability δ<sub>t</sub> and the second always equal 1; the target is agreement. The conditional violation probability is necessarily δ<sub>t</sub>. With $`\delta_t=1/(t+2)^2`$, violations are finite almost surely, and
+
+```math
+\Pr(\text{some violation at or after }N)
+\le\sum_{t=N}^{\infty}\frac1{(t+2)^2}
+\le\frac1{N+1}.
+```
+
+Every fixed late time still has a positive violation probability, so there is no deterministic last-violation horizon. With $`\delta_t=1/(t+2)`$, the probability of no violation in a block starting at *N* with length *m* is
+
+```math
+\prod_{t=N}^{N+m-1}\left(1-\frac1{t+2}\right)
+=\frac{N+1}{N+m+1}.
+```
+
+The product follows by conditional multiplication because the conditional hazards have the stated deterministic values. Its limit is zero, and violations recur infinitely often. Both deficits are positive and tend to zero; their summability separates the conclusions.
+
+#### Public certification and physical restoration are different events
+
+The filtration condition is essential. Suppose one unobserved bit *Z* is fixed forever and is bad with probability 1/2. Under a public filtration with no information about it, its conditional bad probability is always 1/2. Yet infinitely many actual bad occurrences have probability 1/2, not one. The repeated physical events are not measurable in the next public sigma-algebra, so the theorem does not apply there. Revealing *Z* creates an adapted filtration but changes its conditional probabilities to zero or one. One cannot combine the enlarged filtration with the old half-probabilities. [17, §3][r13]
+
+A finite plant also separates physical persistence from a demanding public certificate. Let the target states be $`\{0,2\}`$, start at 2, and give all states the same observation. State 0 remains at 0; state 1 moves to 0; state 2 stays at 2 with probability 1/2 and moves to each of 0 and 1 with probability 1/4. Every supported path has at most one bad visit, because its only bad state is 1 and that state immediately enters the absorbing good state. Physical eventual persistence is therefore sure, even on zero-probability supported infinite paths.
+
+After one step the public support belief is $`\{0,1,2\}`$, and it remains that set forever. A certificate demanding that the next entire support belief lie inside the target consequently rejects the sole response at every time. Its certified target relation is empty and has Hall deficit one. This is correct evidence that the chosen public certificate is never met. It is not evidence that physical restoration is impossible. The actual bad-state probability at time $`t\ge1`$ is $`2^{-(t-1)}/4`$.
+
+The same distinction applies when a previously proved finite-memory safety certificate permits only actions whose every observation successor stays in its certified winning region. A realizable joint law supported on those permitted actions preserves that certificate. Positive deficit obstructs the particular prescribed-marginal certificate implementation; it does not refute another bound, another winning policy, or actual target persistence. Establishing public knowledge of restoration is a stronger task than establishing restoration itself.
+### 7.5 Transferring a restorative controller without a hidden-state oracle
+
+A controller that succeeds in one stochastic model need not remain valid after its observations, action interface or disturbance law change. Preserving the list of possible transitions is insufficient for an almost-sure claim. Even exact transition couplings are insufficient if their proposed action translator consults hidden information. The following finite-model contract separates the probability proof, the information available to the implemented controller, and the destination's independent authorization. It consolidates the exact transfer result and its later private/public-memory refinement. [18, §§2–6][r14] [19, §1][r15]
+
+#### Models, policies and information
+
+Let the source have finite hidden state set *X*, finite actions *A*, observation map $`o_A:X\to O_A`$, initial law μ<sub>A</sub>, and finite nonempty disturbance menus $`D_A(x,a)`$. A disturbance *d* selects a full transition distribution $`P_A^d(\,\cdot\mid x,a)`$. Define a destination with Y,B,o<sub>B</sub>,μ<sub>B</sub>,D<sub>B</sub>,P<sub>B</sub> in the same way. Each law includes every outcome, favorable or otherwise. Stochastic observations can be represented by adding the emitted observation to the plant state, provided the **joint** transition law is retained. This representation does not turn observations sharing one provenance root into independent copies.
+
+A source behavioral policy σ assigns a distribution on the next action to every finite source observation/action history. It may use the entire history. Its current action is sampled freshly after that history is fixed; it does not expose future action coins stored in advance. After the current action, the source adversary can use the complete source state/action history and choose a randomized member of the current disturbance menu. A guarantee against this full-history adversary class is a premise of the transfer theorem.
+
+The destination interface has a finite controller-available mode set *Q* and a projection $`\pi:Q\to P`$ onto its public mode. It specifies:
+
+| Interface component | Information used |
+|---|---|
+| Initial mode $`q_0(o)`$ | Initial destination observation. |
+| Reconstructed source observation $`\eta(q,o)`$ | Controller mode and current destination observation. |
+| Admitted source-action menu $`M(q,o)\subseteq A`$ | The same controller information. |
+| Executed action $`b=\tau(q,o,a)`$ | Controller mode, observation and its sampled virtual source action. |
+| Next controller mode $`q'=u(q,o,a,b,o')`$ | Available controller information and the new observation. |
+| Destination warrant $`J_B(\pi(q),o,b)`$ | The declared public mode, observation and actual destination action. |
+
+The word “public” carries a mathematical obligation. There must be a function *v* such that, on every used update,
+
+```math
+\pi\bigl(u(q,o,a,b,o')\bigr)
+=v\bigl(\pi(q),o,b,o'\bigr).
+```
+
+Thus the public projection is reconstructible from the actual destination trace. Several virtual actions can translate to the same executed action; the controller may remember which one it sampled, but an external observer need not know it. If the entire mode is declared public, π is the identity and the update cannot distinguish private virtual actions hidden by the same public trace. Publicly logging those actions would change the observation contract.
+
+The source policy must put all its probability on $`M(q,o)`$ at every reachable interface history. This includes the histories under all permitted disturbances, not just the successful sampled examples. It is a policy-conformance premise, separate from verification of the finite plant tables.
+
+The fibre criterion in Proposition 3 applies equally to action kernels: an implementation depending only on information $`I(h)`$ realizes a prescribed kernel $`K(h)`$ exactly when *K* is constant on every fibre of *I*. A local hidden-state witness saying that **some** matching action exists for each hidden pair does not ensure a single available-information rule. Reconstructing the full source observation is a convenient sufficient condition here. A coarser reconstruction can suffice for a particular policy, but only after its action and memory updates are proved to factor through that coarser history.
+
+#### A full probabilistic certificate
+
+Supply a relation $`R\subseteq X\times Y\times Q`$. At every $`(x,y,q)\in R`$, with $`o=o_B(y)`$, require all of the following.
+
+1. **Information:** $`\eta(q,o)=o_A(x)`$.
+2. **Meaning and authority:** destination badness implies source badness; source safety implies destination safety. For every $`a\in M(q,o)`$, the source action is eligible at *x*, its translation *b* is eligible at *y*, and the supplied public warrant $`J_B(\pi(q),o,b)`$ holds. Any additional task-readout preservation is another explicit relation, not an inference from the safe/bad labels.
+3. **Every destination disturbance has a full match:** for every $`a\in M(q,o)`$ and $`d_B\in D_B(y,b)`$, there are $`d_A\in D_A(x,a)`$ and a coupling $`\kappa_{x,y,q,a,d_B}`$ satisfying
+
+```math
+\begin{aligned}
+\sum_{y'}\kappa(x',y')&=P_A^{d_A}(x'\mid x,a),\\
+\sum_{x'}\kappa(x',y')&=P_B^{d_B}(y'\mid y,b),\\
+\kappa(x',y')>0
+&\ \Longrightarrow
+\bigl(x',y',u(q,o,a,b,o_B(y'))\bigr)\in R.
+\end{aligned}
+```
+
+4. **Complete initial laws match:** a coupling κ<sub>0</sub> has marginals μ<sub>A</sub>,μ<sub>B</sub> and positive mass only on pairs with $`(x,y,q_0(o_B(y)))\in R`$.
+
+The existential source disturbance and coupling can depend on the related hidden triple and the selected destination disturbance. The implemented translator and mode update cannot inspect that hidden proof data. A populated source memory, learned history or migration memento also needs an initial-law/interface match; matching the current plant output alone does not authorize discarding it.
+
+For rational finite tables, the matching problem for a fixed candidate source disturbance is exact transportation feasibility. The retained implementation searches over individual source disturbance kernels. Allowing a convex mixture of such kernels could give a weaker sufficient certificate against the randomized source adversary, but that additional search is not supplied by the checker. Neither successful transport nor its numerical feasibility certifies the truth or authority of the input labels.
+
+#### The implemented controller and the path-law proof
+
+Initialize $`q=q_0(o_B(y_0))`$ and the virtual source history with $`\eta(q,o_B(y_0))`$ and the explicitly matched initial source memory. At each step sample *a* from σ on that virtual history, execute $`b=\tau(q,o,a)`$, retain the virtual action *a*, receive o′, update q′, and append $`a,\eta(q',o')`$ to the virtual history. The implementation never observes or samples the proof's hidden source state.
+
+**Theorem (exact restorative transfer).** Under the certificate, public-projection and policy-conformance premises, suppose the source policy has only finitely many bad visits almost surely against every permitted randomized full-source-history adversary. Then the implemented destination policy has only finitely many bad visits almost surely against every destination adversary. Source sure safety also transfers under the safety implication. Destination eligibility and public warrant are separately supplied at every reachable interface state.
+
+Here “only finitely many bad visits” is a temporal property of the actual path. It does not assert a publicly recognized entry into an invariant core or a deterministic bound on the last bad time.
+
+**Proof.** First suppose each plant has a single disturbance kernel for each state/action pair. Build a joint process from κ<sub>0</sub>. At each related triple and joint finite past, draw *a* from the source policy, translate it, and draw (x′,y′) from the full coupling. The relation's observation identity proves inductively that the source observation/action history is exactly the destination controller's virtual history. Thus the action kernel in the construction is the actual implemented kernel on both sides; it is not secretly conditioned on hidden *x* or later success.
+
+The probability of a finite joint cylinder is the product of the initial mass, its successive policy probabilities and its coupling probabilities. All factors are nonnegative, and summing one-step extensions gives back the cylinder's mass. Summing each transition over y′ gives the complete source kernel. Because the action probability depends only on the source observation/action history, summing all destination histories leaves exactly the source controlled finite-history law. Summing instead over x′ gives the complete destination kernel. The controller mode and virtual action history are retained on the destination side, so this second marginal is the actual implemented destination law. No unfavorable branch is removed or renormalized.
+
+These consistent finite-cylinder laws define a probability measure on infinite joint histories. All recorded states, actions and interface modes range over finite alphabets; unbounded behavioral memory is represented by finite histories rather than an additional arbitrary memory alphabet. To see the measure-extension condition directly, every finite union of cylinders is closed in the compact product of these finite discrete alphabets. A decreasing sequence of nonempty such sets has nonempty intersection. Consequently a decreasing sequence with empty intersection eventually has zero cylinder-algebra mass, supplying continuity at the empty set and the standard extension to the generated sigma-algebra. Cylinders determine that extension uniquely.
+
+The relation holds initially and is preserved by every positive joint transition. A countable intersection therefore makes it hold at every time with probability one. On that event, every destination bad visit is a source bad visit, and
+
+```math
+\Pr_B(\text{bad infinitely often})
+\le
+\Pr_A(\text{bad infinitely often}).
+```
+
+The right side is zero by hypothesis.
+
+Now fix an arbitrary nonanticipating destination adversary, allowing it to see the full destination state history and the controller's past/current virtual actions and available memory. In the joint construction it chooses *d*<sub>*B*</sub> first; the certificate then supplies *d*<sub>*A*</sub> and the coupling. The destination marginal is still exactly the selected adversary's process.
+
+The chosen source disturbance can depend on the latent destination history. Condition on a positive-probability finite source state/action history *h* and its already sampled current action *a*. Let $`\lambda_d(h,a)`$ be the conditional probability that the construction selected disturbance *d*. Then
+
+```math
+\Pr(X_{t+1}=x'\mid h,a)
+=\sum_{d\in D_A(x_t,a)}
+\lambda_d(h,a)P_A^d(x'\mid x_t,a).
+```
+
+This is an allowed randomized full-source-history adversary. At each finite time the conditioning is a ratio over finite sets; zero-probability histories can be assigned arbitrary legal choices. It does not condition on any future event. The source action kernel remains σ, since it was drawn freshly from the source observation/action history before either disturbance was selected. The source marginal is therefore a law covered by the robust source hypothesis, so the same event inclusion proves restoration.
+
+For sure safety, a supported unsafe destination finite history would have positive probability under some legal disturbance choices. The exact joint lift would contain a supported source finite history ending in a related unsafe destination state. The safety implication forces that source state to be unsafe, contradicting source sure safety. The same lifting argument places every reachable destination history under the certificate's eligibility and warrant clauses. Their truth is an assumption supplied to the certificate, not established by the probabilistic argument. ∎
+
+The randomized source-adversary class is necessary for this proof. If that adversary were restricted to public observations rather than full source histories, the induced conditional mixture might use information unavailable to it. A transfer theorem for that narrower adversary class needs an additional compatibility argument. It cannot inherit this conclusion by changing the word “adversary.”
+
+#### Why support, information and authority remain separate
+
+Several finite counterexamples isolate the independent hypotheses. [18, §6][r14]
+
+* **A support simulation can lose all restoration probability.** Let source bad state *b* stay at *b* or enter an absorbing good state *g*, each with probability 1/2. Let destination bad state *B* remain there forever, with a separate absorbing good state *G*. The relation pairs *b* with *B* and *g* with *G*. Every destination edge has a source support match, and badness reflects. The source restores almost surely; the destination fails surely. A relation-supported full coupling at (b,B) is impossible because half the source mass must go to *g* while all destination mass goes to *B*. Conditioning on the source self-loop would erase half the law at each step.
+* **Matching actions can require unavailable information.** A fixed fair hidden bit *h* is visible to the source and invisible to the destination. Each round guesses 0 or 1, and the state is bad exactly when the guess differs from *h*. Physical transitions under identical guesses can be coupled exactly. The source always guesses *h*; a destination with the same observation under both bits has the same action-sequence law under either. The disjoint events “eventually all guesses are 0” and “eventually all guesses are 1” cannot both have probability one. A hidden-pair-dependent choice of the matching guess is an oracle, not an implementation.
+* **A coupling does not create destination permission.** In any valid finite certificate, deleting one required public warrant entry leaves the transition marginals untouched while invalidating the action's authority clause.
+* **One matched initial pair does not match two initial laws.** If a source begins with probability one at *b*, a destination law assigning half its mass to an unrelated *G* cannot be matched merely because (b,B) is a valid pair.
+* **A sufficient certificate need not exist whenever both systems restore.** One-action geometric-exit systems with exit probabilities 1/2 and 1/3 both restore almost surely, but their identity relation cannot couple their distinct one-step laws. A policy that never uses a source observation distinction can also transfer through a policy-specific coarsening even if full observation reconstruction fails.
+
+These counterexamples preserve a constructive result: with a verified information interface and full laws, transfer is possible. Rejection of this particular certificate is not a general impossibility theorem for all controllers, relations or information-preserving translations.
+
+#### Finite memory and the timing of randomization
+
+If the source policy has an *M*-state realization with fixed initial memory, deterministic updates from its observation/action history and fresh current-action draws, the destination construction needs at most $`|Q|M`$ memory states, apart from the convention for storing the current observation. A history-dependent policy that uses an unbounded counter remains unbounded. A supplied external clock is memory, not a free finite-state implementation.
+
+An arbitrary randomized-memory realization cannot be substituted under a changed memory-exposure contract. A finite prediction game shows why. Its plant has a prediction state *P*, locked-prediction states Q<sub>0</sub>,Q<sub>1</sub> and an absorbing good state *G*; all other states are bad. Observations distinguish P,Q,G but hide the subscript of *Q*<sub>*h*</sub>. A controller samples a fair private bit *r* before each prediction phase and waits. The disturbance then chooses *h* and moves to *Q*<sub>*h*</sub>. The controller responds *r*; a mismatch enters *G*, while a match returns to *P* and refreshes the private bit. No disturbance choice after the response can revise the locked prediction.
+
+For every nonanticipating full-plant/action-history adversary blind to the current bit, *r* is conditionally fair when the prediction is made. Failure through *n* rounds therefore has probability $`2^{-n}`$, and restoration is almost sure. An adversary allowed to inspect the pre-sampled bit instead chooses $`h=r`$ and keeps the system bad forever. Identical plant kernels and identity couplings do not fix that change of information.
+
+Sampling the bit freshly at *Q*<sub>*h*</sub>, after the prediction is locked, removes the exposed future randomness and restores the behavioral theorem's guarantee. The historical correction accordingly restricts the finite-memory product bound or requires a separate proof that the realization preserves the behavioral action kernel under the declared memory exposure. This counterexample concerns implementation equivalence; it does not refute the fresh-action transfer theorem. [21, §F1][r17]
+
+Probabilistic simulation, full transition liftings and controller refinement have established mathematical ancestry. Haesaert, Soudjani and Abate's exact relation includes both transition and initial-law liftings; its interface may depend on both model states. The observation-restricted construction above adds a specific sufficient information contract and independently supplied destination authority. Their approximate finite-horizon theorem includes an accumulating probability error; it does not by itself assert exact infinite-horizon persistence. [25, Definition 6 and Theorem 3][refinement]
+### 7.6 Composing transfers while keeping warrant public
+
+Passing a controller through two valid interfaces creates a further information question. Something publicly visible at the intermediate plant may become a privately remembered virtual action at the final plant. It cannot automatically remain part of the final public warrant. The private/public split in §7.5 makes this distinction explicit and supports exact composition. [19, §§2–4][r15]
+
+Consider a source *A* whose state $`x\in\{0,1\}`$ is observed and whose action *a* sets the next state to *a*. An intermediate plant *B* has state $`y\in\{0,1\}`$ and the same state-setting actions, but only a constant observation. The first interface translates $`b=a`$ and tracks *y* through a public mode updated from the actually executed action *b*. It reconstructs the source observation exactly. A final plant *C* has one state, one observation and one action, tick. The second interface translates either *B* action to tick and reconstructs *B*'s constant observation with a constant mode. Start *A* and *B* at 0; all states and actions in this structural example are supplied as good, safe and licensed.
+
+Both individual interfaces have full deterministic couplings and all-public modes. In the composite, however, two different virtual actions produce the same actual *C* trace while requiring different reconstructed *A* observations. The mode tracking the original state is controller-private at *C*. Keeping it public would make the supplied two-action interface invalid. This is not an impossibility result for every particular constant policy; it is a failure of closure for the stated all-public interface class.
+
+#### The composite interface
+
+Let a valid split interface from *A* to *B* have private mode $`q\in Q_1`$, projection π<sub>1</sub>, relation R<sub>AB</sub> and functions η<sub>1</sub>,τ<sub>1</sub>,u<sub>1</sub>. Let an interface from *B* to *C* have mode $`r\in Q_2`$, projection π<sub>2</sub>, relation R<sub>BC</sub> and functions η<sub>2</sub>,τ<sub>2</sub>,u<sub>2</sub>. The middle plant is one and the same model, including observations, transition kernels, eligibility, safe/bad meanings and initial law. A correspondence between differently represented middle models would need a separately proved transport; the retained constructor requires exact equality.
+
+Require menu compatibility: whenever the first interface permits a source action at a relevant composite information state, its translated *B* action belongs to the second interface's menu. Silently deleting an incompatible source action would change the policy-conformance obligation.
+
+Use the product private mode (q,r) and the final public projection
+
+```math
+\pi(q,r)=\pi_2(r).
+```
+
+For current *C* observation *o* and source action *a*, define
+
+```math
+\begin{aligned}
+o_B&=\eta_2(r,o),&
+\eta((q,r),o)&=\eta_1(q,o_B),\\
+b&=\tau_1(q,o_B,a),&
+c&=\tau_2(r,o,b).
+\end{aligned}
+```
+
+After receiving o′, the available update is
+
+```math
+r'=u_2(r,o,b,c,o'),\qquad
+o_B'=\eta_2(r',o'),\qquad
+q'=u_1(q,o_B,a,b,o_B').
+```
+
+The relation uses one common middle witness:
+
+```math
+R_{AC}=
+\{(x,w,(q,r)):
+\exists y,\ (x,y,q)\in R_{AB}
+\text{ and }(y,w,r)\in R_{BC}\}.
+```
+
+Initialize *r* from the actual *C* observation, reconstruct the initial *B* observation, and initialize *q* from it. The original source controller retains the memory its policy requires.
+
+**Theorem (composition with a private product mode).** These formulas define a valid source-to-final split interface. They preserve full probability laws, source-to-final badness and safety implications, and the final destination's independently supplied public warrant. The restorative-transfer theorem applies under its original robust policy premises.
+
+**Proof.** Fix a related triple $`(x,w,(q,r))`$, choose a middle witness *y*, and fix an admitted source action and a final disturbance. The second certificate supplies a middle kernel *P*<sub>*B*</sub> and a coupling κ<sub>BC</sub> with the selected *P*<sub>*C*</sub>. For that **same** middle kernel, the first certificate supplies a source kernel *P*<sub>*A*</sub> and a coupling κ<sub>AB</sub>. Define
+
+```math
+\lambda(x',y',w')=
+\begin{cases}
+\displaystyle
+\frac{\kappa_{AB}(x',y')\kappa_{BC}(y',w')}{P_B(y')},
+&P_B(y')>0,\\[6pt]
+0,&P_B(y')=0,
+\end{cases}
+\qquad
+\kappa_{AC}(x',w')=\sum_{y'}\lambda(x',y',w').
+```
+
+At a zero middle mass, both couplings already have zero mass, so no probability is discarded. Summing gives
+
+```math
+\sum_{w'}\kappa_{AC}(x',w')
+=\sum_{y'}\kappa_{AB}(x',y')=P_A(x'),
+\qquad
+\sum_{x'}\kappa_{AC}(x',w')=P_C(w').
+```
+
+Whenever a triple mass is positive, the second relation guarantees that the reconstructed next middle observation is the actual $`o_B(y')`$. The displayed q′,r′ are therefore exactly the component updates at the same successor y′. Both component successor relations hold, proving support in R<sub>AC</sub>. The middle state is a proof witness; the implementation computes its interface from q,r,a,o,o′ and never inspects that state.
+
+Glue the initial couplings by the same formula, now using the common full middle initial marginal. Their observation identities ensure agreement of the prescribed initial modes. If those middle priors differed, this calculation would not provide both marginals.
+
+Observation reconstruction composes through the common middle witness. The final public projection is reconstructible because the second interface's projection update depends only on its public mode and actual final trace; it is independent of any hidden identity of the virtual middle action. Pointwise,
+
+```math
+\mathrm{Bad}_C\Longrightarrow\mathrm{Bad}_B
+\Longrightarrow\mathrm{Bad}_A,
+\qquad
+\mathrm{Safe}_A\Longrightarrow\mathrm{Safe}_B
+\Longrightarrow\mathrm{Safe}_C.
+```
+
+Final action eligibility and warrant come from the second interface at $`\pi_2(r)`$. The intermediate warrant is not substituted for final authorization. All hypotheses of §7.5 are satisfied. ∎
+
+With an *M*-state source realization having deterministic history updates and fresh action draws, the product implementation needs at most $`|Q_1||Q_2|M`$ controller-memory states. The random-memory exposure qualification remains unchanged. The finite relation certificate does not turn an unbounded source policy into a finite-memory one.
+
+The theorem composes the supplied safe/bad meanings, not arbitrary task identity. If additional readout relations are to compose through the same middle witness, that claim needs its own statement and proof. Replacing such a claim by equality of coarse output labels can be a stronger and unjustified assertion. The composition of correct kernels likewise does not establish that real evidence has those kernels or that its final use is authorized.
+
+### 7.7 Approximation needs an occupancy bound or a genuine return
+
+Exact relatedness can be relaxed in more than one way, and the distinction matters for eventual persistence. A bound on leaving a relation concerns departures. Restoration concerns the amount of time spent in bad states. A single departure can occupy the entire remaining future. [20, §§1–3][r16]
+
+#### One departure can destroy eventual persistence
+
+Let a source consist of one always-good state. A destination begins at good state *S*. At time *t*, while at *S*, it enters an absorbing bad state *F* with probability
+
+```math
+\delta_t=\frac1{(t+2)^2},
+```
+
+and otherwise remains at *S*. Relate the source state only to *S*. Every path has at most one departure, and its conditional departure hazard is bounded by a summable deterministic sequence. Nonetheless the no-departure probability after *n* transitions is
+
+```math
+\prod_{k=2}^{n+1}\left(1-\frac1{k^2}\right)
+=\prod_{k=2}^{n+1}\frac{(k-1)(k+1)}{k^2}
+=\frac{n+2}{2(n+1)}
+\longrightarrow\frac12.
+```
+
+Thus restoration succeeds with probability exactly 1/2. On the remaining paths, the single departure produces infinitely many bad visits. Conditional Borel–Cantelli correctly guarantees finitely many departures; it does not guarantee finite bad occupancy. With any constant fault probability $`\delta>0`$, no-departure probability is $`(1-\delta)^n\to0`$, so arbitrarily small constant local error can destroy almost-sure restoration entirely.
+
+#### An exact law can tolerate summably many occupancy defects
+
+Sometimes only the target-preservation part of an interface is approximate. Let *S* be an invariant relation on which the information reconstruction, full probability-law coupling and destination authority of §7.5 remain valid at every time. Let $`R\subseteq S`$ be the subrelation on which destination badness implies source badness. In the full joint proof filtration, let
+
+```math
+E_t=\{(X_t,Y_t,q_t)\notin R\}.
+```
+
+Suppose these events are adapted and
+
+```math
+\sum_{t=0}^{\infty}
+\Pr(E_{t+1}\mid\mathcal F_t)\lt{}\infty
+\quad\text{almost surely}.
+```
+
+**Proposition (finite occupancy defects).** If the source restores almost surely, the destination does also.
+
+**Proof.** Exact gluing on *S* supplies the actual source and destination marginals for all time. The adapted-event theorem implies only finitely many *E*<sub>*t*</sub>. At every time,
+
+```math
+\mathrm{Bad}_B(Y_t)
+\Longrightarrow
+\mathrm{Bad}_A(X_t)\ \text{or}\ E_t.
+```
+
+Both exceptional time sets on the right are finite almost surely. ∎
+
+No public detector for *E*<sub>*t*</sub> is needed in this particular theorem, since the implemented information interface and authority stay valid even during the mismatch. Its probabilities must nevertheless be conditioned on a filtration to which the physical events are adapted. A coarser public conditional probability cannot be substituted without that premise. If leaving the target-preserving relation also destroys observation reconstruction or invalidates controller memory, the invariant-interface premise fails and this proof is unavailable.
+
+#### An executable regenerative repair
+
+A genuinely broken interface requires a recovery policy and a legitimate restart. Retain discrete time, finite state/action/observation alphabets and controller memory determined by finite histories, possibly unbounded. Recovery may be history-dependent. This ensures countably many possible finite entry histories; a model with arbitrary continuous random recovery memory needs a corresponding regular-conditional-kernel formulation.
+
+Assume the destination distinguishes running and recovery modes. A fault flag *D*<sub>*t*</sub> is generated after transition *t*, is observable by time $`t+1`$, and begins recovery. Conservative flags are permitted. The following four obligations are separate.
+
+1. **Finite conditional fault budget.** For the full nonanticipating joint filtration, $`D_t\in\mathcal F_{t+1}`$ and predictable $`\delta_t\ge0`$ satisfy
+
+```math
+\Pr(D_t\mid\mathcal F_t)\le\delta_t,
+\qquad
+\sum_t\delta_t\lt{}\infty
+\quad\text{almost surely}.
+```
+
+2. **Sound public detection while running.** Before a flag, the implementation uses the observation-compatible translated policy. Every running step has full source and destination marginals, including the actual flag/observation process. A no-flag successor remains in the relation and preserves the information interface, public projection and badness implication. A flagged successor may leave it. An existential hidden coupling does not itself implement a detector: the flag must be available through the declared destination interface.
+3. **Almost-sure finite recovery.** From every reachable recovery entry and every allowed conditional law, a specified executable recovery policy reaches a public reentry point in finite time with conditional probability one. It may visit bad states during recovery. Any required sure safety and action authority must hold independently on all recovery actions and possible outcomes. If flags are suppressed during recovery, this recovery contract must already cover its disturbances; they cannot disappear from the obligations.
+4. **Complete reentry law and memory.** At every reached controller-information reentry history *h*, the actual conditional destination law has a full initial coupling with a source law $`\mu_A^h`$ in a declared winning family. The policy $`\sigma^h`$, chosen from available information, restores almost surely for that family against the same full-source-history adversary class. Its reconstructed history, memory, mode and authority are reset or transferred through an explicit valid interface. If several hidden or environment-conditioned laws are compatible with *h*, the statement must hold for each induced law. Selecting one favorable initial pair is insufficient.
+
+The initial state must have a valid running entry or an initial recovery satisfying the same almost-sure completion condition.
+
+**Theorem (regenerative restoration).** Under these premises, the destination has only finitely many bad visits almost surely. The conclusion does not assert finite expected recovery duration or a deterministic cutoff time.
+
+**Proof.** The conditional fault budget and §7.4 give only finitely many flags almost surely. Every recovery entry has conditional probability zero of never completing. Because entry times and finite histories form a countable population, the union of those noncompletion events is null. Thus, outside a null set, some final running episode begins at a finite time and receives no further flag.
+
+It remains to justify that final episode without changing its law by conditioning on future success. Fix an episode index *j* and a positive-probability reentry history *h*. Start the full source/destination coupling supplied by the reentry contract and use the running step couplings until the first flag. If a flag occurs, continue the **proof's source process only**, from its actual source state and memory, with its original source policy and any legal source disturbance. This auxiliary continuation is not an extra destination operation.
+
+Before the flag, summing the full coupling gives the legal source marginal. After it, the autonomous continuation remains legal by construction. As in §7.5, marginalizing destination-dependent source-disturbance choices produces an allowed randomized full-source-history adversary. Consequently this unconditioned source continuation has probability zero of infinitely many bad visits.
+
+On the event that the episode never flags, the auxiliary continuation is never used: relatedness and badness reflection hold throughout. Hence
+
+```math
+\Pr\bigl(
+\text{episode }j\text{ never flags and the destination is bad infinitely often}
+\mid h
+\bigr)=0.
+```
+
+This is an event inclusion inside a process with the correct unconditioned marginal. It does not assert that conditioning the source process on no future flag preserves its original law. Sum these null events over the countably many episode indices and entry histories. Almost every path has one candidate final episode, so its destination cannot be bad infinitely often. The finite number of earlier finite-length running and recovery episodes contributes only finitely many visits. ∎
+
+The last fault time is generally not a stopping time. The proof therefore does not invoke a restart or strong-Markov argument at that last time. Observable recovery entries and reentries can be stopping times, but the countable-episode argument is what identifies the final one without postselection. No independence between episodes is assumed.
+
+#### Recovery distinguishes three temporal guarantees
+
+First replace the absorbing failure state in the square-hazard example by an observed recovery state. From recovery return to *S* with probability $`\rho=1/2`$ per step. With the stipulated safety and licenses, the fault budget remains summable, each recovery is geometric, and reentry restarts the always-good source. Regenerative restoration therefore has probability one.
+
+This particular example gives more than the general theorem. If *r*<sub>*t*</sub> is its probability of occupying recovery at time *t*, then
+
+```math
+r_{t+1}=(1-r_t)\delta_t+(1-\rho)r_t
+\le\delta_t+(1-\rho)r_t,\qquad r_0=0.
+```
+
+Unrolling and summing the nonnegative terms yields
+
+```math
+\sum_{t=0}^{\infty}r_t
+\le\frac1{\rho}\sum_{t=0}^{\infty}\delta_t\lt{}\infty.
+```
+
+The expected total bad occupancy is finite here. The time-dependent hazard schedule needs its unbounded time index; this is not an automatically time-homogeneous finite-state implementation.
+
+Second, almost-sure finite recovery need not have finite expectation. In recovery, let elapsed counter *k* return on the next step with probability $`1/(k+2)`$ and otherwise increment. For its positive-integer duration *T*,
+
+```math
+\Pr(T>n)=
+\prod_{k=0}^{n-1}\left(1-\frac1{k+2}\right)
+=\frac1{n+1}\longrightarrow0,
+\qquad
+\mathbb ET=\sum_{n=0}^{\infty}\Pr(T>n)=\infty.
+```
+
+One such recovery followed by an always-good running mode satisfies eventual persistence while its expected bad occupancy is infinite. This policy uses unbounded elapsed-time memory; it is not a counterexample about a fixed finite homogeneous Markov chain.
+
+Third, successful recovery after every fault does not guarantee that faults eventually cease. With fixed fault probability $`\delta>0`$ from *S* and fixed return probability $`\rho>0`$ from recovery, the finite two-state chain is irreducible. Its stationary recovery mass solves $`r=(1-r)\delta+(1-\rho)r`$, giving
+
+```math
+r=\frac{\delta}{\delta+\rho}>0.
+```
+
+Recovery is visited infinitely often almost surely. Thus recovery can work each time while permanent correctness fails. Conversely, the finite-fault budget is sufficient rather than necessary for every architecture: infinitely many harmless flags need not create actual bad visits or destroy a winning interface. [20, §4][r16]
+
+#### Mathematical and executable scope
+
+The retained finite implementations check supplied coupling tables, private/public projections and compatible compositions using exact rational data. Their transportation witnesses expose both marginals; composition requires the same middle law; the independent tests preserve the hidden-information, missing-warrant and exposed-future-coin counterexamples. Finite-history and recurrence probes give bounded implementation evidence. They are not proofs of infinite-horizon measure statements, automatic synthesis of every interface or recovery controller, or validation of an actual cognitive system. The proofs above supply the stated infinite conclusions from their declared premises. [17][r13] [18][r14] [19][r15] [20][r16] [21][r17]
+
+A finite rank certificate transports differently from a probability coupling. Suppose a relation R between already-compiled source and destination graphs reflects badness: R(p,q) and bad(q) imply bad(p). Let the source have a nonnegative integer rank r with r(p)≥1_bad(p)+r(p′) on every source edge, and require every destination successor q′ of each related pair (p,q) to have a source successor p′ with R(p′,q′). On the destination states with nonempty relation fibre define r_B(q)=min{r(p):R(p,q)}. Choose a minimizing p and match q→q′. Then r_B(q)=r(p)≥1_bad(p)+r(p′)≥1_bad(q)+r_B(q′). Related states are closed under these destination steps, so telescoping bounds the number of bad departures by the initial r_B; it does not bound the time of the final bad visit. The selected migration implementation explicitly constructs this fibre minimum and separately checks initial-pair coverage, destination licences and nonempty outgoing menus. Its probabilistic branch instead searches for a full relation-supported marginal coupling; a set of possible initial pairs is not an initial distribution coupling. These are source-level certificate obligations and the displayed rank argument, not an executed checker, a controller-information implementation or actual authority. [G34–36-012](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/01b4564dc835b89c178f2a6425212a6c1b490557caf5ec35091572d515a18ee9/migration.py#L67-L143)
+
+The bounded-visit implementation supplies a narrower constructive search for a declared, well-formed finite game. For a nonnegative integral bound B it stores, at each public state, the greatest bad-visit count reaching each compatible hidden state, using −1 for unreachable states and counting the initial state itself. Each observation successor takes a maximum over its concrete predecessors; unsafe or over-budget branches remain explicit losing successors, and an absent transition is not a vacuous win. A greatest safety fixed point then retains states with an eligible, warranted action whose every observation successor remains retained. The extracted controller is checked again on a concrete product of public state, hidden state, belief and controller memory, without using the synthesis counters to decide temporal acceptance. A reachable bad-containing cycle defeats sure persistence; when none exists and the product is valid, max-plus relaxation computes the largest initial-inclusive bad-visit count. The separate fixed-chain classifier instead uses bad bottom components for almost-sure persistence, and the finite fixed-kernel adversarial classifier uses bad maximal end components. These are distinct finite contracts: they neither establish a bound on the time of the last bad visit nor cover a vanishing-probability kernel family, authenticate warrant, or demonstrate an actual restoration run. [AFTER1634-S3-060](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/4b4e24a80a7737057604262fa830f63312cbd9cca9810fb6c827ba860d1041e8/restoration.py#L1-L116) [AFTER1634-S3-060](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/4b4e24a80a7737057604262fa830f63312cbd9cca9810fb6c827ba860d1041e8/restoration.py#L160-L229) [AFTER1634-S3-060](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/4b4e24a80a7737057604262fa830f63312cbd9cca9810fb6c827ba860d1041e8/restoration.py#L232-L309)
+
+The separate bounded-safety probe makes the proposed reference computation independent of the maximum-counter representation. It retains sets of pairs (actual hidden state, exact accumulated bad-visit count), including the initial visit, constructs every observation successor, and removes states for which every action has a losing successor. Its requested comparison uses two states, two actions, all nonempty successor choices, safe/target/unsafe labels, admissible initial beliefs, blind or fully revealing observations, and bounds 0, 1 and 2. Winning extracted controllers are separately requested to satisfy the concrete cycle check and the stated visit bound. Seeded public-state games and a direct subset enumeration of maximal end components test different finite interfaces. These are designs of unexecuted comparisons with unread imported implementations, not observed agreement, full parity determinization, a bound on the last bad-visit time, or arbitrary-model adequacy. [AFTER2384-THIRD25-51](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/ab2e4e112b67b279c95df4d73e37c226343648f4d400dd2f43846910fc310c84/probe_exhaustive.py#L17-L104) [AFTER2384-THIRD25-51](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/ab2e4e112b67b279c95df4d73e37c226343648f4d400dd2f43846910fc310c84/probe_exhaustive.py#L107-L209)
+
+A finite hidden-path example separates universal persistence from a uniform visit bound for a chosen schedule. Take states 0, 1, 2, initial state 0, with only state 1 bad. Action a sends 0 to 0 and 1 to absorbing good state 2; action b sends 0 to either 0 or 1 and keeps 1 at 1; both actions keep 2 at 2. Require every compatible infinite hidden path to visit 1 only finitely often. Under that universal condition, a fixed infinite action word is accepted exactly when a occurs infinitely often: any entry into 1 is then followed by an a and permanent exit to 2, while after a final a one path can wait at 0 until the all-b suffix and remain at 1 forever. Existential path acceptance would instead accept every word through the all-0 path. The schedule b a b² a b³ a and so on satisfies the universal condition, but paths entering successive b-blocks have arbitrarily many bad visits, so it has no uniform finite bound across paths. An autonomous blind controller generating this nonperiodic schedule needs unbounded scheduling memory. The different policy a forever has zero bad visits, so the example does not deny existence of a bounded winner or a finite-controller or memoryless winning-strategy theorem. The argument concerns the displayed relation and stated universal semantics; the imported verifier, lasso tests and finite prefix counters were not executed or independently qualified. [AFTER2384-EIGHTH25-191](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/bd1529682829e3607cb8a1938a90e7cf121adc41aaa3fbf1386c98d979a8e65b/probe_hidden_acceptance.py#L8-L21) [AFTER2384-EIGHTH25-191](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/bd1529682829e3607cb8a1938a90e7cf121adc41aaa3fbf1386c98d979a8e65b/probe_hidden_acceptance.py#L24-L57)
+
+The remaining practical work is concrete: establish the actual joint kernels and provenance dependence, prove policy-menu conformance under all admitted disturbances, realize the sampler and information interface, supply destination warrant, and—for regenerative use—implement sound fault detection and a complete conditional reentry-law/memory contract. The ordinary research does not provide a general recovery synthesizer, an unrestricted migration decision procedure, a formal-kernel proof of these probability theorems, or permission to infer scientific truth from a finite checker. Preserving those distinctions makes the conditional results usable without overstating their reach.
+
+### 7.8 Learning a hidden standard: memory, certainty and permission
+
+A fixed hidden standard can be statistically learnable even though no finite observation certifies it. The memory and objective of the learner then matter independently of the size of the physical plant. Consider a standard $`h\in\{0,1\}`$ chosen initially and held fixed. Conditional on *h*, the acquisitions $`Y_1,Y_2,\ldots`$ are independent, with
+
+```math
+\Pr_h(Y_t=1)=
+\begin{cases}
+1/3,&h=0,\\
+2/3,&h=1.
+\end{cases}
+```
+
+After seeing the current acquisition, the learner issues a response $`a_t\in\{0,1\}`$. Both responses are, for now, stipulated safe and permitted under both standards. A response is correct exactly when $`a_t=h`$. The physical observation/response state is finite; the learner's accumulated information need not be.
+
+Write $`\mathcal R_h`$ for eventual permanent correctness:
+
+```math
+\mathcal R_h
+=\{\exists N\ \forall t\ge N:\ a_t=h\}.
+```
+
+The statistical dependence of acquisitions on *h*, the assignment of a target response to *h*, and permission to issue either response are three supplied assumptions. The model derives no norm from a frequency. [26][r18]
+
+**Theorem (memory and certainty separate).** In this model:
+
+1. No policy is sure to satisfy $`\mathcal R_h`$ under both standards.
+2. One deterministic policy using unbounded memory satisfies $`\Pr_h(\mathcal R_h)=1`$ under both standards.
+3. No finite, time-homogeneous controller satisfies that almost-sure guarantee under both standards.
+4. For every $`\varepsilon>0`$, a finite controller achieves $`\Pr_h(\mathcal R_h)\ge1-\varepsilon`$ under both standards.
+5. No rule can identify the standard with zero error under both models by a declaration that occurs after finitely many acquisitions almost surely.
+
+Here a finite, time-homogeneous controller has a finite total internal state, a fixed initial law independent of the hidden standard, and fixed action and update kernels based on its available information. Randomized kernels are allowed. An unbounded clock, an externally changing transition table, or an increasing-precision register is additional memory. The physical state, any separately supplied current observation and any response needed to label correctness are included when compiling the controller into a finite chain.
+
+**Proof of the sure impossibility.** Every finite bit word has positive probability under both standards. In particular, the infinite all-zero word is admitted by both support models: every one of its finite prefixes is possible. A deterministic policy has the same response sequence on that word in both models. The sequence cannot be eventually always zero and eventually always one. For a randomized policy, the same argument fixes a common supported sequence of its internal choices. Sure success quantifies over those choices and supported observations, including paths of probability zero. ∎
+
+**Proof of almost-sure learning with unbounded memory.** After acquisitions $`1,\ldots,2m`$, choose their majority bit, resolving a tie as zero. Hold that response until the next even acquisition count. Let *K*<sub>*m*</sub> be the number of ones among the first $`2m`$ acquisitions. Under $`h=0`$, Markov's inequality gives
+
+```math
+\Pr_0(K_m\ge m)
+\le \frac{\mathbb E_0[2^{K_m}]}{2^m}
+=\frac{(4/3)^{2m}}{2^m}
+=\left(\frac89\right)^m.
+```
+
+An incorrect response under $`h=0`$ actually requires $`K_m>m`$, so this bound is conservative. Under $`h=1`$, the number of zeros has the same law as *K*<sub>*m*</sub> under $`h=0`$. It also bounds the adverse tie and every incorrect majority response. Thus the error probabilities of the successive update blocks have finite sum, at most
+
+```math
+\sum_{m=1}^{\infty}\left(\frac89\right)^m=8.
+```
+
+The first Borel–Cantelli implication gives only finitely many incorrect update blocks almost surely. These events overlap in their acquired data, but that implication requires no independence between the events. Each selected response is held for only two response times; the finite initial prefix is immaterial. Hence there are only finitely many incorrect responses. The cumulative sample count and tally are unbounded. By summing the error indicators, eight also bounds the expected number of incorrect update blocks under the stipulated model; it is not a bound on the last incorrect time. ∎
+
+**Proof of the finite-memory obstruction.** Fix one finite, time-homogeneous controller. Compile its total memory, available physical state and selected response into a finite Markov chain under each standard. Both acquisition probabilities are strictly positive. The two chains therefore have the same directed graph of positive transitions and the same reachable states from the common initial support, although their numerical transition probabilities differ.
+
+Recall why the eventual-correctness test for a fixed finite chain is a graph test. Every reachable state has a path into a bottom strongly connected component. Finiteness gives a common finite path-length bound and a positive lower bound on the probability of following one such path. Repeated conditional trials in blocks of that length show that a bottom component is entered almost surely. Inside a bottom component, the same argument gives a positive uniform chance of reaching any prescribed state in a bounded number of steps. For each fixed time, the chance of avoiding that state forever afterward is zero. Taking the countable union over starting times shows that every state of the component is visited infinitely often almost surely. Conversely, every reachable bottom component has a positive probability of being entered along a finite path.
+
+The biased two-state recurrence control checks the indexing and the weights in that block argument. Its transition rows are (3/4,1/4) and (1,0). Starting at state 0, a one-coordinate avoidance event already inspects the initial state: avoidance of target 0 is zero, whereas avoidance of target 1 is one. For target 1 the two- and three-coordinate probabilities are 3/4 and 9/16. The source connects the one-coordinate calculation to the actual trajectory integral, invokes finite-chain recurrence after proving positive-edge connectivity, and gives the uniform bound avoid(1,2k,s)≤(3/4)^k. Thus the control uses weighted transition probabilities and counts the initial coordinate; it is not a uniform-successor graph surrogate or a new general recurrence theorem. Its imported probability results have not been rerun here. [NEXT-R18-182](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/3d6c06b53a6b7b483e3be0ac05c7a68f552d33a9e14e7f44baf52e69f1ba2436/IndependentIndexControls.lean#L11-L58)
+
+
+It follows that a finite chain is eventually always correct almost surely precisely when every reachable bottom component contains only correct-response states. Success under $`h=0`$ would require all states of each reachable bottom component to issue zero. Success under $`h=1`$ would require every state of those same nonempty components to issue one. The common graph makes the requirements incompatible. Randomized controller actions and updates merely contribute their positive edges to this graph; they do not remove the contradiction. ∎
+
+This obstruction does **not** say that every finite controller has restoration probability zero. A controller can acquire four samples and then commit to their majority, with ties resolved as zero. Its restoration probabilities are
+
+```math
+\begin{aligned}
+\Pr_1(\mathcal R_1)
+&=\binom43\left(\frac23\right)^3\frac13
+  +\left(\frac23\right)^4
+ =\frac{16}{27},\\
+\Pr_0(\mathcal R_0)
+&=1-\binom43\left(\frac13\right)^3\frac23
+     -\left(\frac13\right)^4
+ =\frac89.
+\end{aligned}
+```
+
+They are positive and below one. A finite machine may have different absorbing commitments, each reached with positive probability under both hypotheses. [21, §C3][r17]
+
+**Proof of finite-memory approximation.** Given $`0<\varepsilon<1`$, choose *m* with $`(8/9)^m\le\varepsilon`$. Acquire $`2m`$ samples, then commit forever to their majority. The same finite-sample bound makes the wrong-commitment probability at most ε under either standard. One implementation stores a pair (n,k), where $`0\le n\le2m`$ and $`0\le k\le n`$, and uses two terminal commitment states. Consequently
+
+```math
+\frac{(2m+1)(2m+2)}2+2
+```
+
+states suffice. This is an upper bound, not a memory-optimality theorem. The memory size changes when the requested error changes. Arbitrarily good finite-memory approximation and one almost-surely successful finite-memory policy have different quantifiers. ∎
+
+**Proof of the finite-declaration obstruction.** Fix a finite sample count *n* and a declaration *d*. For each word $`w\in\{0,1\}^n`$, let $`k_{n,d}(w)`$ be the probability, over the rule's own randomization, that it first stops at *n* and declares *d* on that word. The rule is the same under both standards, so this nonnegative factor is the same. The declaration probability under *h* is
+
+```math
+\Pr_h(\tau=n,D=d)
+=\sum_{w\in\{0,1\}^n}\Pr_h(Y_{1:n}=w)\,k_{n,d}(w).
+```
+
+Every word probability is positive under both models. A declaration event has positive probability under one precisely when it has positive probability under the other. Declaring zero must therefore have zero probability under both models if zero error under $`h=1`$ is required; declaring one likewise has zero probability under both if zero error under $`h=0`$ is required. The countable union over *n* cannot have probability one. Continued revisability is compatible with almost-sure eventual correctness; it does not provide a finite zero-error certificate that revision can safely end. ∎
+
+A separate finite-support solver treats the positive zero-error stopping problem when observations can genuinely eliminate alternatives. Its rows list positive successor/observation cells and must preserve the hidden target label. An action is available at a belief support B only if it is legal in every x∈B; equal observations pool their successor states, and stopping is allowed at supports with one label. Sure stopping uses a least attractor and a rank whose every observation successor has smaller rank. The almost-sure procedure instead repeatedly restricts to region-safe actions and reverse-reaches goals on pairs (x,B), removing B if even one possible x has no goal path. Keeping x is essential: if hidden state a sometimes emits a revealing symbol r and otherwise o, while b always emits o, both states being self-loops with different labels, the belief {a,b} has a possible edge to {a} but no such path from its b-vertex. Belief-only reachability would miss that obstruction. The standard almost-sure interpretation requires fixed finite time-homogeneous probabilities positive exactly on the listed cells; arbitrary time-varying positive hazards need not suffice. The source supplies this support algorithm and its input guards, not authenticated physical kernels, an observed solver result or a zero-error certificate for the common-full-support coin experiment above. [QM-212](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/1f57b5053850190c5c9330ad01886610883d875ddc1935017ccb19bbb46f7135/solver.py#L9-L102)
+
+For that finite stopping problem the product-graph test has a necessity-and-sufficiency theorem, not merely an algorithmic interpretation. Let X,A,O be finite, with immutable answer label b(x), time-homogeneous joint kernels K_a(o,x′|x) preserving that label, and a nonempty initial support B₀. Each x∈B₀ must receive positive initial mass; the same observation-history policy, with arbitrary memory and private randomness independent of x, must be lawful and correct for every such x. Define Legal(B)=⋂_{x∈B}Legal(x) and Post(B,a,o)={x′:K_a(o,x′|x)>0 for some x∈B}. Goals are homogeneous supports, with stopping/reporting assumed permitted there; a separate reporting restriction would have to enter the goal predicate. On the finite reachable support family F, let Safe_R(B) retain legal actions whose every nonempty observation successor lies in R. Join (x,B) to (x′,Post(B,a,o)) for their positive kernel cells under these actions. Starting with R₀=F, delete any B having some x∈B with no product-graph path to a retained goal, and recompute until R∞. Then B₀∈R∞ exactly when one lawful history policy stops almost surely with zero error. For sufficiency, choose each action in Safe_R∞(B) with uniform positive probability and stop at a goal. The actual-state/support pair is a finite Markov chain closed in R∞ until success, and every vertex has a goal path. Finitely many simple positive-probability paths give a finite maximum length N and positive minimum path probability ε, so survival beyond kN is at most (1−ε)^k. This proves almost-sure stopping and finite expectation for this witness, not a uniform numerical runtime over all kernels, cost optimality, or an epistemic definition of knowledge. [After4384 seventh25 source 168, lines 27–50](https://github.com/theislampill/orthemology/blob/412087c4f1382e6284d41127f82186d7f3a54fd5/research/t20-v6-20261012/sources/5a6983eaeadb281736db29657b73145337e7194a2ceec017d436acb3d8d1ff7a/RESULT.md#L27-L50) [After4384 seventh25 source 168, lines 71–107](https://github.com/theislampill/orthemology/blob/412087c4f1382e6284d41127f82186d7f3a54fd5/research/t20-v6-20261012/sources/5a6983eaeadb281736db29657b73145337e7194a2ceec017d436acb3d8d1ff7a/RESULT.md#L71-L107)
+
+Necessity also covers arbitrary-history winners rather than only the stationary witness. For one fixed policy, probability-one success under a finite full-support mixture is equivalent to success from each constituent state. Let W be the supports admitting some such common winning policy. At any feasible finite continuation of a winner, every supported current state must still have probability-one success; otherwise its positive conditional mass would create positive original failure. Every positive-probability action therefore has its observation successors in W. For each (x,B) with B∈W, almost-sure finite success supplies some finite positive-probability goal path using these W-safe actions. Thus W=Φ(W) for the deletion operator, and monotonicity prevents W from being pruned, proving W⊆R∞. Independent private seeds can be expressed by the common behavioral action kernel at each finite observed history; no hidden-state information is furnished to the controller. The scope genuinely permits more than a unique current state per initial tag and receipt history. With labels b(x₀)=b(x₁)=0 and b(x₂)=1, one action may send x₀ to (x₀,wait),(x₁,wait),(x₀,reveal0) with probabilities1/4,1/4,1/2; x₁ reveals0 surely; x₂ waits or reveals1 with probabilities1/2 each. From {x₀,x₂}, waiting can branch the same initial tag into consequentially different current states. Stopping at revelation has survival2·4^(−n) from x₀ and2^(−n) from x₂ for n≥1, yet an all-wait supported path excludes sure finite stopping. This separates the stated unique-successor hypothesis without claiming impossibility of every alternative representation. The method has classical POMDP actual-state/support ancestry; the source’s finite controls are not independent proof review or authenticated physical kernels. [After4384 seventh25 source 168, lines 109–139](https://github.com/theislampill/orthemology/blob/412087c4f1382e6284d41127f82186d7f3a54fd5/research/t20-v6-20261012/sources/5a6983eaeadb281736db29657b73145337e7194a2ceec017d436acb3d8d1ff7a/RESULT.md#L109-L139) [After4384 seventh25 source 168, lines 174–193](https://github.com/theislampill/orthemology/blob/412087c4f1382e6284d41127f82186d7f3a54fd5/research/t20-v6-20261012/sources/5a6983eaeadb281736db29657b73145337e7194a2ceec017d436acb3d8d1ff7a/RESULT.md#L174-L193)
+
+#### Acquisition roots and action authority
+
+Two changes to the model remove the constructive conclusion for different reasons.
+
+First, retain the biased one-time marginal law but draw only one bit *Z* and report $`Y_t=Z`$ forever. Each of the two complete report words has positive probability under both standards. Conditional on either word, the learner has the same law of internal choices and responses in both models. Almost-sure correctness under both would require that common conditional response law to be concentrated both on eventual zero and on eventual one, which are disjoint events. It is impossible. Repeated reports of one acquisition do not supply the independent acquisitions used by the majority proof. One physical device can supply independent acquisitions if its actual stochastic and evidential model warrants them; the relevant quantity is independent acquisition events, not device count.
+
+Second, retain fresh acquisitions but permit response *a* only when $`a=h`$. Add a response “abstain” that is always permitted but never correct. Both standards remain possible after every finite public history. A menu requiring eligibility for every still-possible standard therefore contains neither binary guess. Only abstention remains, so no permitted policy achieves restoration. A small probability of error does not eliminate a positive-support possibility or supply permission to disregard it. A risk-tolerant permission rule would change the model's substantive authority premise.
+
+The equal-support argument also has a precise limit. The two biased independent acquisition processes have the same one-step support, yet their different probabilities permit the unbounded-memory learner above. If the two biases are instead made equal while their targets remain opposite, their complete observation laws coincide. The induced response law of any common policy then cannot assign probability one to both disjoint eventual-response events. Thus unrestricted almost-sure learnability can change without any change of one-step support. The support test proved above applies to an already fixed finite homogeneous controller; it does not classify every unbounded strategy.
+
+#### Hidden objectives and a legitimate common-objective specialization
+
+The finite-memory obstruction is consistent with the theorem of Chatterjee, Doyen, Raskin and Sankur for multiple-environment Markov decision processes. Their model has a finite family of transition laws on a shared observed state space and **one common parity objective**. Their Theorem 4 establishes decidability of almost-sure winning and sufficiency of pure finite-memory strategies, with the stated exponential memory bound. [31, §§2–3][memdp]
+
+Here correctness depends on the unobserved standard. The same observed response state can be correct under one model and incorrect under the other. No single priority labeling of that observed state represents both targets. Adding the hidden standard to the acceptance label does not make it observed. The common-objective theorem cannot be applied by silently removing this distinction.
+
+A useful permitted specialization can nevertheless be stated exactly. Let $`x_t=(s_t,c_t)`$ be the complete finite observed state: *s*<sub>*t*</sub> records the physical state and *c*<sub>*t*</sub> the public evidence and permission state. Every additional public signal used by the policy or its eligibility test must be represented there. Let *H*<sub>*t*</sub> be the fixed environments still possible from the complete observed history, and write $`q_t=(x_t,H_t)`$. Require a known finite, time-homogeneous transition law $`K_h(x'\mid q,a)`$ for this complete observed successor under each fixed environment. This is a Markov premise about the entire compiled observation, not merely the physical marginal. If the public state has further history-dependent dynamics, they must admit the stipulated finite compilation before this specialization applies.
+
+Initialize *H*<sub>0</sub> using the complete initial observation. For initial laws μ<sub>h</sub> on the finite observed state and admitted environment set $`\mathcal E`$, the exact support updates are
+
+```math
+H_0=\{h\in\mathcal E:\mu_h(x_0)>0\},
+\qquad
+H_{t+1}
+=\{h\in H_t:K_h(x_{t+1}\mid q_t,a_t)>0\}.
+```
+
+**Why the update is exact.** Fix a finite observed history and a common observation-based policy. The policy's action-selection factors are the same under each environment. Apart from those common factors, the history has likelihood
+
+```math
+\mu_h(x_0)
+\prod_{r=0}^{t-1}K_h(x_{r+1}\mid q_r,a_r).
+```
+
+On a history the policy can generate, an environment is possible exactly when each factor in this finite product is positive. The initial rule and successive updates express that condition by induction. In particular, a possible transition cannot remove its actual environment. The pair consisting of this successor observation and the deterministic live-set update also defines the finite transition law on *q*. Rows with $`h\notin H`$ may be completed arbitrarily: they are unreachable under environment *h* from the compatible initial state.
+
+The physical marginal alone can lose a decisive observation. For example, take one physical state, one common action and two environments. The physical state stays fixed with probability one under both environments, while the next public state is $`c'=h`$. Observing $`c'=0`$ leaves only environment zero, and observing $`c'=1`$ leaves only environment one. A rule testing only the physical successor instead retains both. It produces a conservative superset, not the exact set needed by the stated compilation. A physical-only test is justified when the public update supplies no further support discrimination; a common deterministic update from the already observed physical transition is one sufficient restriction.
+
+Require the permitted action set $`\Gamma(q)`$ to be determined by the observed compiled state, including any robust eligibility and warrant conditions. Require also one common parity objective on that state. The complete transition law then yields a finite multiple-environment model with common action menus: the law varies with the fixed environment, while state meanings, available actions and objective do not. A state with no permitted action is a losing analysis dead end; representing it by a losing sink does not authorize a physical action.
+
+The cited common-objective theorem applies to this explicit model, starting from each observed initial state with its compatible environment set. Its complexity is measured on the compiled representation, not on an unspecified succinct permission language. Simultaneously satisfying all candidate targets can sometimes be expressed as a common objective. Satisfying only the actual hidden standard is a different requirement. Ongoing hidden physical state, switching environments, unbounded public memory or a target depending on the unknown environment removes the stated specialization.
+
+#### A whole trace can be nonatomic and still identify a target
+
+The acquisition example also separates a property of an entire observation law from success on one decision target. For a random observation *V*, let
+
+```math
+S_V=\{v:\Pr(V=v)>0\},
+\qquad
+d_{\mathrm{atom}}(V)=1-\Pr(V\in S_V).
+```
+
+All singletons here are measurable. The finite prefix $`Y_{1:n}`$ has a finite positive atomic law, so $`d_{\mathrm{atom}}(Y_{1:n})=0`$. For the complete trace and any fixed infinite word *w*,
+
+```math
+\Pr_h(Y=w)
+\le\Pr_h(Y_{1:n}=w_{1:n})
+\le\left(\frac23\right)^n
+\longrightarrow0.
+```
+
+Thus no complete word has positive mass and $`d_{\mathrm{atom}}(Y)=1`$, under either model or any mixture of the two.
+
+Nevertheless, the limiting empirical frequency identifies the standard almost surely. A short proof supplies the relevant convergence. Put $`T_n=\sum_{t=1}^nY_t`$ and let $`p=\Pr_h(Y_t=1)`$. At square sample sizes, Chebyshev's inequality gives, for every $`\delta>0`$,
+
+```math
+\Pr_h\!\left(\left|\frac{T_{k^2}}{k^2}-p\right|>\delta\right)
+\le\frac{p(1-p)}{\delta^2k^2}.
+```
+
+The right sides are summable. Borel–Cantelli, applied to a countable sequence of positive δ tending to zero, yields $`T_{k^2}/k^2\to p`$ almost surely. For $`k^2\le n\le(k+1)^2`$, monotonicity of the counts gives
+
+```math
+\frac{T_{k^2}}{(k+1)^2}
+\le\frac{T_n}{n}
+\le\frac{T_{(k+1)^2}}{k^2}.
+```
+
+Both bounds converge to *p*. Define a decoder to return zero on traces with limiting frequency 1/3, one on those with limit 2/3, and any fixed value elsewhere. These are measurable limit conditions. Under any prior giving both standards positive mass, the decoder equals the actual standard almost surely. It is not correct on every support-admitted trace, and it cannot be replaced by a finite zero-error stopping declaration.
+
+The atomic-mass defect of the complete trace therefore does not mean “no useful information” or “every decision target fails.” Its whole-observation property and this one-target identification claim have different quantifiers. Neither supplies the target's truth, empirical interpretation or action authority.
+
+### 7.9 High average accuracy can coexist with perpetual errors
+
+Finite-memory learning has several performance criteria. Let H<sub>+</sub> and H<sub>−</sub> give independent Bernoulli acquisitions with probabilities 2/3 and 1/3, respectively, with equal hypothesis priors. A time-average Bayes error is
+
+```math
+\overline e
+=\lim_{n\to\infty}\frac1n\sum_{t=1}^n
+\frac{\Pr_+(a_t=-)+\Pr_-(a_t=+)}2,
+```
+
+when the limit exists. Eventual correctness instead requires only finitely many errors on almost every path. The following exact family has arbitrarily small long-run average error as its memory grows, but restoration probability zero under each hypothesis. [27][r19]
+
+#### An exactly solvable finite learner
+
+Take $`S=L+1\ge2`$ memory states $`0,\ldots,L`$ and $`0<\varepsilon\le1`$. At an interior state, acquisition one moves right and acquisition zero moves left. At state zero, acquisition one moves to state one with additional probability ε; otherwise the learner stays at zero. At state *L*, acquisition zero moves left with additional probability ε; otherwise it stays at *L*. The extra randomization is fresh and independent of the acquisition.
+
+For acquisition bias $`0<p<1`$, all adjacent moves have positive probability, and the endpoints have positive self-loops. The chain is irreducible and aperiodic. Set $`r=p/(1-p)`$. Its unnormalized stationary weights are
+
+```math
+w_0=1,\qquad
+w_L=r^L,\qquad
+w_i=\varepsilon r^i\quad(1\le i\le L-1).
+```
+
+For $`S\ge3`$, detailed balance on the first edge reads $`1\cdot\varepsilon p=(\varepsilon r)(1-p)`$. Each edge between interior states has ratio *r*, and the last edge reads $`(\varepsilon r^{L-1})p=r^L\varepsilon(1-p)`$. For $`S=2`$ there is only one edge: both directions carry the extra factor, with rates $`\varepsilon p`$ and $`\varepsilon(1-p)`$. Their ratio is again *r*, so the endpoint weights above remain correct without an interior-state argument. Normalizing the weights gives the stationary law. [21, §C3][r17]
+
+For completeness, this law also describes the long-time distribution from any initial state. From any memory state *i* to any *j*, there is a path through zero of length at most $`2L`$. Positive self-loops at zero pad it to exactly $`2L`$ steps. Consequently every entry of $`P^{2L}`$ is positive. If
+
+```math
+\alpha=\sum_j\min_i P^{2L}(i,j)>0,
+```
+
+each row contains the same subprobability vector of mass α. Removing that common part leaves a stochastic residual of mass $`1-\alpha`$. The total-variation distance between two distributions contracts by at most $`1-\alpha`$ every such block. Thus the normalized stationary law is unique and every initial distribution converges to it. If $`\alpha=1`$, convergence after that block is immediate.
+
+Under H<sub>+</sub> the ratio is two; the stationary law under H<sub>−</sub> is its reflection about $`L/2`$. With equal priors, choose minus below the midpoint and plus above it. At an integer midpoint either fixed response or a fair random tie has the same Bayes error. Define
+
+```math
+D_L=\sum_{i=1}^{L-1}2^i=2^L-2,
+\qquad
+C_L=\sum_{1\le i\lt{}L/2}2^i
+ +\frac12\,2^{L/2}\mathbf1_{\{L\ {\rm even}\}}.
+```
+
+The posterior comparison follows directly from the stationary likelihood ratio $`2^{2i-L}`$. For any statewise decision, its equal-prior contribution to error is minimized by the more likely hypothesis. Equivalently, the minimum is half the sum of the smaller of the two stationary masses at each state. Reflection then gives
+
+```math
+E_S(\varepsilon)
+=\frac{1+\varepsilon C_L}
+       {1+2^L+\varepsilon D_L},
+\qquad
+\lim_{\varepsilon\downarrow0}E_S(\varepsilon)
+=\frac1{1+2^{S-1}}.
+```
+
+Distributional convergence makes both the limiting instantaneous Bayes error and its time average equal to this stationary value. The formula does not replace the pathwise objective.
+
+**Proposition (small average error, no restoration).** For every fixed $`S\ge2`$ and $`\varepsilon>0`$, the learner above has restoration probability zero under each hypothesis.
+
+**Proof.** Under H<sub>+</sub>, state zero issues an incorrect response; under H<sub>−</sub>, state *L* does. The finite irreducible chain visits each state infinitely often almost surely, by the bounded-path argument in §7.8. Hence each hypothesis produces infinitely many incorrect responses with probability one. ∎
+
+For example, $`S=21`$ and $`\varepsilon=1/1000`$ give the exact stationary Bayes error
+
+```math
+E_{21}(1/1000)=\frac{1267}{524812787}
+\approx2.41\times10^{-6},
+```
+
+while the probability of eventual permanent correctness remains zero. The statement concerns actual repeated incorrect responses, not merely a failure to certify an otherwise correct trajectory.
+
+#### The zero-randomization limit changes the process
+
+Let $`S=3`$ and start at state one. For positive ε,
+
+```math
+E_3(\varepsilon)=\frac{1+\varepsilon}{5+2\varepsilon}.
+```
+
+At $`\varepsilon=0`$, both endpoints become absorbing. The first acquisition moves from state one to an endpoint and determines the permanent response. The error probability is then 1/3 under either hypothesis. At every fixed $`n\ge1`$, the finite-step law is a polynomial in the transition entries, so its error $`e_n(\varepsilon)`$ converges to $`e_n(0)=1/3`$ as $`\varepsilon\downarrow0`$. Therefore
+
+```math
+\lim_{\varepsilon\downarrow0}\lim_{n\to\infty}e_n(\varepsilon)
+=\frac15,
+\qquad
+\lim_{n\to\infty}\lim_{\varepsilon\downarrow0}e_n(\varepsilon)
+=\frac13.
+```
+
+The restoration probability changes as well: it is zero for every positive ε, but 2/3 at zero. Removing a positive transition changes recurrent classes. Approaching an error infimum therefore does not justify setting a parameter to zero while retaining the old qualitative conclusion.
+
+The classical finite-memory learning criterion is an asymptotic average error. For equal-prior, time-invariant randomized *S*-state tests of Bernoulli parameters $`0<q<p<1`$, the Hellman–Cover infimum is expressed using $`\gamma=p(1-q)/(q(1-p))`$ as $`(1+\gamma^{(S-1)/2})^{-1}`$. Berg, Ordentlich and Shayevitz state that criterion and the randomized infimum explicitly while studying deterministic machines. Here $`\gamma=4`$, matching the limit of the displayed family. The universal optimality assertion belongs to that literature; the calculation above proves this family's law and temporal behavior. [29][memory-origin]; [30, §I][memory-learning].
+
+A vanishing instantaneous error is also insufficient by itself: the harmonic error example in §7.4 has errors tending to zero but infinitely many errors almost surely. The majority construction instead has summable update errors. Conversely, the recovery example in §7.7 shows that finitely many bad visits almost surely need not have finite expected total. Average accuracy, convergence in probability, eventual correctness, expected error count and a finite zero-error declaration must therefore retain their separate definitions.
+
+### 7.10 Fresh switching innovations impose an irreducible conditional risk
+
+An unbounded tally can learn a fixed source frequency. It cannot predict a fresh, unobserved change after its current action has been selected. Let a binary standard evolve by
+
+```math
+h_t=h_{t-1}\mathbin{\oplus}B_t,
+\qquad t\ge0,
+```
+
+where $`\oplus`$ denotes exclusive-or and h<sub>−1</sub> is known. Before issuing *a*<sub>*t*</sub>, the controller sees h<sub>t−1</sub> exactly but not *B*<sub>*t*</sub>. Correctness means $`a_t=h_t`$. Both responses are initially stipulated safe and permitted under either next standard. [28][r20]
+
+Let $`\mathcal F_t`$ include the entire past, the selected action *a*<sub>*t*</sub>, and all randomness used to select it. The innovation is not yet observed. Assume
+
+```math
+\Pr(B_t=1\mid\mathcal F_t)=p_t,
+\qquad
+0\le p_t\le\frac12,
+```
+
+for a prescribed deterministic schedule. The next sigma-algebra contains the realized innovation and standard as well as the next selected action. Thus $`E_t=\{a_t\ne h_t\}`$ belongs to $`\mathcal F_{t+1}`$. Conditioning after action selection prevents a shared current random source from secretly predicting an innovation still described as fresh.
+
+**Theorem (switching threshold).** There exists a nonanticipating policy with only finitely many mistakes almost surely under this model if and only if
+
+```math
+\sum_{t=0}^{\infty}p_t\lt{}\infty.
+```
+
+**Proof.** Conditional on $`\mathcal F_t`$, both the last standard and the selected response are known. Therefore
+
+```math
+\Pr(E_t\mid\mathcal F_t)=
+\begin{cases}
+p_t,&a_t=h_{t-1},\\
+1-p_t,&a_t\ne h_{t-1},
+\end{cases}
+\qquad
+\Pr(E_t\mid\mathcal F_t)\ge p_t.
+```
+
+If the prescribed sum diverges, the adapted conditional theorem of §7.4 gives infinitely many mistakes almost surely for every admitted policy, including randomized policies with unbounded memory. If the sum converges, choose $`a_t=h_{t-1}`$. A mistake then occurs exactly when $`B_t=1`$. Its probabilities have finite sum, so the first Borel–Cantelli implication gives only finitely many mistakes. The policy needs only the last observed standard; it need not store the schedule or know the current value of *p*<sub>*t*</sub>. The environment's potentially time-dependent hazard law remains an explicit premise. ∎
+
+If the risks are instead endogenous or policy-dependent, the conditional lower-bound argument still applies on paths with divergent cumulative conditional risk. The deterministic-schedule existence equivalence does not prove that a greedy current predictor minimizes future endogenous risk.
+
+Several sharp changes of assumption locate this theorem's scope.
+
+**Persistent support uncertainty.** If $`0<p_t\le1/2`$ at every time, both next standards remain possible at every decision. No single response keeps every supported successor in the target. Thus there is no nonempty support-invariant target core for this response model and information timing. A summable positive schedule nonetheless permits eventual correctness almost surely. The support adversary can choose a contrary innovation at every step; almost-sure success is not sure success.
+
+**Earlier observation.** If the current *h*<sub>*t*</sub> is revealed before selection, $`a_t=h_t`$ is always correct. That conclusion belongs to an enlarged information channel.
+
+**Copied rather than fresh innovations.** Draw one bit $`Z\sim{\rm Bernoulli}(\varepsilon)`$, with $`0<\varepsilon<1/2`$, and put $`B_t=Z`$ for every time. Each unconditional flip marginal is still ε. After the first transition, the controller learns $`Z=h_0\oplus h_{-1}`$ and selects
+
+```math
+a_t=h_{t-1}\mathbin{\oplus}Z
+\qquad(t\ge1).
+```
+
+Every later response is correct. The conditional **flip probability** is now the known value $`\Pr(B_t=1\mid\mathcal F_t)=Z`$, whereas the chosen policy's conditional **error probability** is zero. These are different quantities. Summing the unchanged unconditional flip marginals would falsely invoke the fresh-innovation theorem.
+
+**Eligibility tied to the new standard.** If response *a* is permitted only when $`a=h_t`$, both alternatives remain possible whenever $`0<p_t<1`$. Neither binary response is then eligible under every supported standard. A statistical predictor is not an authorized restoration policy merely because its expected errors are small. If such uncertainty persists and only an always-permitted, nontarget abstention is available, permitted eventual correctness fails. If uncertainty ceases, that separate eventual situation must be analyzed under its actual menu.
+
+The hypotheses about standards, acquisition laws, target meanings and permissions are not observations established by these calculations. The results identify which memory and information contracts can support the specified objective, while leaving empirical identification and substantive cognitive or normative authority to their own evidence.
+
+### 7.11 Controlled observations and eventual correctness
+
+In §7.8, observations arrive without requiring an incorrect response. An inquiry can have a different structure: an action determines which observation is acquired, and the informative action may itself violate the target. Identifiability under unlimited experimentation then need not yield eventual permanent correctness. The following finite model characterizes when the available good actions can sustain the necessary discrimination. [32]
+
+#### Fixed models, acquired histories and good action sets
+
+Let Θ,A,Y be nonempty finite sets of fixed hidden models, actions and observations. For each $`\theta\in\Theta`$ and $`a\in A`$, a supplied probability vector satisfies
+
+```math
+P_{\theta,a}(y)>0,\qquad
+\sum_{y\in Y}P_{\theta,a}(y)=1.
+```
+
+The true model is chosen once. An action is issued before its observation. Conditional on the complete acquired history, the controller's private seed and the chosen action *a*<sub>*t*</sub>, the next observation has law $`P_{\theta,a_t}`$. This is a condition on fresh acquisitions. Equal one-time marginals of copied observations do not satisfy it.
+
+A controller has one common probability space (Z,ρ) for its private seed and one measurable policy
+
+```math
+\pi:Z\times(A\times Y)^*\longrightarrow A.
+```
+
+At time *t* it issues $`a_t=\pi(z,h_t)`$, where $`h_t=((a_0,y_0),\ldots,(a_{t-1},y_{t-1}))`$. The seed is independent of the fresh feedback sources, and neither its law nor the policy depends on the true model. Memory is unrestricted. The length of the history supplies the time index, so no time-homogeneity assumption is imposed.
+
+Each model supplies a fixed target set $`G_\theta\subseteq A`$. Initially every action is stipulated safe and commonly permitted; an explicit additional permission restriction is treated below. Write $`\Pr_\theta^\pi`$ for the law generated by the policy and the controlled observations. Restoration means
+
+```math
+\Pr_\theta^\pi
+ \bigl(\exists N\ \forall t\ge N:\ a_t\in G_\theta\bigr)=1
+\quad\text{for every }\theta\in\Theta.
+```
+
+The existential policy quantifier precedes the universal model quantifier. A separate constant successful action for each model does not establish this common-policy requirement. An empty target set makes restoration impossible; allowing that degenerate case will be useful when permissions are imposed. The target sets, observation laws and permission judgments remain separate supplied premises.
+
+For $`U\subseteq A`$, define
+
+```math
+E_\theta(U)=
+ \{\lambda\in\Theta:
+       P_{\lambda,a}=P_{\theta,a}\text{ for every }a\in U\}.
+```
+
+A nonempty set *U* is **self-verifying for the target at θ** when
+
+```math
+U\subseteq G_\theta,
+\qquad
+U\subseteq G_\lambda\quad
+       \text{for every }\lambda\in E_\theta(U).
+```
+
+Thus a rival that rejects any action in *U* must differ observationally on some action in *U*. The rival need not be identifiable if it accepts the whole set. Here “self-verifying” describes a property of the supplied finite model; it does not mean that the controller issues a finite certificate that its current actions are correct.
+
+**Theorem (controlled-observation restoration).** One common seeded history policy restores almost surely under every model if and only if each model has a nonempty self-verifying target set. Whenever the condition holds, a deterministic history policy suffices. [32–33]
+
+#### Necessity: transferring a recurrent set without stopping at its last exit
+
+Suppose a common policy restores. Under a fixed true model θ, let U<sub>∞</sub> be the actions used infinitely often. Finiteness of *A* makes U<sub>∞</sub> nonempty on every infinite action sequence. Restoration implies $`U_\infty\subseteq G_\theta`$ almost surely. There are only finitely many possible recurrent sets, so some nonempty $`U\subseteq G_\theta`$ occurs with positive probability. On that event, each action outside *U* occurs only finitely often. Consequently, for some deterministic *N*,
+
+```math
+F(U,N)=\{a_t\in U\text{ for all }t\ge N,
+          \text{ and every }a\in U\text{ recurs infinitely often}\}
+```
+
+has positive $`\Pr_\theta^\pi`$ probability. No last-exit time is assumed to be a stopping time.
+
+Fix $`\lambda\in E_\theta(U)`$. Include the private seed in the length-*N* prefix. For a finite history $`h=((a_s,y_s))_{s<N}`$, its joint law with the seed has the explicit form
+
+```math
+\rho(dz)
+\prod_{s\lt{}N}
+ \mathbf 1\{a_s=\pi(z,h_s)\}
+ P_{\theta,a_s}(y_s).
+```
+
+The indicator factors are identical under the two models, and every observation factor is strictly positive. Hence their seed-and-prefix laws are mutually absolutely continuous. On the part associated with a compatible history *h*, the density ratio is the positive finite number
+
+```math
+\prod_{s\lt{}N}
+ \frac{P_{\theta,a_s}(y_s)}{P_{\lambda,a_s}(y_s)}.
+```
+
+After a seed and prefix have been fixed, send the process to a common absorbing cemetery state at its first subsequent action outside *U*. The continuation kernels of these killed processes coincide: their policy is the same, and all observation laws for actions in *U* agree. Equality on finite cylinders gives equality of their continuation laws. In particular, they assign the same conditional continuation probability to staying in *U* forever and visiting each member infinitely often.
+
+Integrating that common nonnegative continuation probability against the two equivalent prefix measures transfers positivity of $`F(U,N)`$ to model λ. If some $`a\in U`$ were outside G<sub>λ</sub>, this event would contain infinitely many errors under λ, contradicting restoration. Thus $`U\subseteq G_\lambda`$ for every $`\lambda\in E_\theta(U)`$. This proves necessity for the fixed θ, and then for every model. Keeping the common seed in the prefix also proves the claim for seeded randomization without presuming a general policy-realization theorem. $`\square`$
+
+The selected SeededPolicyNecessity variant declares nonnegativity, 0≤P, where its advertised full-support necessity needs strictly positive row probabilities. Its proof still passes (hP ...).le to action-law normalization and invokes the full-support tail transfer; both final necessity declarations retain the weakened premise. Nonnegativity cannot replace the missing support condition: the one-revealing-probe control below permits a restoring policy while its full-support kernel is empty. Thus the displayed proof does not qualify necessity for zero-support rows. The strict-positive theorem, the common-seed quantifier and the separate support-recursive treatment must remain distinct, and the imported recurrence and transfer results have not been rechecked here. [A750-T50-102](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/c2b7fb3049835abd796c7d33068cc71ada0ffeba9b6f1a1a0298e94900cc1909/SeededPolicyNecessity.lean#L29-L59)
+
+**Why the private-seed rule has a common behavioral form.** The ordinary
+source review [53] also describes the reduction from a common private seed
+to a common distribution of next actions at each fully observed history.
+In this finite, full-support model the reduction can be proved directly,
+without a general disintegration theorem.
+
+For a finite history $`h=((a_s,y_s))_{s\lt{}N}`$, let
+
+```math
+C_h=\{z:\pi(z,h_s)=a_s\text{ for every }s\lt{}N\},
+\qquad
+\ell_\theta(h)=\prod_{s\lt{}N}P_{\theta,a_s}(y_s).
+```
+
+The joint-prefix formula just used says
+$`\Pr_\theta(z\in D,h)=\rho(D\cap C_h)\ell_\theta(h)`$
+for every measurable seed set $`D`$. The likelihood factor is constant
+over the compatible seeds. If $`\rho(C_h)>0`$, it is positive under every
+model, and cancellation gives
+
+```math
+\Pr_\theta(z\in D\mid h)
+ =\frac{\rho(D\cap C_h)}{\rho(C_h)},\qquad
+\kappa(a\mid h)
+ =\frac{\rho(C_h\cap\{z:\pi(z,h)=a\})}{\rho(C_h)}.
+```
+
+Neither expression depends on the true model. For
+$`\rho(C_h)=0`$, the history has probability zero under every model;
+choose any fixed distribution $`\kappa(\,\cdot\,\mid h)`$ there. The
+action alphabet is finite, so these expressions give a probability
+vector at every history. Induction on history length shows that
+sampling each next action from this vector, followed by its stipulated
+fresh observation, reproduces all finite action/observation-history
+laws of the seeded policy. The equality extends to their generated
+infinite-history laws.
+
+The result concerns the law of the observed interaction, not identity
+of private seeds or internal state. It uses the full remembered history
+including the controller's own actions, a parameter-independent seed
+law and the stated conditional observation law. A parameter-correlated
+seed or omitted private feedback would invalidate the factorization.
+The construction gives neither a bounded-memory implementation nor
+advance access to the current action's observation. The broader
+continuous-space obstruction below keeps its own explicit common
+measurable policy and continuation-kernel assumptions.
+
+The stored-stack controls make the observation boundary concrete. A policy receiving only its private seed and acquired history cannot inspect the stored stack. If two stacks agree on every action in U, induction on the evaluator gives identical observed histories, since outside-U feedback comes from the same oracle. Yet full traces can differ already in their initial stored state: the Boolean example changes only an unused stack entry. A selector that directly reads that entry cannot be represented by the seed/history interface, as the same empty history and seed would have to select both Boolean values. Consequently observation noninterference does not identify the full-state traces or justify substituting model-specific unused-stack laws for a theorem requiring one common initial law. The fixed three-action query-count examples remain authored checks, not received execution. [A750-F50-004](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/ae702ad1bd3619378f0972f267099e0b1f3f0a103a4ac6280944034903c6714e/BoundaryControls.lean#L7-L24) [A750-F50-004](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/ae702ad1bd3619378f0972f267099e0b1f3f0a103a4ac6280944034903c6714e/BoundaryControls.lean#L26-L70)
+
+<a id="conditional-seed-feedback-product"></a>
+
+The product-source refinement separates two facts about restarting a seeded policy. For a fixed positive acquired history h, its input event is the rectangle C_h×F_h of compatible private seeds and compatible feedback. Normalized restriction of the original independent product therefore factors as
+
+```math
+(\rho\otimes\nu)(\,\cdot\mid C_h\times F_h)
+ =\rho(\,\cdot\mid C_h)\otimes\nu(\,\cdot\mid F_h).
+```
+
+The identity follows by evaluating measurable rectangles and cancelling the two positive finite normalizing masses. The seed factor is the common residual seed already derived above; positivity of each compared prefix suffices for this cancellation even if unrelated rows contain zeros. This observation does not remove the full-support premise from the restoration necessity theorem. In the source's normalized-restriction convention an impossible prefix gives the zero measure, not a probability posterior. [Q250E-153] [Q250E-141]
+
+Every measurable function of the feedback, including the shifted unused row-oracle tail, consequently remains independent of the residual seed under that conditional input law. Its marginal in `posterior_seed_unused_tail_product` is explicitly the pushforward of **conditioned feedback**. The theorem does not itself identify that marginal with a fresh iid oracle. Fresh-tail identification and equality with the restarted policy's original history law are further distributional steps; conditional product structure alone cannot replace them. This is a distinction between two probability identities, not an additional independence assumption imposed on the observed action count. [Q250E-141]
+
+The necessity controls separate acquisition, readout and policy quantifiers. Two independent fair feedback slots have compatibility mass 1/4, whereas repeating the same slot gives 1/2; the request-key declarations therefore retain distinct consumed indices for repeated inside actions and successive outside actions. On an actual run, the current action is read from the shifted, newly extended history, independently of the default value. An arbitrary trace with constant selected action but unbounded query counter can lie in the action tail event without belonging to the finite-query trace event. Finally, one common private-seed policy cannot serve opposite singleton targets under the same fair observation rows. The separate zero-support revealing probe only supplies an explicit failure of a self-verifying good support, not an extension of the full-support necessity theorem. These are import-relative control declarations, not repaired feedback-key definitions or newly observed runs. [NEXT250-V25-101](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/92e80539aa341b60fc80c6c950290bf4030ce5f0fa8f726a51f76098f6fe2595/NecessityControls.lean#L17-L50) [NEXT250-V25-101](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/92e80539aa341b60fc80c6c950290bf4030ce5f0fa8f726a51f76098f6fe2595/NecessityControls.lean#L52-L93) [NEXT250-V25-101](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/92e80539aa341b60fc80c6c950290bf4030ce5f0fa8f726a51f76098f6fe2595/NecessityControls.lean#L95-L142)
+
+The retained FeedbackRequests body has a separate local freshness discrepancy: its outside-U branch assigns every request the key inr 0, while its nodup/injectivity proof and branch witness use the outside-action count. A history with two outside-U acquisitions repeats that key. The source's request-family declarations therefore do not by themselves supply the distinct-slot condition needed for the probability argument; this does not change the conditional product identity above. [Exact retained source](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/156650deb9e1da991c644f8cdfb984f2bd270d12db3ba755153cc133b0aa7568/FeedbackRequests.lean)
+
+[Q250E-153]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/9608772a6948c3dfb69d95659d27b5f6b961aece08ccc09afc594b63cd264ba6/ResidualSeedPosterior.lean
+[Q250E-141]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0f37e47723087f1ad72667012a3abac927ae29162a14625cc58dfae754346115/PosteriorFeedbackProduct.lean
+
+#### A constructive policy with the correct physical clock
+
+Choose one nonempty self-verifying set U<sub>λ</sub> for each candidate λ, and fix an ordering of its elements. Its ordered list is a plan. At a completed-plan boundary, compute the acquired likelihood
+
+```math
+L_t(\lambda)=\prod_{s\lt{}t}P_{\lambda,a_s}(y_s),
+```
+
+choose a maximizing candidate using a fixed tie rule, and load its plan. Execute one action at a time until that plan is empty, acquiring and recording fresh feedback after every action. Then choose a new maximizing candidate from the enlarged history. A change of likelihood ranking during a plan does not cancel its remaining actions. [33]
+
+This is a history policy, including on histories it would not itself generate. Start its queue at the plan chosen from the empty likelihood record. Upon appending any action/observation pair, remove one queue element; if the queue becomes empty, refill it using the likelihood of the enlarged record. On actual histories, the recorded action is the queue head. On arbitrary histories, the same recursion still defines a nonempty queue. Every plan is nonempty and finite, so the policy always has an action and never needs an arbitrary empty-queue default.
+
+For the probability argument, fix θ and take independent stacks $`(Y_{a,k})_{k\ge1}`$ with law P<sub>θ,a</sub>, one stack for each action. On its *k*th use, action *a* consumes Y<sub>a,k</sub>. The controller accesses no unused coordinate. Induction on acquired histories shows that each consistent finite history has exactly the product probability prescribed by the controlled-observation model: each new coordinate is independent of those already acquired and has the required action law. Thus this stack construction generates the actual policy law, rather than a different law whose good behavior is merely assumed to transfer. The general probability-law comparison in §§7.5–7.6 retains its broader scope.
+
+The exact CanonicalBlockPolicy variant passes historyCount(a)+1 to its candidate likelihood, while its maximizing statement compares the acquired historyCount(a) and its locality premise fixes only entries i<historyCount(a). Its displayed proof then invokes a greedy maximum for the shorter score. Under the prefix-product interpretation used here, an empty history already exposes one unused entry per action: two strictly positive Bernoulli candidates favouring opposite symbols can change the selected candidate when that unread symbol changes. The fixed finite-list tie rule and countable-history measurability argument do not establish acquired-prefix locality. Consequently this variant does not supply the claimed causal maximizer or its downstream block-policy bridge as written; no compiler outcome or validation of imported likelihood definitions is claimed. [SUB-P21-014](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/4f2a561fe739524c95b0b6618e03a0de31f9e03d38aa9d51ac59fd6c6db99d50/CanonicalBlockPolicy.lean#L51-L122) [SUB-P21-014](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/4f2a561fe739524c95b0b6618e03a0de31f9e03d38aa9d51ac59fd6c6db99d50/CanonicalBlockPolicy.lean#L128-L205)
+
+Two distinct micro-policy variants lose information rather than look ahead. MicroLikelihood defines chooseMLE by scoring the empty history for every supplied h, although its maximizing lemma invokes the score at h. Under the ordinary acquired-product interpretation, the resulting fixed tie choice need not maximize a later nonempty record. MicroReplay separately defines macroHistory by feeding the selected plan with its last action removed, then uses full-plan queue and length lemmas: for a singleton plan its macro history stays empty while the claimed length increases by one. The acquired-index micro recursion and its independent physical-history interface are not thereby replaced. These exact bodies do not supply the displayed acquired-history maximizer and completed-block bridge as written; neither a compiler result nor verification of imported likelihood or queue definitions is asserted. [AF750-Q4-152](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/c9741b6fa1f08376196ead3e9e1ace705ded0220f67eb66d0e4bb060f7f5ecfe/MicroLikelihood.lean#L11-L20) [AF750-Q4-156](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/c9e5054de45ef569359c12ea43339144e0c1d319da9237547d8fbfc2ff2e46c4/MicroReplay.lean#L69-L104) [AF750-Q4-156](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/c9e5054de45ef569359c12ea43339144e0c1d319da9237547d8fbfc2ff2e46c4/MicroReplay.lean#L109-L117)
+
+The more general raw-tape support source retains a strict-positivity defect that must not be carried into this argument. Its seeded_tape_positive_symbol_recurs declaration assumes only 0≤P(a,y), but its divergence-of-event-masses proof uses that hypothesis as strict positivity. A normalized row assigning probability zero to y is a counterexample to the declared recurrence conclusion. With P(a,y)>0, the intended independent-coordinate Borel–Cantelli argument gives recurrence on each fixed raw tape, before any adaptive policy consumes it. The later all-tapes statement uses this stricter premise but depends on the defective helper; it is not thereby a validated result of this exact body. Its separate support argument removes every zero-mass symbol at each coordinate and takes a countable intersection. Neither raw-tape recurrence nor support alone guarantees that a policy samples any given tape infinitely often. These are source-local mathematical distinctions, not a fresh build or a silent repair. [NEXT-R18-235](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/491febded1033200e89f8c8ef72537ff319d9797520249e39ba9f3a2401ad46f/RawTapeRecurrence.lean#L17-L104)
+
+The retained SequentialTapeConsumption body shifts its count by one: countBefore is actionCount of the acquired history plus 1, yet countBefore_zero immediately asserts that it is zero. A natural number plus one cannot be zero, and the asserted count≤time bound already fails at time zero. Its every-index consumption declaration also requires an occurrence with countBefore=0. Consequently the displayed least-crossing and receipt/history arguments cannot establish sequential consumption from index zero for this definition. Monotonicity or recurrence of the raw tape does not remove the offset, and recurrence still needs a separate premise that the action is selected infinitely often. This is a definition/theorem mismatch in the exact source, not a newly observed compiler failure or a claim that adaptively selected counts are iid. [NEXT250-Q25-083](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8eb5bdff40d51197ee1ae3cf528f48d42648d59fb349a48ef0dc4a665a7e58bf/SequentialTapeConsumption.lean#L11-L36) [NEXT250-Q25-083](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8eb5bdff40d51197ee1ae3cf528f48d42648d59fb349a48ef0dc4a665a7e58bf/SequentialTapeConsumption.lean#L38-L103)
+
+Another sequential-tape variant replaces the action count by the physical clock itself: countBefore(π,z,a,n)=n for every action a. Its successor equation still increments only when a is selected, so an unselected action would require n+1=n. With an action selected only at even times, an odd tape index cannot have that count at a selected occurrence, despite infinitely many selections. Here stackReceipt syntactically uses countBefore, but that definition makes it a physical-time read nonetheless. The least-crossing, recurrent-symbol and next-history arguments therefore do not establish sequential consumption as written. This is distinct from both the earlier plus-one offset and the separate receipt-coordinate mutation, and neither raw-tape recurrence nor a fresh compiler result is being inferred. [A750-S50-050](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/b87729ed3f2cbb34349b52e1c1f11abd6047bacc9739d1af231b89b1a7a5d6b0/SequentialTapeConsumption.lean#L11-L36) [A750-S50-050](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/b87729ed3f2cbb34349b52e1c1f11abd6047bacc9739d1af231b89b1a7a5d6b0/SequentialTapeConsumption.lean#L38-L103)
+
+
+Let $`N_a(t)`$ count uses of action *a* before time *t*. The acquired likelihood satisfies the exact identity
+
+```math
+\log\frac{L_t(\theta)}{L_t(\lambda)}
+ =\sum_{a\in A}\sum_{k=1}^{N_a(t)}
+     \log\frac{P_{\theta,a}(Y_{a,k})}
+                    {P_{\lambda,a}(Y_{a,k})}.
+```
+
+Multiplicity and actual acquisition counts matter in this equation. Replacing repeated uses by set membership, reusing a stack's first observation, or counting plans instead of actions changes the experiment.
+
+The retained HistoryLikelihood source makes this distinction concrete but contains a local mismatch. Its unrestricted feed_count declaration adds only the membership indicator of a in the execution list, even though its one-step count recurrence increments on every occurrence and its final likelihood bridge uses as.count a. Executing [a,a] from empty history therefore requires count two rather than the declared one. The nonduplicating finite-support specialization has a separate legitimate reason for using an indicator; that reason does not extend to arbitrary lists. The fresh-coordinate likelihood update and replay declarations must be kept separate from the faulty unrestricted count bridge. These are exact-source inspection findings, not a fresh compiler or dependency validation. [Baseline250 source 64](https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/research/t20-v6-20261012/sources/26750c364c4dfd7b04279f3d9fad6f45fe992c234b7f35ff2e9d198e10470b1e/HistoryLikelihood.lean)
+
+For each action, the strong law gives the limiting average of its log ratio as
+
+```math
+D_{\theta,\lambda}(a)
+ =\sum_{y\in Y}P_{\theta,a}(y)
+       \log\frac{P_{\theta,a}(y)}{P_{\lambda,a}(y)}.
+```
+
+This finite-alphabet strong law follows by applying the indicator argument in §7.8 to each symbol. All log increments are bounded because the alphabets are finite and the probabilities are positive. Jensen's inequality for the strictly concave logarithm gives $`D_{\theta,\lambda}(a)\ge0`$, with equality exactly when the two probability vectors agree: apply it to $`P_{\lambda,a}(y)/P_{\theta,a}(y)`$, whose P<sub>θ,a</sub>-weighted mean is one.
+
+Work on the probability-one intersection of these finitely many strong-law events. For every informative action, a sufficiently long stack-prefix sum is at least half its positive mean times its length. An action sampled finitely often contributes an eventually fixed finite amount; a noninformative action contributes zero. It follows that the total log ratio tends to positive infinity whenever at least one distinguishing action is sampled infinitely often. This reasoning uses complete stack-prefix limits and then evaluates them at the actual counts; it does not assume that adaptively selected observations form an unconditioned random subsequence.
+
+The prefix argument has a slightly more general pathwise form. Write S_a(n) for the log-score sum of the first n observations in action a's stack. On one common probability-one event, every informative action has S_a(n) tending to positive infinity, while an action with identical compared laws has S_a(n)=0. A real sequence tending to positive infinity has a range bounded below: its tail exceeds a fixed threshold, and its finitely many earlier terms have a finite minimum. Thus every action's prefix-score range has a lower bound on this event.
+
+Now choose any family of natural-valued prefix clocks N_a(t). They need not be monotone, measurable or chosen independently of the sample path. If N_b(t) tends to infinity for at least one informative action b, then S_b(N_b(t)) tends to infinity, and the sum over the remaining finitely many actions stays bounded below. Consequently the total sampled prefix score tends to infinity. The probability-one event is selected before quantifying over all clocks. This strengthens the actual-count argument without asserting that arbitrary clocks are causally implementable. It concerns complete prefixes, not selected nonprefix samples, and requires a distinguishing clock to tend to infinity, not merely be unbounded along a subsequence. Strict positivity of the compared finite laws remains necessary for this logarithmic theorem. [N250-056]
+
+
+Call a candidate λ harmful under θ if $`U_\lambda\nsubseteq G_\theta`$. Self-verification of U<sub>λ</sub> implies that some $`b\in U_\lambda`$ distinguishes λ from θ: otherwise $`\theta\in E_\lambda(U_\lambda)`$ would require $`U_\lambda\subseteq G_\theta`$. If this harmful candidate were selected at infinitely many plan boundaries, every action in its plan, including *b*, would be executed infinitely often. The log ratio above would then tend to positive infinity. Eventually $`L_t(\theta)>L_t(\lambda)`$, so λ could no longer maximize likelihood at a boundary. This is a contradiction.
+
+Only finitely many harmful candidates exist, and each is chosen for finitely many plans almost surely. If *T*<sub>*j*</sub> is the start of plan *j*, then
+
+```math
+T_0=0,\qquad
+T_{j+1}=T_j+|U_{\lambda_j}|,
+\qquad 1\le |U_{\lambda_j}|\le |A|.
+```
+
+These intervals cover physical time and their endpoints tend to infinity. After the finitely many harmful plans have finished, every actual action belongs to G<sub>θ</sub>. The physical cutoff is the sum of the preceding plan lengths, not the number of plans. The same deterministic queue policy works under every true model, completing the sufficiency proof. $`\square`$
+
+The earlier construction selects a likelihood maximizer after every action and keeps a separate persistent cyclic pointer through each candidate's set. It is another valid policy: infinitely many selections of a harmful candidate again force every member of its cycle to be used infinitely often, and the same likelihood contradiction applies. Its persistent pointers must not be replaced by restarting the chosen plan at each action. The block policy just proved is the one realized by the later physical-history construction; the two algorithms are not claimed to have identical action laws. [32–33]
+
+#### The greatest good set and a finite decision procedure
+
+The union of two self-verifying sets for θ is self-verifying. A rival agreeing on the union agrees on each set and therefore accepts both. There is consequently a unique greatest such set, with the empty set used when none exists. It can be found without enumerating all subsets.
+
+Start with $`U_0=G_\theta`$ and iterate
+
+```math
+U_{k+1}
+ =U_k\cap\bigcap_{\lambda\in E_\theta(U_k)}G_\lambda.
+```
+
+The operation is contracting and monotone. If $`V\subseteq U`$, then $`E_\theta(U)\subseteq E_\theta(V)`$; hence every member surviving the intersection for *V* also survives it for *U*. Any self-verifying $`V\subseteq G_\theta`$ remains in every iterate: a rival agreeing on *U*<sub>*k*</sub> agrees on *V* and accepts all its actions. After at most $`|G_\theta|`$ strict deletions, the sequence stabilizes at a set K<sub>θ</sub>. A nonempty fixed point satisfies precisely the self-verification condition, and the preceding inclusion shows that it contains every other self-verifying set. Therefore
+
+```math
+\text{common almost-sure restoration exists}
+\quad\Longleftrightarrow\quad
+K_\theta\ne\varnothing\text{ for every }\theta.
+```
+
+Each deletion has a finite witness: a rival that agrees on every currently retained action but rejects the deleted action. The witnesses must be checked at their actual elimination stages. For $`n=|\Theta|`$, $`m=|A|`$ and $`d=|Y|`$, direct repeated rational-vector comparison takes $`O(n^2m^2d)`$ rational comparisons over all models. This counts comparisons of supplied exact probabilities, not bit operations, acquisition costs or authentication work. For arbitrary real inputs, exact equality and likelihood comparison remain mathematical operations; no general effective procedure for presenting such reals is assumed.
+
+Two rounds can be essential. In the following table, entries are the probabilities of observing one, with $`Y=\{0,1\}`$:
+
+| Model | G<sub>θ</sub> | Action *a* | Action *b* |
+|---|---|---:|---:|
+| 0 | $`\{a,b\}`$ | 1/2 | 1/2 |
+| 1 | $`\{a\}`$ | 1/2 | 1/2 |
+| 2 | $`\{b\}`$ | 1/2 | 2/3 |
+
+For model zero, the first step removes *b* because model one agrees on both actions and rejects *b*. Once only *a* remains, model two also becomes indistinguishable and removes *a*. Thus $`U_0=\{a,b\}`$, $`U_1=\{a\}`$, $`U_2=\varnothing`$. A single filtering pass would return a false positive.
+
+Three monotonicity statements follow directly from valid-set inclusion. Adding rival models can only shrink an old model's greatest set. Enlarging all target sets can only enlarge these sets. Applying a common observation garbling at each action preserves old equalities of observation laws and can add new equalities, so it can only shrink the greatest sets. The restoration interpretation of the last statement requires the garbled model to retain the theorem's stated observation hypotheses. None of these order statements selects the true target or establishes its authority. [32]
+
+#### A fixed permission menu
+
+Let $`\Gamma\subseteq A`$ be a supplied common static menu. Require $`\pi(z,h)\in\Gamma`$ for every seed and every finite history, including histories the policy never generates. Such a policy with almost-sure restoration under every model exists exactly when the greatest-set calculation for the restricted targets
+
+```math
+G_\theta^{\Gamma}=G_\theta\cap\Gamma
+```
+
+is nonempty for every model. [33]
+
+For necessity, all-time menu membership and eventual target membership imply eventual membership in $`G_\theta^\Gamma`$, so the theorem applies. For sufficiency, use its nonempty greatest sets as the queue plans. Every initial plan and every replacement plan lies in Γ, and every residual queue is a nonempty suffix of such a plan. Induction on arbitrary finite histories proves that every issued action is in Γ. This includes malformed histories containing earlier actions outside the menu. The queue never empties at a decision, so an out-of-menu fallback value cannot be used. Eventual membership in the restricted target implies eventual membership in the original target.
+
+If Γ is empty or some target misses it, no such policy exists. Early target errors may still be permitted; eventual correctness alone does not establish all-time permission. The result concerns a fixed common menu. History-dependent or model-dependent permissions require another analysis, and no statistical concentration result authenticates the menu's authority.
+
+#### Positive and negative cases
+
+**Information available only through bad actions.** Take two models, actions r<sub>0</sub>,r<sub>1</sub>,q, and $`G_0=\{r_0\}`$, $`G_1=\{r_1\}`$. Both repair actions emit a fair bit under either model. The probe *q* emits a Bernoulli bit of parameter 1/3 under zero and 2/3 under one. All actions are permitted, but *q* is target-bad under both models. Neither singleton target is self-verifying, so no common almost-surely restorative policy exists, even with unrestricted memory and adaptive probing.
+
+Nevertheless, for any $`\delta>0`$, take $`2m`$ probe samples and commit to their majority, with *m* chosen so that $`(8/9)^m\le\delta`$. The already proved calculation in §7.8 gives restoration probability at least $`1-\delta`$ under both models. Only finitely many probe actions occur, but a wrong commitment makes infinitely many subsequent errors. Arbitrarily high finite-confidence success is different from one probability-one guarantee. Infinite probing identifies the model almost surely and fails restoration because the probes remain bad. [32]
+
+**Good actions that sustain discrimination.** If both *r*<sub>0</sub> and *r*<sub>1</sub> instead have different positive observation laws under the two models, each singleton target becomes self-verifying. The constructive policy restores while continuing to acquire information through its eventual good actions. If only *r*<sub>0</sub> is informative while *r*<sub>1</sub> remains indistinguishable, only the first target has a valid set; there is still no policy restoring under both. The quantifier over every possible true model is essential.
+
+**Correct decisions without exact identification.** If two models have identical observation laws at every action but both accept *c*, the constant policy *c* restores under both. Their disagreement about other actions and their unidentified model labels do not obstruct this decision. Conversely, identical complete observation laws and disjoint target sets give empty greatest sets, even though each model individually admits a successful constant action.
+
+**Why a plan cannot be restarted after every observation.** Let $`G_0=\{a,b\}`$ and $`G_1=\{c\}`$. At *a* both models emit a fair bit; at each of b,c they emit Bernoulli bits with respective parameters $`1/3,2/3`$. Both target sets are self-verifying. Choose model zero in a likelihood tie and order its plan as (a,b). A rule that recomputes a maximizer after every action and always restarts its plan chooses *a* forever: those observations never break the tie. It therefore fails under model one. The queue executes *b* before replanning, and the persistent-pointer alternative also eventually reaches *b*. Their proofs rely on those actual actions, not just the existence of an informative member in an unexecuted plan.
+
+The exact MicroQueue variant exhibits that restart problem in its definition. On a nonempty history it computes the old queue's tail but discards it and returns plan(choose(newHistory)) unconditionally. With a constant two-action plan [a,b] and a≠b, the next queue is again [a,b], whereas queue_cons requires the nonempty suffix [b]. Thus the residual-queue and partial-block replay equations do not follow from the displayed recursion. Nonemptiness can still follow from nonempty plans, and the separate feed recursion uses the acquired action count for its next receipt; neither fact restores completion of a chosen block before replanning. This is distinct from the MicroReplay source's repeated-zero feedback index and is a source-text comparison rather than an executed rejection. [NEXT250-Q25-090](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8f98b9e9df2ef67b478e18846f2fac649bde98fab9a68fdb504970822a09dbe2/MicroQueue.lean#L12-L37) [NEXT250-Q25-090](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8f98b9e9df2ef67b478e18846f2fac649bde98fab9a68fdb504970822a09dbe2/MicroQueue.lean#L39-L80)
+
+The micro-policy transfer isolates a useful pathwise bridge: under nonempty plans and the supplied queue replay equations, each action before a macro boundary belongs to that block, and the macro-history length equals cumulative block length. Its final eventual-good proof, however, chooses the block cutoff N itself as a physical-time cutoff and invokes late_index from t≥N. Nonempty blocks do not justify that conversion: if the first block has length100, physical time1 is still in block0 even when the eventual-good block cutoff is1. The ordinary transfer can instead start after the cumulative length of the first N blocks. This is a gap in the displayed cutoff argument, not a counterexample to eventual transfer with the correct boundary; the imported late-index and replay interfaces were not separately verified. [A750-S50-054](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/b8b3c0f069841b31cf4018a89bf5fa85d0820701da2ddab8ad21bf0ef95b64f7/MicroPhysical.lean#L16-L52) [A750-S50-054](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/b8b3c0f069841b31cf4018a89bf5fa85d0820701da2ddab8ad21bf0ef95b64f7/MicroPhysical.lean#L54-L75)
+
+**Freshness and permissions remain separate.** Copying one biased root bit forever retains the same one-time marginals but violates the conditional fresh-observation premise; the common positive-probability report words give the impossibility proved in §7.8. Likewise, if only a universally licensed abstention survives the common menu and it belongs to neither target, restricting the targets to that menu yields empty greatest sets. Neither many repeated reports nor a high likelihood supplies a missing acquisition or permission.
+
+**Zero probabilities change the criterion.** Keep the opposing singleton targets and uninformative repair actions in the first example, but make *q* reveal the true model exactly. One probe followed by the corresponding repair restores surely. The singleton good sets still fail the equality-based condition, because their own observation laws agree. The finite-prefix absolute-continuity premise has now failed: the probe has disjoint outcome supports. This is a counterexample to extending the stated necessity beyond its full-support domain; separate constructive results with zero probabilities do not establish the same unrestricted equivalence.
+
+#### A general obstruction after informative probing ends
+
+The deterministic-prefix argument has a useful extension beyond finite action spaces. Fix two models on common standard Borel action, observation and controller-record spaces. Fix one common measurable causal policy, including its randomization, and the corresponding regular continuation kernels. The record contains the acquired history and all private state needed for future policy behavior; its update rule and future randomization kernels are common. Let *R* be a measurable class of nonprobe actions. Assume that the controlled observation kernels agree under both models whenever an action in *R* is chosen at a common record. Assume also that their complete finite-prefix laws are mutually absolutely continuous. Finally, let B<sub>θ</sub>,B<sub>λ</sub> be disjoint measurable successful-tail events, each of which entails that only finitely many actions fall outside *R*. Then no common policy has probability-one success under both models. [32, §4]
+
+To prove this, suppose $`\Pr_\theta^\pi(B_\theta)=1`$. For some deterministic *N*,
+
+```math
+\Pr_\theta^\pi
+ \bigl(B_\theta\cap\{a_t\in R\text{ for all }t\ge N\}\bigr)>0.
+```
+
+Let $`\mu_\theta^N,\mu_\lambda^N`$ be the prefix laws. Kill the future process on leaving *R*. Equality of the common policy and nonprobe kernels gives one measurable subprobability continuation kernel *Q*<sub>*N*</sub> under both models. For the indicated full-path event, including its prefix-dependent success condition, its probabilities are
+
+```math
+\int Q_N(h,B_\theta)\,\mu_\theta^N(dh)
+\quad\text{and}\quad
+\int Q_N(h,B_\theta)\,\mu_\lambda^N(dh).
+```
+
+The first is positive, and $`\mu_\theta^N\ll\mu_\lambda^N`$ makes the second positive. The transferred paths lie outside B<sub>λ</sub>, contradicting probability-one success there. Standard Borel spaces and the specified common continuation kernels make the disintegration and measurable-kernel statement meaningful; equivalent finite prefixes by themselves do not make arbitrary infinite-tail laws equivalent. No conditioning on the final probe is used. $`\square`$
+
+An independently proved fact that increasingly accurate repair sequences encode the hidden norm can supply the disjoint success events in this proposition. The proposition does not establish that geometric encoding or authenticate the norm-to-observation relation. It also does not exclude a finite-confidence rule, a singular revealing probe, or continued informative target-good behavior, all of which alter its premises.
+
+Controlled testing and robust policies have substantial antecedents. Bovy and collaborators study one policy under a fixed but unknown member of a finite family of partially observed models, with finite-horizon and discounted reward criteria and linear-program constructions. [34] Kaufmann, Cappé and Garivier give an adaptive bandit change-of-measure inequality at an almost-surely finite stopping time. [35, Lemma 1] Those settings help locate the present comparison; the last informative probe is not automatically a stopping time to which that lemma applies. The qualitative target-dependent criterion here also retains the distinction from the common observed-state parity objective discussed in §7.8. No historical priority claim follows.
+
+The finite greatest-set test and the infinite-time policy theorem answer different computational questions. The policy uses growing acquired likelihoods; it supplies no general finite-memory bound, deterministic last-error time, finite zero-error declaration, expected physical error budget or arbitrary-real implementation. In particular, the historical finite enumeration and formal implementation evidence retain their own source and execution boundaries. The mathematical result concerns the stated observation laws, targets and permissions; empirical truth, normative warrant and the unfinished broader account of collective inquiry require their own arguments.
+
+---
+
+## Archival Provenance
+
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.

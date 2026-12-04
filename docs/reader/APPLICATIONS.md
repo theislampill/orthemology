@@ -1,6 +1,6 @@
 # Applications and interpretation boundaries
 
-> **Reader candidate.** [Scope and review state](../project-closure/reader-refactor-issue-35/PROGRESS.md). Each cited work retains its own scientific standing.
+> **Reader candidate.** [Scope and review state](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/reader-refactor-issue-35/PROGRESS.md). Each cited work retains its own scientific standing.
 
 [Atlas](RESEARCH-ATLAS.md) · [Works](PAPER-CATALOGUE.md) · [Results](RESULT-INDEX.md) · [Frontiers](CURRENT-FRONTIERS.md) · [Applications](APPLICATIONS.md) · [Verification](VERIFICATION-GUIDE.md)
 
@@ -19,7 +19,7 @@ The [application work catalogue](PAPER-CATALOGUE.md#application-studies-contract
 | Coordinate people or software | [Coordination records](#coordination-records) · [agentic outlines](#agentic-coordination-and-writeback-outlines) |
 | Interpret incomplete or occurrence-dependent evidence | [Joint feasibility across avenues](#joint-feasibility-across-avenues) |
 | Design an empirical study or use a reanalysis | [Collective observations](#designing-a-collective-observation-without-claiming-attribution) · [reanalysis](#using-a-reanalysis-without-turning-it-into-causal-attribution) |
-| Reuse an answer, instruction or restoration proposal | [AR8R authority and persistence](#ar8r-applications-the-answer-its-authority-and-its-persistence) |
+| Reuse an answer, instruction or restoration proposal | [Restoration-Programme authority and persistence](#restoration-programme-applications-the-answer-its-authority-and-its-persistence) |
 
 ## Choose the repair after separating the defects
 
@@ -164,13 +164,13 @@ The next design decision is therefore what service is needed: a known-gap fixed-
 
 ## Using a reanalysis without turning it into causal attribution
 
-The [portable reanalysis work](PAPER-CATALOGUE.md#portable-reanalysis-and-the-paired-comparison) offers a concrete pattern: preserve the paired experimental unit and comparison direction, check input identities before parsing, retain the specified weighting and missingness treatment, compare separately written numerical cores, and expose only the declared aggregate output. Its [driver](../../experiments/orthemology-v5-successors/source-store/20110e73fd822e21651064578946cdf910edc493c973953b2c7d1bb74481dd94/reanalyse.py) checks timing missingness without using it to remove response observations, and protects the input files against output overwrite, including a hard-linked destination.
+The [portable reanalysis work](PAPER-CATALOGUE.md#portable-reanalysis-and-the-paired-comparison) offers a concrete pattern: preserve the paired experimental unit and comparison direction, check input identities before parsing, retain the specified weighting and missingness treatment, compare separately written numerical cores, and expose only the declared aggregate output. Its [driver](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/20110e73fd822e21651064578946cdf910edc493c973953b2c7d1bb74481dd94/reanalyse.py) checks timing missingness without using it to remove response observations, and protects the input files against output overwrite, including a hard-linked destination.
 
 That procedure can reproduce the supported performance contrast without recovering the unrecorded private responses in immediate discussion. The [linked-observation design](#designing-a-collective-observation-without-claiming-attribution) is a distinct proposal for discriminating specified mechanisms; it is not a finding already latent in a second copy of the aggregate. A repeat computation is not another participant sample.
 
 ## Assessing a supported continuation claim
 
-The report's [finite-construction assessments](../../experiments/orthemology-v5-successors/source-store/69051582e889b364891ee1e6b59782fe025c0334eaa423e9fd822e5f256f08ee/Orthemology_Fifteenth_Research_Final_v1_20261005.md#finite-construction-and-renewed-function) supply a useful claim ladder: a running successor; renewed ability to perform the declared construction role; preservation or adequate reacquisition of consequential state; further continuation; and independence from a specified source or support. Evidence for one level should not be made to answer all the others. Nor should support dependence erase a narrower capacity actually evidenced.
+The report's [finite-construction assessments](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/69051582e889b364891ee1e6b59782fe025c0334eaa423e9fd822e5f256f08ee/Orthemology_Fifteenth_Research_Final_v1_20261005.md#finite-construction-and-renewed-function) supply a useful claim ladder: a running successor; renewed ability to perform the declared construction role; preservation or adequate reacquisition of consequential state; further continuation; and independence from a specified source or support. Evidence for one level should not be made to answer all the others. Nor should support dependence erase a narrower capacity actually evidenced.
 
 This connects to [governed learning and transport](#learning-without-silently-changing-the-analysis): preserving an executable role does not automatically transport every claim, commitment or analysis binding. The report's two external-study assessments remain at their own protocols and witnesses. This guide does not execute self-replication, endorse the agentic outlines as deployed systems or claim a same-person criterion.
 
@@ -192,9 +192,9 @@ For a revision of the testing method itself, the source separately asks whether 
 
 ## Refinement budgets and licence renewal
 
-The source's [fair-bit example](../../experiments/orthemology-v5/mathematics/REFINEMENT_CALCULUS.md#3-infinite-chain-a-necessary-residual) has zero defect at every finite observation and defect one at the complete stream. A prefix-testing service cannot claim that its finite checks establish the stronger full-stream certificate. Conversely, an almost-surely terminating observation with countably many outputs is a different, zero-defect outcome object under these assumptions.
+The source's [fair-bit example](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/REFINEMENT_CALCULUS.md#3-infinite-chain-a-necessary-residual) has zero defect at every finite observation and defect one at the complete stream. A prefix-testing service cannot claim that its finite checks establish the stronger full-stream certificate. Conversely, an almost-surely terminating observation with countably many outputs is a different, zero-defect outcome object under these assumptions.
 
-For reuse, the [operational transport theorem](../../experiments/orthemology-v5/mathematics/ABSTRACT_OWOU.md#4-exact-licence-transport-theorem) explains why disabling and re-enabling a permission cannot revive an old captured version. A new semantic transport proof may justify reissue, but is not itself the old licence. These are source-model illustrations, not measured deployments or a theorem about distributed revocation.
+For reuse, the [operational transport theorem](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/ABSTRACT_OWOU.md#4-exact-licence-transport-theorem) explains why disabling and re-enabling a permission cannot revive an old captured version. A new semantic transport proof may justify reissue, but is not itself the old licence. These are source-model illustrations, not measured deployments or a theorem about distributed revocation.
 
 ## Delivering a controller without changing what it observes
 
@@ -252,22 +252,22 @@ An agent adapting a proof to a new context can use the [raw substitution theorem
 
 A translation that needs rule-construction history should retain the [explicit old-rule tree](PAPER-CATALOGUE.md#typed-telescopes-with-derived-heterogeneous-soundness), not promise to recover it from an erased Prop proof. The [recursive-All comparison](PAPER-CATALOGUE.md#recursive-dependent-all-with-two-distinct-binder-sorts) broadens admissible retained trees without changing the nucleus's earlier restriction. These are proof-level capabilities; delivering a parser or serialised certificate transformer remains a separate engineering obligation. A term's correct outputs alone do not discharge the [source representation question](PAPER-CATALOGUE.md#an-identity-application-without-a-normal-unapplied-source).
 
-[sound]: ../../research/t20-v6-20261012/sources/55bc1626342a1d5863ec271f64a121bc1615aa796a542b513f042f536a2c1810/sound-reason-epistemology.md
+[sound]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/55bc1626342a1d5863ec271f64a121bc1615aa796a542b513f042f536a2c1810/sound-reason-epistemology.md
 [concrete]: ../../companion/CONCRETE-AND-SOUND-REASON.md
-[retained]: ../../research/t20-v6-20261012/research-v6/foundations/retained_passage40/REPORT.md
-[coordination]: ../../experiments/orthemology-v5-successors/source-store/c77bb25b5b3072294a16fb8678441c30a62ec917cad59957193350af80973ff7/BOUNDED_COORDINATION_INFORMATION_v1.md
-[join]: ../../research/t20-v6-20261012/research-v6/root_math/occurrence_feasibility_join/REPORT.md
-[occurrences]: ../../experiments/orthemology-v5-successors/source-store/67f405c245093546dd26c142db7fd09eea1513b9fb853521d496bca7a70e8a62/source_rows.json
-[missing]: ../../experiments/orthemology-v5-successors/source-store/8bb522943f659e2f50a97fe8987f48d851a7fc1577f020995ac43dc31ebfe115/MISSING_OUTCOME_ANALYSIS_v1.md
-[join-review]: ../../research/t20-v6-20261012/research-v6/type_collective/terminal_synthesis_reconciliation/OCCURRENCE_DELTA_REVIEW.json
+[retained]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/foundations/retained_passage40/REPORT.md
+[coordination]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c77bb25b5b3072294a16fb8678441c30a62ec917cad59957193350af80973ff7/BOUNDED_COORDINATION_INFORMATION_v1.md
+[join]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/root_math/occurrence_feasibility_join/REPORT.md
+[occurrences]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/67f405c245093546dd26c142db7fd09eea1513b9fb853521d496bca7a70e8a62/source_rows.json
+[missing]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/8bb522943f659e2f50a97fe8987f48d851a7fc1577f020995ac43dc31ebfe115/MISSING_OUTCOME_ANALYSIS_v1.md
+[join-review]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/type_collective/terminal_synthesis_reconciliation/OCCURRENCE_DELTA_REVIEW.json
 [daee]: ../../applications/daee-epistemics/README.md
 [latent]: ../../applications/latent-state-orthing/README.md
 [agentic]: ../../applications/agentic-runtime/README.md
-[recovery]: ../../research/t20-v6-20261012/SOURCE_RECOVERY.md
+[recovery]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/SOURCE_RECOVERY.md
 
-[t12-access]: ../../experiments/orthemology-v5-successors/source-store/c24a896b6aa4119bdbbbee92efbbe55c0765745c9b901221f716a06f6e230942/BOUNDED_ACCESS_AND_DIACHRONIC_COHERENCE_v3.md
-[t12-integer]: ../../experiments/orthemology-v5-successors/source-store/6d83bd91e8b85803150c18da26068d4cd56c6da0fadc453ce268ef0008670b48/INTEGER_TOTAL_REPORT_PROTOCOL_v3.md
-[t12-clarification]: ../../experiments/orthemology-v5-successors/source-store/32bb7071666b4582b5547d484cafe9d5973dc0aaca7f099380fe6eda613f3c68/OBSERVATION_ROUTE_CLARIFICATION_v1.md
+[t12-access]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c24a896b6aa4119bdbbbee92efbbe55c0765745c9b901221f716a06f6e230942/BOUNDED_ACCESS_AND_DIACHRONIC_COHERENCE_v3.md
+[t12-integer]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6d83bd91e8b85803150c18da26068d4cd56c6da0fadc453ce268ef0008670b48/INTEGER_TOTAL_REPORT_PROTOCOL_v3.md
+[t12-clarification]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/32bb7071666b4582b5547d484cafe9d5973dc0aaca7f099380fe6eda613f3c68/OBSERVATION_ROUTE_CLARIFICATION_v1.md
 
 [app-targets]: ../../applications/daee-epistemics/MULTI-TARGET-NOETIC-ORTHING.md
 [app-claims]: ../../applications/daee-epistemics/NOETIC-CLAIM.example.json
@@ -281,21 +281,21 @@ A translation that needs rule-construction history should retain the [explicit o
 [app-writeback]: ../../applications/agentic-runtime/HERMES-WRITEBACK-ADOPTION-PROFILE.yaml
 [app-collective]: ../../applications/agentic-runtime/COLLECTIVE-SOMNUS-TRANSCLUSION-PROFILE.yaml
 
-[t13-bridge]: ../../experiments/orthemology-v5-successors/source-store/02f2ba85547a0798288ec5d307f06fa5b239b8cb9e0faa4b7c7a6ba303097bbe/HYPOTHETICAL_ATOM_APPLICATION_BRIDGE_v2.md
+[t13-bridge]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/02f2ba85547a0798288ec5d307f06fa5b239b8cb9e0faa4b7c7a6ba303097bbe/HYPOTHETICAL_ATOM_APPLICATION_BRIDGE_v2.md
 
-[t14-repair]: ../../experiments/orthemology-v5-successors/source-store/4cd35d7e986496a7306ee239d9b4f3a24666a7e3979f46d46700ca49a175fc51/ExtensionalRepairTheorems.lean
+[t14-repair]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4cd35d7e986496a7306ee239d9b4f3a24666a7e3979f46d46700ca49a175fc51/ExtensionalRepairTheorems.lean
 
-[t14-certificates]: ../../experiments/orthemology-v5-successors/source-store/2c16dbf40f6a945785b51ddc230a0e1f78004fe716a0412492b4345be8c95734/Finite_Certificates_and_Inhabitation_Limits_for_P01AC_and_HasPlus_v1.md
+[t14-certificates]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/2c16dbf40f6a945785b51ddc230a0e1f78004fe716a0412492b4345be8c95734/Finite_Certificates_and_Inhabitation_Limits_for_P01AC_and_HasPlus_v1.md
 
-[t15-paper-4]: ../../experiments/orthemology-v5-successors/source-store/34393b10d6a7447b0d802cb2aa65f6ec93d3f20446d0de97a9c4e292e59081f2/Orthemology_Fifteenth_Mathematical_Compendium_v1_20261005.md#restricted-semantic-identity-completeness-for-natural-number-expressions-in-p01ac
+[t15-paper-4]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/34393b10d6a7447b0d802cb2aa65f6ec93d3f20446d0de97a9c4e292e59081f2/Orthemology_Fifteenth_Mathematical_Compendium_v1_20261005.md#restricted-semantic-identity-completeness-for-natural-number-expressions-in-p01ac
 
-[t15-json-reference]: ../../experiments/orthemology-v5-successors/source-store/8f5ba88d07447c8c92d49161f82118f805cae707404b477c81936828103d60ef/certificate_checker.py
+[t15-json-reference]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/8f5ba88d07447c8c92d49161f82118f805cae707404b477c81936828103d60ef/certificate_checker.py
 
-[t15-checker-lean]: ../../experiments/orthemology-v5-successors/source-store/989b586bcd7b333e62c4a811f9d094c8347b5f89f703b0c4a2618b9f85124f02/IdentityChecker.lean
+[t15-checker-lean]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/989b586bcd7b333e62c4a811f9d094c8347b5f89f703b0c4a2618b9f85124f02/IdentityChecker.lean
 
-[t15-paper-6]: ../../experiments/orthemology-v5-successors/source-store/34393b10d6a7447b0d802cb2aa65f6ec93d3f20446d0de97a9c4e292e59081f2/Orthemology_Fifteenth_Mathematical_Compendium_v1_20261005.md#what-final-answers-can-identify-about-collective-evidence-use
+[t15-paper-6]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/34393b10d6a7447b0d802cb2aa65f6ec93d3f20446d0de97a9c4e292e59081f2/Orthemology_Fifteenth_Mathematical_Compendium_v1_20261005.md#what-final-answers-can-identify-about-collective-evidence-use
 
-[t15-attribution-guide]: ../../experiments/orthemology-v5-successors/groups/t15-attribution/README.md
+[t15-attribution-guide]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/groups/t15-attribution/README.md
 
 ## Repairing while learning rather than learning before every repair
 
@@ -350,11 +350,11 @@ The [Twentieth deletion-trace application](PAPER-CATALOGUE.md#copied-deletion-tr
 
 This connects restoration and copying/identity without treating them as the same problem: copies may preserve availability, but new discrimination needs a changed information channel. Even perfect word recovery does not identify its historical speaker or a particular retained character's original position. Real application additionally needs the specified channel, sampling resources, contextual interpretation and source/authority evidence. The example is not an empirical model of testimony or a reduction of tawatur's cognitive-vindication role to counting independent reports.
 
-## AR8R applications: the answer, its authority and its persistence
+## Restoration-Programme applications: the answer, its authority and its persistence
 
-A practical use of the [V14 fibre synthesis][c03-ar8r-synthesis] is to ask two questions about the same received artifact. Does the visible profile determine the answer `Q`? Does it also determine the applicability or authority guard `G`? The source proves that the pair `(Q,G)` is recoverable exactly when each coordinate is recoverable. A profile can therefore determine the answer while leaving the authority to apply it unresolved.
+A practical use of the [V14 fibre synthesis][c03-restoration-programme-synthesis] is to ask two questions about the same received artifact. Does the visible profile determine the answer `Q`? Does it also determine the applicability or authority guard `G`? The source proves that the pair `(Q,G)` is recoverable exactly when each coordinate is recoverable. A profile can therefore determine the answer while leaving the authority to apply it unresolved.
 
-The [PMR-001 recipient contract][c03-ar8r-pmr-adoption] illustrates this case. Two recipients receive the same artifact, but one has the compatible version and the other does not. Receipt alone cannot determine adoption. The contract adds applicability, authority, version, evidence, capability, permission and closed invalidators. A system implementing that contract would need observations or evidence for each relevant coordinate and a local recheck when the recipient context changes. The paper supplies the conditional contract and countermodel; it does not supply an implemented agent runtime.
+The [PMR-001 recipient contract][c03-restoration-programme-pmr-adoption] illustrates this case. Two recipients receive the same artifact, but one has the compatible version and the other does not. Receipt alone cannot determine adoption. The contract adds applicability, authority, version, evidence, capability, permission and closed invalidators. A system implementing that contract would need observations or evidence for each relevant coordinate and a local recheck when the recipient context changes. The paper supplies the conditional contract and countermodel; it does not supply an implemented agent runtime.
 
 The [stale-steer worked example][c03-example-stale] gives a complementary temporal case: a recovered instruction may be authentic yet superseded. Repair concerns the instruction's current force and governing binding. The [sensory-aliasing worked example][c03-example-aliasing] gives a different cause of uncertainty: an honest observation can leave several materially different candidate states possible. There, resolving the consequence-relevant state distinction or withholding the dependent claim is the appropriate response. The same outwardly cautious answer can thus reflect different defects and require different repairs.
 
@@ -362,8 +362,8 @@ For restoration across time, [Deep CQ and CR](RESEARCH-ATLAS.md#restoration-when
 
 The empirical programme provides separate designs for testing incremental value: [FCSP-2][c03-fcsp] tests the reasoning machinery against a matched ordinary baseline, [ER-2][c03-er] tests explicit episode records at matched case information, and [terminology Pilot 0 v2][c03-term-pilot] assesses instrumentation before later efficacy or adoption decisions. The [status owner][c03-experiment-status] records no run for those public packets; they remain research designs rather than demonstrated applications.
 
-[c03-ar8r-pmr-adoption]: ../project-closure/ar8r-v11/post-merge-pmr001-source/PMR_AGCOM_01_CANDIDATE.md
-[c03-ar8r-synthesis]: ../project-closure/ar8r-v11/post-merge-proposals/codex-corpus-synthesis-v14/AR8R-CODEX-CORPUS-SYNTHESIS-V14.md
+[c03-restoration-programme-pmr-adoption]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/restoration-v11/post-merge-pmr001-source/PMR_AGCOM_01_CANDIDATE.md
+[c03-restoration-programme-synthesis]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/restoration-v11/post-merge-proposals/codex-corpus-synthesis-v14/Restoration-Programme-CODEX-CORPUS-SYNTHESIS-V14.md
 [c03-er]: ../../experiments/episode-reification-v2/PROTOCOL.md
 [c03-example-aliasing]: ../../examples/latent-state-sensory-aliasing.md
 [c03-example-stale]: ../../examples/compaction-stale-steer.md

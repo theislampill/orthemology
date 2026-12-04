@@ -1,2 +1,0 @@
-PASS: 37 independently reconstructed exact controls
-Python 3.12.14; SymPy 1.14.0

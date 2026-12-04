@@ -9,7 +9,7 @@ empirical validation, and its exact tested configuration is retired. The
 validated in CI by `scripts/validate_experiment_readiness.py` and, for the
 benchmark packets, the methods gate `scripts/validate_experiment_methods.py`
 (Decision 0022). This README defers to it; the historical pilot has a separate
-owner under `docs/project-closure/ar8r-v11/experiments/`.
+owner under `docs/project-closure/restoration-v11/experiments/`.
 
 | Packet | Purpose | Status | Where |
 |---|---|---|---|
