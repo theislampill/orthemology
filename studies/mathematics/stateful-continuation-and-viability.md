@@ -1466,3 +1466,15 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [R250-237]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/43fcfb07d40fddb7a0a5bf980255aa24df81426f157d8f70d5c4a01f95b1d07c/SourceController.lean
 [R250-248]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4565c5e0f9b2aa7748588a56cc923ae1ca6f15fbd34f5da18b197a43388fcd24/BatchRetryControls.lean
 [R250-249]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4583107aeea76ec0de8470f890406ba7e1c31fb9aa1b8918fc252e02c5d796f0/SharedController.lean
+
+<!-- Restored local reference definitions from companion -->
+[BEN]: https://arxiv.org/abs/physics/0210005
+[BUB]: https://cba.mit.edu/docs/papers/07.02.bubble.pdf
+[DTN]: https://datatracker.ietf.org/doc/html/rfc4838
+[FLP]: https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf
+[HOEF]: https://doi.org/10.1080/01621459.1963.10500830
+[NEUR]: https://aclanthology.org/P17-1022/
+[NSA]: https://openai.com/index/navier-stokes-solution/
+[RAO]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111332
+[SCH]: https://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf
+[TUR]: https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf

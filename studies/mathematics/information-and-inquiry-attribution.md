@@ -751,3 +751,108 @@ The common original directory is `docs/project-closure/restoration-v11/post-merg
 [t4-recovery-introduction]: https://github.com/theislampill/orthemology/blob/0e92ccbd8c16190ad6b18e6e61cd86db07d47202/docs/provenance/v5-research-continuations/notes/c8dc35d9a1f4ae42417737923ca5bc276d80d60a0865655a34b55de83570d6ee.md
 [t4-recovery-status]: https://github.com/theislampill/orthemology/blob/0e92ccbd8c16190ad6b18e6e61cd86db07d47202/docs/provenance/v5-research-continuations/notes/32266a84e5e96404970a7420dc690e71db78323281fd10805a899c6ca67b52e2.md
 [t4-report-review]: https://github.com/theislampill/orthemology/blob/0e92ccbd8c16190ad6b18e6e61cd86db07d47202/docs/provenance/v5-research-continuations/notes/9412522bec33bc12a790e1610d328b160a00cf25eea03126ec219f01abc5e5ac.md
+
+### Restored PR #40 CPCT Source Apparatus (`CPCT-CQ`, `CPCT-CR`, `CPCT-CS`, `CPCT-CT`)
+
+<a id="cpct-cq"></a>
+
+**[CPCT-CQ]**
+
+- `deep_cq/PMR-007_DEEP_ROUND_CQ_NORM_UNCERTAIN_ROBUST_RESTORATION_V2.md`. Git blob `37de4b9fc498f2bb03bb4557a0bedf6149a9aa93`.
+- `deep_cq/PMR007_DEEP_CQ_NORM_UNCERTAIN_RESTORATION_MODEL_V2.yaml`. Git blob `dd3ecc53b8c02865acce709205babe160a241c5d`.
+- `checks/pmr007_deep_cq_norm_uncertain_restoration_primary_check_v1_results.json`. Git blob `919310e0ccb237681e8d4bd8013644d558134ab5`.
+- `checks/pmr007_deep_cq_norm_uncertain_restoration_primary_check_v2_results.json`. Git blob `c60f4b539c6dc5eba5f870b8a9e19b26deb7a06e`.
+- `checks/pmr007_deep_cq_distinct_strategy_graph_rereview_results.json`. Git blob `2af48c7a3c373ca7fcbb28e9d8cf378933955116`.
+
+[CPCT-CQ]: #cpct-cq
+
+<a id="cpct-cr"></a>
+
+**[CPCT-CR]**
+
+- `deep_cr/PMR007_DEEP_CR_SOURCE_RESTRICTION_MODEL_V1.yaml`. Git blob `dd2ec65d7b6bb9732b022cf3ffe9afc06b7af68a`.
+- `deep_cr/PMR007_DEEP_CR_SOURCE_RESTRICTION_MODEL_V2.yaml`. Git blob `e2a37b6a0c1e1584ac209eb8bf0432a13f7d60d9`.
+
+[CPCT-CR]: #cpct-cr
+
+[CP09-KL-RATE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f78244c657922e59291a613448a2205787e7be2d
+[CP09-KL-REVIEW]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8753df7f4b6bef586619c189ff6a74ac784e757b
+
+[CP09-PANEL]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fb05690672522a0ba5e8ce8497cba1ec8ccabd5c
+
+[CP09-READOUT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6b94bb3513a3c6feda47a85c60c7f1dd60fd6bfe
+[CP09-READOUT-REVIEW]: https://api.github.com/repos/theislampill/orthemology/git/blobs/94c8c7cd740e946536cb42b2f67d69d985ddbf94
+
+[SKYLINE-LIKELIHOOD]: https://api.github.com/repos/theislampill/orthemology/git/blobs/651035bd014b84ac3b994fae2d9eae29e2f2429a
+
+[SHARP-SKYLINE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/95a544a08a4d29d3db1cb0584ae57538a3a223ac
+[SKYLINE-SCORE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8ec02672bb555c06cc212514e561fe7b40e9efda
+[SKYLINE-BASELINE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/12e47a63dd7f047be456d62a61b684e59cee7b32
+[SKYLINE-POISSON]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1caa7aea0cb34844ecdf3710b535992bd170c3b2
+[SKYLINE-COUNT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cc529b668b68fc42cfecdfeb2ed62bd402f200c6
+
+[FINITE-GEOMETRIC-SCORE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b4a993ae5430dd04d6ccf316011e9dac4f0f4164
+[FINITE-GEOMETRIC-COMPARATOR]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1d0c78e5619eb924404551e0cdb4f87b315bf583
+
+[FINITE-SKYLINE-READOUT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0f3dfe5549fa141ddf1e7622fd4c90ebfcf83b31
+
+[CP09-INTERIOR-PROBABILITY]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5dfdd66444601c47ba4c32272eb29fb1371bdc87
+
+[specialist-a-predictive]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R12_PREDICTIVE_QUOTIENT.md
+
+[R250-051]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0df33942b13f157d7952adb89c43d6f9934892c52af8c5d511973945e2b2dea2/TraceControls.lean
+[R250-093]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4/CORPUS_AND_TRANSFER_SCOPE.md "Retained public DERIVED assessment projection; Git 2288057541be6de7c9c876cb62fea97ab1ed55cc; SHA-256 1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4"
+
+[F250-C220]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/40e374a62246636ffdbd424f517094dbaa7a7d00cc177675bed19377598e44fd/MATHEMATICAL_COMPANION.md
+
+[Q250C-099]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/dbaf6f6cafc94a08bd2f00ca8ecc6c4a253f002b517b52ff58825b944475a834.lean
+[Q250C-100]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/327eea767c3a2f2ad30e66b2c9c9591b4bb6a1fe7dea39c71c50623cb4b07b38.lean
+[Q250C-109]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/520c08e4f3bfa298029d651a8a6e6672896560597ac0963edab4780ed2b4a573.lean
+[Q250C-110]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/72974cb133e58a3c33cde719245ca96c4e1a5dff1e91558e18ef1d67b297423b.lean
+[Q250C-111]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/577666771c95033429bf8ee328a372bc99b637d2abbe1eb11aa4b7e4a7ca514d.lean
+[Q250C-117]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/9abc010ebfcfabc85695acd3aef10c1ea7fd5c0527dd215320840d57546b1a3d.lean
+[Q250C-134]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/2fe2e33744bbd7edada29f4faab67f4b63e22efff2945381c1d367a2859c8d72.lean
+[Q250C-135]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/ad890909953de257c58ae2750e7f7710747489936704e0767b77aa0485f59d76.lean
+[Q250C-136]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/737d368aa9f74a3daa751924690dba374cd7838a8f6d9fbb1f5371e5039fdd05.lean
+[Q250C-137]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/8d66ad4ebbea2ba7e825dbb1f880db994026cef22c55d15f7d4b918884251338.lean
+[Q250C-138]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/a42c82222bd810e4005b536d27d394a01d28b9fcbdb9ab8d53e3c5d6cdc48720.lean
+[Q250C-139]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/fe8d6b84a1cd526a6b0a10770aebd52fdbf19b7ae7804f7d2447a33e133e44bf.lean
+[Q250C-140]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/f872c6ff9b3cd6d7e813640f4f538fcb2edd420d22661dfaff800e16e4758f59.lean
+
+<a id="cpct-cs"></a>
+
+**[CPCT-CS]**
+
+- `deep_cs/PMR007_DEEP_CS_REFINEMENT_LATTICE_MODEL_V1.yaml`. Git blob `188a4d22366041568a9d3b34816159763176247c`.
+- `deep_cs/PMR007_DEEP_CS_REFINEMENT_LATTICE_MODEL_V2.yaml`. Git blob `13d956d17c456cc4e05c5f4206cd14fe1c99a9dc`.
+
+[CPCT-CS]: #cpct-cs
+
+<a id="cpct-ct"></a>
+
+**[CPCT-CT]**
+
+- `deep_ct/PMR007_DEEP_CT_PARTIAL_INTERVENTION_MODEL_V1.yaml`. Git blob `f364375dc4acb7bc750c01f112af1fd4253a1aa7`.
+- `deep_ct/PMR007_DEEP_CT_PARTIAL_INTERVENTION_MODEL_V2.yaml`. Git blob `9cda0d95b4da50eda06e527eb4b75d6771fa67b9`.
+- `checks/pmr007_deep_ct_partial_domain_primary_check_v1_results.json`. Git blob `9a52c8eb568a33e83f9c1a8f6d0e6b71294eb111`.
+- `checks/pmr007_deep_ct_partial_domain_primary_check_v2_results.json`. Git blob `488f34eeb82faa575976fcfbee7ab2e7ba4a627f`.
+
+[CPCT-CT]: #cpct-ct
+
+[specialist-a-resource]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R3_RESOURCE_QUOTIENT.md
+
+[b29-profile-obstructions]: https://api.github.com/repos/theislampill/orthemology/git/blobs/23160036165f4907606f77987f79756aa6c81727
+
+[specialist-a-deletion]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R2_DELETION_CLASS_CRITERION.md
+
+#### Sources for the worked corrective application
+
+The following references identify the exact ordinary application contracts used in §2.3. Their examples and fixture expectations are declared application records, not new empirical findings or a rerun of the original validators. The pinned crosswalk's external-source and historical adoption claims retain their original scope.
+
+- DAEE-TARGET: `applications/daee-epistemics/NOETIC-TARGET-MAP.example.json`, Git `9b3befc497f3530c019c5ce9a6b569e8bbad70cb`; `MULTI-TARGET-NOETIC-ORTHING.md`, Git `ff9ed94083ee902d26cc8b833f79cc9f7fee621f`; `DAEE-ORTHEMOLOGY-CROSSWALK.yaml`, Git `e2e7cc3c70855b4819103a02cd7cbfe21508938a`.
+- DAEE-CLAIM: `NOETIC-CLAIM.schema.json`, Git `a443247035778c5868102373419f231a182dd5fd`; `NOETIC-CLAIM.example.json`, Git `4ca606ad3aa54358df367f7564c59b2b699e4a2f`; `NOETIC-EVIDENCE-REGISTRY.schema.json`, Git `c7591b5e9e0b9fc362be971d18447fdf50e03aca`.
+- DAEE-STANDARD: `REP-META-ASSESSMENT.schema.json`, Git `2b592b7e9f1d27e5f308df54d494761d23a833c5`; `CARRIER-RELATION.schema.json`, Git `b35078a83ac93130f098e9fa889ede87c5eb5ea3`; `DYNAMIC-CROSSWALK.yaml`, Git `ac24b636da84d42c1a34bd8a2fd3143de7cc2469`.
+- DAEE-CORRECTION: `NOETIC-FIELD-DYNAMICS.yaml`, Git `8a06472fa834461137e33269671e008dc9973e81`; `CORRECTIVE-TRANSITION.schema.json`, Git `7d2becf2b2a56954f5efb3b5fe3cde24ee00ae28`; current `scripts/validate_corrective_transition.py`, Git `e5c15968da8f6a78ed670bc429fb16b8ff7410a4`, bounded transition and document checks, lines 38–142. The historical v1 example remains separately pinned as Git `17f0dfe3f9eba976fce573bebf0c2583a93a76aa`.
+- DAEE-TESTIMONY: `MEMETIC-ECOLOGY.schema.json`, Git `b78a9462f963b0de33251de57d7224dbb25303a0`; `FALSE-TAWATUR-FIXTURES.yaml`, Git `047e36cfe4826838eb22485cda00e06651e90cec`; `TAWATUR-WARRANT.schema.json`, Git `1e5afda0cc0d80d5f2b561f55708ba7c48e39ec1`; `TAWATUR-WARRANT.example.yaml`, Git `1a69f8b3f21ee9492f0cfe809be5d5c41c1262eb`.
+
+Unless an explicit script path is given, these filenames are relative to `applications/daee-epistemics/`. The exact source identities, not their historical draft labels or successful serialization alone, determine the evidence being cited.

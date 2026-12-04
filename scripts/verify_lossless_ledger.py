@@ -300,8 +300,16 @@ def main() -> int:
             f"unresolved_core_imports={len(unresolved_core_imports)}"
         )
         return 1
+
+    # Verify exact byte-identity for the qualified alias formal/lean-core/dependencies/StatisticalRepair.lean
+    flat_sr = os.path.join(lean_core_dir, "StatisticalRepair.lean")
+    qual_sr = os.path.join(lean_core_dir, "dependencies", "StatisticalRepair.lean")
+    if not os.path.isfile(qual_sr) or not os.path.isfile(flat_sr) or open(qual_sr, "rb").read() != open(flat_sr, "rb").read():
+        print("FAIL: formal/lean-core/dependencies/StatisticalRepair.lean does not match path-bound StatisticalRepair.lean")
+        return 1
+
     print(
-        f"[PASS] 0 mid-file imports, 0 injected sorry, 100% baseline-blob identity, and "
+        f"[PASS] 0 mid-file imports, 0 injected sorry, 100% path-bound baseline-blob identity, and "
         f"0 unresolved qualified local imports across {lean_core_count} formal/lean-core/ modules"
     )
 

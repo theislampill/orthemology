@@ -378,7 +378,7 @@ The audit corpus preserves failed drafts and code mutations explicitly so refute
 ### 8.3 Open Research Questions
 
 1. **Type Theory & Proof Audits:**
-   - Construct a normalizing, all-20-rule-sound open contextual model separating $n\,f\,a$ from $(\mathrm{originalQ}\,n)\,f\,a$ (`02d8a99a...`), and establish full `HasE` normalization/conservativity and conditional extensions or internal negation beyond the already-settled negative noninhabitation of literal `HasE [] c3 (W originalQ)` in unchanged `HasE` (§3.1 above).
+   - Construct a normalizing, all-20-rule-sound open contextual model separating $n\,f\,a$ from $(\mathrm{originalQ}\,n)\,f\,a$ (`02d8a99a...`), and establish full `HasE` normalization/conservativity and conditional extensions (or internal-negation questions in an explicitly changed calculus or target, since both literal `HasE [] c3 (W originalQ)` and its internal negation $\forall p,\,\neg\mathrm{HasE}\,[]\,p\,(\mathrm{arr}\,(W\,\mathrm{originalQ})\,\mathrm{bottom})$ are already settled negatively in unchanged `HasE`; see §3.1 above).
    - Complete Lean 4.19.0 mechanization of `U09` (System-F translation & `F-SR`) and `U11` (tracked dependent core + partial/refusal-preserving Python-to-kernel refinement), plus arbitrary-typed-index dependent parametricity and the 6-coordinate mixed-rank Boolean counterexample (`MIXED_RANK_COUNTEREXAMPLE.md`).
    - Discharge the bounded numeric machine `Computable` premise in `evaluateIndex_computable_of_fuel` via uniform syntax coding, parser, and transition computation (`OPERATIONAL_MACHINE_SCOPE.md`), and establish practical prover runtime bounds beyond `DeepRuntimeAttempt` exit 130.
 2. **Operational Refinement, Algorithms, & Stochastic Transfer:**

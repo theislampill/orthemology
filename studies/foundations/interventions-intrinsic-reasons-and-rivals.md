@@ -2035,8 +2035,8 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [COMMON-CB]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CB_PMR-007-CRFW-1_REISSUE_V1.md
 [COMMON-CE]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CE_PMR-007-CDPS-1_REISSUE_V1.md
 [COMMON-CH]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CH_PMR-007-OIOT-1_REISSUE_V1.md
-[CPCT-CS]: ../mathematics/information-and-inquiry-attribution.md
-[CPCT-CT]: ../mathematics/information-and-inquiry-attribution.md
+[CPCT-CS]: ../mathematics/information-and-inquiry-attribution.md#cpct-cs
+[CPCT-CT]: ../mathematics/information-and-inquiry-attribution.md#cpct-ct
 [GAIN-INTAKE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6a4b0832402177d79608bae6ca79959f5a970ef7
 [GAIN-R10]: https://api.github.com/repos/theislampill/orthemology/git/blobs/515d797a6192262c363f93e63586d7e279016010
 [GAIN-R8]: https://api.github.com/repos/theislampill/orthemology/git/blobs/dc8c7c551407ccd930299feaad1508c6febec02d

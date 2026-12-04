@@ -53,8 +53,8 @@ The retained CompleteControl variant preserves that path-equality argument but r
 
 [N250-144]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/916386638ce33865bc578b37473e696cd62e3d02167aba11a96db0ce975f84ea.lean
 [N250-145]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/b29f88f8af13626536fe99b805aa712dab0b088dfda04ee497c599d5e0e6131b.lean
-[N250-154]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0c1d2d503b4c0ed087eb474f4c4c218d56786b2e801fc1a46b2898d26266889e/ADVERSARIAL_DECISION_CASES.md
-[N250-155]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4a469a17838d4de3628d6b32c357e6c660f91e5f03906eb171703c41fb1b8ba6/CARE_COORDINATION_AND_AUTHORITY.md
+[N250-154]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/76b7f9d4591b7deab9033a953ea5646e27d02a63cb78e900c094409914872896.lean
+[N250-155]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/source-store/95832d98bc3c1e7eab7523ab639d1734a0bee46cd59948233fefe75f7abb17b6.lean
 
 
 ### 12.3 Recognition can mediate conformance

@@ -1149,8 +1149,8 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [BZ-Z02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/20a23dae5434b7e32ab6f8c5708bd8f3f5889c88
 [BZ-Z04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3e7642792f5a8454c15c949b0ccd42c82be79c13
 [BZ-Z05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/df3ee462f5656b4d2ed8dc5a1f0318b48cc6f4f1
-[CPCT-CQ]: information-and-inquiry-attribution.md
-[CPCT-CR]: information-and-inquiry-attribution.md
+[CPCT-CQ]: information-and-inquiry-attribution.md#cpct-cq
+[CPCT-CR]: information-and-inquiry-attribution.md#cpct-cr
 [N250-216]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/e5ede6ba73201e6e3f332d10af259185596644d7e01f90f2544800fe6f685c2b.lean
 [N250-219]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/bfce50158f65cd757948eb2db6e9e7b885bd9c18ce8d2db3e8c4e481777d2828.lean
 [R250-093]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4/CORPUS_AND_TRANSFER_SCOPE.md "Retained public DERIVED assessment projection; Git 2288057541be6de7c9c876cb62fea97ab1ed55cc; SHA-256 1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4"

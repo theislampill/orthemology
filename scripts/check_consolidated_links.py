@@ -116,9 +116,14 @@ def main() -> int:
             if not ok_pin:
                 broken_pinned.append((rel_file, f"{kind}/{target}"))
 
-        # Check CommonMark reference-link labels in studies/
+        # Check CommonMark reference-link labels in studies/ (explicit [text][label], collapsed [label][],
+        # and shortcut [label] against known companion-defined labels)
         if rel_file.startswith("studies/"):
             for m in REFUSE_RE.finditer(text_nc):
+                lbl = m.group(1).strip().lower()
+                if lbl and lbl not in refdefs:
+                    unresolved_refs.append((rel_file, m.group(1)))
+            for m in re.finditer(r"(?<!\\)\[([^\]\n]+)\]\[\]", text_nc):
                 lbl = m.group(1).strip().lower()
                 if lbl and lbl not in refdefs:
                     unresolved_refs.append((rel_file, m.group(1)))
@@ -155,7 +160,7 @@ def main() -> int:
 
     print(
         f"OK: 0 broken links, 0 broken #anchors, 0 oversized (>350 KB) files, "
-        f"0 broken pinned a7ff0e33 URLs, and 0 unresolved reference links across {checked} Markdown files."
+        f"0 broken pinned a7ff0e33 URLs, and 0 unresolved explicit/collapsed reference links across {checked} Markdown files."
     )
     return 0
 
