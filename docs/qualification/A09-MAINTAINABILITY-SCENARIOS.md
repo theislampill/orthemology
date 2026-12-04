@@ -9,7 +9,7 @@ All four Issue #38 A09 maintainability scenarios were executed in an isolated di
 | Scenario | Touched Owner Surface | Result | Verification Summary |
 |---|---|---|---|
 | **S1:** Add a scientific result to its proper scholarly home | `studies/mathematics/codebook-bounds-and-continuation-viability.md` | **PASS** | Valid zero-error corollary at $(u,b,M)=(4,1,2)$; `check_consolidated_links.py` (0), `validate_evidence_boundary.py` (0), `generate_current_state.py` (0), `validate_current_state.py` (0) |
-| **S2:** Correct an attribution | `references/orthemology.bib` (`raju2024space` / `LAT-1`) | **PASS** | Concrete erroneous attribution (`Rajeev V. Raju`) rejected by `validate_claim_sources.py` (`exit 1`); exact correction to `Vasudeva Raju, Rajkumar` (DOI `10.1126/sciadv.adm8470`) passes all 4 sourcing/link validators (`exit 0`) |
+| **S2:** Correct an attribution | `references/orthemology.bib` (`raju2024space` / `LAT-3`) | **PASS** | Concrete erroneous attribution (`Rajeev V. Raju`) rejected by `validate_claim_sources.py` (`exit 1`); exact correction to `Vasudeva Raju, Rajkumar` (DOI `10.1126/sciadv.adm8470`) passes all 4 sourcing/link validators (`exit 0`) |
 | **S3:** Produce a reviewed successor to an accepted result preserving predecessor authority | `manuscript/orthemma-ortheme-systems-revised-draft.md` (untouched) + `studies/restoration/reviewed-successor-drill.md` (disposable) | **PASS** | Proves Proposition S3.1 (two-axis transport separation for Definitions 5–7) with two finite countermodels and source-keyed technical review; `predecessor_sha_unchanged=True`, `check_consolidated_links.py` (0), `validate_evidence_boundary.py` (0) |
 | **S4:** Prepare a governed manuscript publication | `publication/latex/*/main.tex`, `docs/publication-profile.yaml`, `artifacts/*.pdf` | **PASS** | `generate_latex_sources.py --check` (0), `validate_latex_sources.py` (0), `validate_publication_profile.py` (0), `validate_arxiv_source_package.py` (0) *(preparation only; confers no release or adoption authority)* |
 
@@ -41,11 +41,11 @@ All four Issue #38 A09 maintainability scenarios were executed in an isolated di
 
 ## Scenario S2 — Correct an Attribution
 
-- **Target:** `references/orthemology.bib` (entry `@article{raju2024space}`, Crossref DOI `10.1126/sciadv.adm8470`, registered in `references/source-status.yaml` row `LAT-1`)
+- **Target:** `references/orthemology.bib` (entry `@article{raju2024space}`, Crossref DOI `10.1126/sciadv.adm8470`, registered in `references/source-status.yaml` row `LAT-3`)
 - **Identified erroneous attribution (disposable pre-correction state):** First author listed as `Rajeev V. Raju` (a documented historical conflation with Rajeev V. Rikhye of `george2021clone`).
   - **Erroneous-state SHA-256 (LF):** `1477970fbbd6e9df2490236ff5144dfaf7a1e1fa574d538e5d591dfa8efdec52`
   - **Pre-correction validator rejection:** `python -B scripts/validate_claim_sources.py` → `exit 1` (`[FAIL] the corrected first author of raju2024space is used; [FAIL] no bib author field carries the erroneous 'Rajeev V. Raju' form | TOTAL: 2 failures`)
-- **Supported attribution correction:** Restores the publisher-verified first author `Vasudeva Raju, Rajkumar` per Crossref DOI `10.1126/sciadv.adm8470` (`LAT-1` in `references/source-status.yaml`, without asserting blanket registry coverage outside declared families).
+- **Supported attribution correction:** Restores the publisher-verified first author `Vasudeva Raju, Rajkumar` per Crossref DOI `10.1126/sciadv.adm8470` (`LAT-3` in `references/source-status.yaml`, without asserting blanket registry coverage outside declared families).
   - **Corrected-state SHA-256 (LF):** `ef6fdfe6bf8d2e6b0c88dbe157f3aa26a783c7d57285ffc133004eaac7a11893`
 - **Unified diff (erroneous → corrected):**
 ```diff
