@@ -1193,7 +1193,7 @@ Source: [research/t20-v6-20261012/sources/01b1232252abaaa24a2f90914962d0ad112052
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [application]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/6d57b65eb3c4ffc8b7c34ba66beea17b7705265dcc4fdd11e66b14d0c5702bb9/Application.lean
@@ -1241,6 +1241,10 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [reynolds]: https://www.cs.cmu.edu/~crary/819-f09/Reynolds83.pdf
 [standardness]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/d3972a5dff963d07cb1808427686dfdae3bf54bdc811bef025809ec8846a527d/OpenTermStandardness.lean
 [syntax]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/dc4415c2e367c957589f1162243804cce1955f28894355a0d73a4a0b7ef66d9f/ExtensionalRepairSyntax.lean
-[transport]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/notes/752593a77fa180409da3bf6aa55816508362669bb055233a79ba775cd55bdd5a.md
+[transport]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/448e9f950a1c51a9267ca04671fe6ade3377a485692621bd8252925ae02fbdbc/ImportedCompilerTransport.lean
 [universe]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8fb9848611f88b2f2555a15469eb59c3ff98e9a831f92f701cdb0091dc2d6904/ConcreteUniverse.lean
 [weakening]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/5414eed802dafb25634a61136feeafeca8f1bce23074f57934c46c24b85d3edb/HasEClosedWeakening.lean
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[GUIDE105-G006]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/0ae580e4d03d07903afe36fa936696ec62193be206be37dcf97264cf1acfb5ef/README.md
+[GUIDE105-G027]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/50e05cfde2ff11cb8fe262b8bc85bc9f9432d3d302274fc84b8d1f5500917d7c/README.md

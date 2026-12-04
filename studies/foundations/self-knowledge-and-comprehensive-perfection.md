@@ -53,8 +53,8 @@ The retained CompleteControl variant preserves that path-equality argument but r
 
 [N250-144]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/916386638ce33865bc578b37473e696cd62e3d02167aba11a96db0ce975f84ea.lean
 [N250-145]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/b29f88f8af13626536fe99b805aa712dab0b088dfda04ee497c599d5e0e6131b.lean
-[N250-154]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/76b7f9d4591b7deab9033a953ea5646e27d02a63cb78e900c094409914872896.lean
-[N250-155]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/95832d98bc3c1e7eab7523ab639d1734a0bee46cd59948233fefe75f7abb17b6.lean
+[N250-154]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0c1d2d503b4c0ed087eb474f4c4c218d56786b2e801fc1a46b2898d26266889e/ADVERSARIAL_DECISION_CASES.md
+[N250-155]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4a469a17838d4de3628d6b32c357e6c660f91e5f03906eb171703c41fb1b8ba6/CARE_COORDINATION_AND_AUTHORITY.md
 
 
 ### 12.3 Recognition can mediate conformance
@@ -598,7 +598,7 @@ No step loses its force merely because it uses a defended philosophical premise.
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [agency-primary-1999]: https://toconnor.org/wp-content/uploads/2021/04/OConnor_SimplicityCreation99.pdf
@@ -643,3 +643,46 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [R250-193]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/397cfb115df42e82cc5b02ea96887fa81bf0c0b8378262df172719908159573a/IndependentBoundaryTests.lean
 [u-center]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP13/t20-next-frontier-20261008/de-se-sovereignty/RESULT.md
 [u-judgment]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/privacy-qualified/ONENESS_WARRANT_JUDGEMENT_20261009.md
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[agent-power-comparison]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/particular-agency-rival-20261009/oconnor-power/REPORT.md
+[COMPLETE-EXPLANATION-2013]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP21/complete-explanation-source-20261009/REPORT.md
+[COMPLETE-EXPLANATION-MODAL]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP21/complete-explanation-modal-review-20261009/independent-modal-assessment.md
+[creation-scope-comparison]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/particular-agency-rival-20261009/scope-contingency/REPORT.md
+[explicability-parity]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP21/explicability-parity-20261009/REPORT.md
+[F250-A002-23-29]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/01825aa54100928a77a0553d264f859c654ae68d7bd702140393f0eec7d5f60c/SOURCE_APPRAISAL.md#L23-L29
+[F250-A002-31-46]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/01825aa54100928a77a0553d264f859c654ae68d7bd702140393f0eec7d5f60c/SOURCE_APPRAISAL.md#L31-L46
+[F250-A002-44-60]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/01825aa54100928a77a0553d264f859c654ae68d7bd702140393f0eec7d5f60c/SOURCE_APPRAISAL.md#L44-L60
+[F250-A002-62-82]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/01825aa54100928a77a0553d264f859c654ae68d7bd702140393f0eec7d5f60c/SOURCE_APPRAISAL.md#L62-L82
+[F250-A002-84-98]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/01825aa54100928a77a0553d264f859c654ae68d7bd702140393f0eec7d5f60c/SOURCE_APPRAISAL.md#L84-L98
+[F250-A010-18-43]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/091256fcd979fa6bb105c97ff341417914424fb6eddd07eede43c5751b82d010/CONTINUOUS_NOTES.md#L18-L43
+[F250-A011-27-55]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/09623a351fe703e506246480558f8f2115b1ea772694709dca3deb73468b3e91/SCAN_CONTROL_NOTES.md#L27-L55
+[F250-A024-29-62]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/176a862f5c1c5e67fcc9798df9548ad2ff6fb66b9e74f954835b06a01997e086/SOURCE_APPRAISAL.md#L29-L62
+[F250-A036-29-49]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/282274390338f4cd3b89608881c92076dce68bf982ac8784f75e7420173080f8/SOURCE_APPRAISAL.md#L29-L49
+[F250-A036-51-61]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/282274390338f4cd3b89608881c92076dce68bf982ac8784f75e7420173080f8/SOURCE_APPRAISAL.md#L51-L61
+[F250-A036-63-87]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/282274390338f4cd3b89608881c92076dce68bf982ac8784f75e7420173080f8/SOURCE_APPRAISAL.md#L63-L87
+[F250-A055-11-26]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/47512fdb1bf8d8302244bb7ba27a674941dd8653fdeca965feee43b7b3db3c2f/SOURCE_APPRAISAL.md#L11-L26
+[F250-A055-19-36]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/47512fdb1bf8d8302244bb7ba27a674941dd8653fdeca965feee43b7b3db3c2f/SOURCE_APPRAISAL.md#L19-L36
+[F250-A073-49-77]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/5b6e38a335ae31e2fe3082a36313acec9f62a9ebf78c695b61b20cb291f547fa/SPECIALIST_REVIEW_QUESTIONS.md#L49-L77
+[F250-A086-58-78]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6a8d5ae4fa9c3227c845b19f6ec972395ee3ab0a606e1c1bfc207bbfd56954bb/CONTINUOUS_NOTES.md#L58-L78
+[F250-A100-355-383]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7b728e2675cfb232ef160c730babee3f13c844a9b3e09ceabb471d579c975bd4/GUIDE.md#L355-L383
+[F250-A172-31-41]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c8670738c7252a7ab36f9bac135029a68eb5d394360eca4057fbc0b78a4b7199/CONTINUOUS_NOTES.md#L31-L41
+[F250-A175-1-21]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cbd57e189590bebf44e683b9de8c3e227c5ecffcdcecc6a04f2b973c4d301913/BOUNDED_RETURNS.md#L1-L21
+[F250-A211-1-25]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/f1748168b894894db49e82502e9f0347eb0d278b28ce95da9ecd8f3aa22b9170/NOTES.md#L1-L25
+[F250-A218-21-36]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/f85fdb8aa1a73a8c65dc3588251806c7cfb7d0beaac5edefddacbc0e49443fb7/ACTUAL_COMMON_SOURCE_SUPPLEMENT.md#L21-L36
+[F250B079]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/60702a1e5e047c6aff08edcfb7d59eed3bb1ae850053d81487519b3a01686a84/VOLUME_ONE_REFLECTION.md
+[F250B084]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/667b8f2dfe334190a7ac925ce98d6f8034f67e2e9581406bf060c59f9716cc94/FIRST_SECTION_APPRAISAL.md
+[F250B119]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/8f1628e0d4179b3c79939e35ddf6cb0eeed8a757ff6aaefd8f537cfb443f089b/LATER_TREATISES_REFLECTION.md
+[N250A-026]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d67b95645512d78c51cab469cc71fc4fc5fd622a7c379481f1ee178e1031052a/dynamic_interlock.py
+[N250A-031]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7ae9af2dec2088c39766758f5565f2c2bd6536fbb7a9bd80f140087d3fb17a62/STATEMENT_AND_SOURCE.md
+[N250A-033]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b72e810387325bbde14d9a565b03501b2b1326e26cd63df85069ce1a2789dfa2/REVIEW.md
+[N250A041]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c17e4a3c6bf20034102fbe0c84501bad487368139cf18e989518ce061c060aed/SOURCE_TRUTHFULNESS_WARRANT.md
+[N250A042]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3ba77120f0c392d09a26f98b9f821bf722ed3382889489c9a5cee9a4f9290aac/MIXED_SINGLE_EXCEPTION_RIVAL.md
+[N250A046]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/79098e5546c76eeaf098819d6ccb0f6de9d8c12811099b6a790d8703c3eb78aa/FROZEN_WARRANT_INTEGRATION_NOTE.md
+[N250A048]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d620506b1a8dd36454366f3389cec19138065ad8f603fbe39385f3b0e6914eda/TRUTHFULNESS_BRIDGE_REVIEW.md
+[PARTICULAR-BASING-COMPARISON]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP14/t20-next-frontier-20261008/particular-reasons-comparison/RESULT.md
+[PARTICULAR-BASING-SOURCES]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP14/t20-next-frontier-20261008/particular-reasons-comparison/SOURCE_BINDINGS.md
+[principled-boundary]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP22/principled-explanation-boundary-20261009/REPORT.md
+[simplicity-comparison]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/particular-agency-rival-20261009/simplicity-comparison/REPORT.md
+[stopping-asymmetry]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP21/explanation-stopping-asymmetry-20261009/REPORT.md
+[WISE-PARTICULAR]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/wise-particular-determination-return-20261009/REPORT.md

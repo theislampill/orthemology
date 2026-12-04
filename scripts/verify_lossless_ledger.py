@@ -247,12 +247,15 @@ def main() -> int:
         f"python={len(py_arc_expected)} verified"
     )
 
-    # 4. Verify working-tree formal/**/*.lean syntax, import closure in lean-core/, and no injected sorry/admit
+    # 4. Verify working-tree formal/**/*.lean syntax, exact qualified import closure in lean-core/,
+    #    exact baseline Git blob identity for every active formal/lean-core/ file, and no injected sorry/admit
     bad_lean = []
     injected_sorry = []
+    unmatched_core_blobs = []
     head_pairs = set()
     lean_core_dir = os.path.join(REPO_ROOT, "formal", "lean-core")
-    lean_core_mods = {f[:-5] for f in os.listdir(lean_core_dir) if f.endswith(".lean")} if os.path.isdir(lean_core_dir) else set()
+    base_lean_shas = {sha for p, (sha, _) in base_map.items() if p.endswith(".lean")}
+    lean_core_count = 0
     unresolved_core_imports = []
 
     for root, _, files in os.walk(os.path.join(REPO_ROOT, "formal")):
@@ -263,6 +266,7 @@ def main() -> int:
             rel_p = os.path.relpath(p, REPO_ROOT).replace("\\", "/")
             raw = open(p, "rb").read()
             txt = raw.decode("utf-8", errors="replace")
+            blob_sha = git_blob_sha1(raw)
             head_pairs |= extract_ns_pairs(txt)
 
             seen_code = False
@@ -275,25 +279,31 @@ def main() -> int:
                     break
 
             if re.search(r"\b(?:sorry|admit)\b", txt):
-                # Allow only if byte-identical to a baseline blob
-                blob_sha = git_blob_sha1(raw)
-                if not any(s == blob_sha for s, _ in base_map.values()):
+                if blob_sha not in base_lean_shas:
                     injected_sorry.append(rel_p)
 
-            if os.path.abspath(root) == os.path.abspath(lean_core_dir):
+            if os.path.commonpath([os.path.abspath(root), os.path.abspath(lean_core_dir)]) == os.path.abspath(lean_core_dir):
+                lean_core_count += 1
+                if blob_sha not in base_lean_shas:
+                    unmatched_core_blobs.append(rel_p)
                 for mod in LOCAL_IMPORT_RE.findall(txt):
                     if mod.startswith(("Mathlib", "Std", "Init", "Lean", "Batteries", "Aesop", "Qq")):
                         continue
-                    if mod.split(".")[-1] not in lean_core_mods:
-                        unresolved_core_imports.append((f, mod))
+                    expected_mod_path = os.path.join(lean_core_dir, *mod.split(".")) + ".lean"
+                    if not os.path.isfile(expected_mod_path):
+                        unresolved_core_imports.append((rel_p, mod))
 
-    if bad_lean or injected_sorry or unresolved_core_imports:
+    if bad_lean or injected_sorry or unmatched_core_blobs or unresolved_core_imports:
         print(
             f"FAIL: formal/ Lean checks failed: midfile_imports={len(bad_lean)}, "
-            f"injected_sorry={len(injected_sorry)}, unresolved_core_imports={len(unresolved_core_imports)}"
+            f"injected_sorry={len(injected_sorry)}, unmatched_core_blobs={len(unmatched_core_blobs)}, "
+            f"unresolved_core_imports={len(unresolved_core_imports)}"
         )
         return 1
-    print(f"[PASS] 0 mid-file imports, 0 injected sorry, and 0 unresolved local imports across {len(lean_core_mods)} formal/lean-core/ modules")
+    print(
+        f"[PASS] 0 mid-file imports, 0 injected sorry, 100% baseline-blob identity, and "
+        f"0 unresolved qualified local imports across {lean_core_count} formal/lean-core/ modules"
+    )
 
     # 5. Verify 100.00% (namespace, theorem/lemma) pair coverage including indented declarations
     with tarfile.open(LEAN_BUNDLE, "r:gz") as tf:

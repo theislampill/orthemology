@@ -862,4 +862,11 @@ The public Orthemology proofs cited in the text authenticate the particular stat
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[GUIDE105-G001]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/0174f088bc34d917efe251fb40e1bce4ad33f6896c14f08486edf360cce56fff/README.md
+[GUIDE105-G018]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/2a154bdf328fece5f778af435e1df1b277d9c688b1380c8fba34587e1f38f21c/README.md
+[GUIDE105-G057]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/91ed8c74c0d53f66af3f9e0fbdbab51910bc4be92d20e46e866a4434aabb0307/README.md
+[GUIDE105-G059]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/98c88347b4bd9e4f2d09ad892b7d9f209ff2e93a43965d710596f39f127f5dd9/README.md
+[GUIDE105-G079]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/d0b24497a9ddf2b34f91483b7ee7cfb61acf1ec2430c0aecb5b61c32239b392a/README.md

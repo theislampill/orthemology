@@ -2035,7 +2035,83 @@ The construction is finite for each supplied $n\ge2$, but its accuracy guarantee
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [1]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/theory/lineages/h-continuation/continuation_complete_orthing.md
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[10]: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0071
+[2]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/3add44ffbe7e0bf188f870259bce338387385e1e5c04a5d98a3716cb2c2a84cc/RESULT.md
+[23]: https://arxiv.org/pdf/2104.00934
+[30]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP19/graph-constrained-continuation-20261009/GraphContinuation.lean
+[CAL-G075]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2382221a307c00755ebf677b391192533e115cc4
+[CAL-G083]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b7b25c98126d1fe8ee34fa1d60199614a01a7582
+[CAL-G086]: https://api.github.com/repos/theislampill/orthemology/git/blobs/88685df4e519bdc5c6fc45f91ee57f35acd5bf0a
+[CAL-G089]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f66410ddbd48ea61d0ae50f2a13956887e3b64ee
+[CAL-G090]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b8e6bb7ed5f6a1f26c4b62fea2b223767b001935
+[CAL-G095]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5fa0a9c38677e23776e8ebf3e8be155874055a14
+[CAL-G100]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5b362016c4fe1e78ef5fdc69d60feb6e54cfc26d
+[CAL-G101]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5dffd429d871c8a3a4793f9a5d4261cc6f316870
+[CAL-G103]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a09d4630e6091e9ff692de8a17672cafd5d2f8d7
+[CAL-G104]: https://api.github.com/repos/theislampill/orthemology/git/blobs/67e09f4b53aeb36e933afb7bf2ecae36df8385cc
+[CAL-G105]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ea0fb12b4eafd2ac9c3b1edfb9e31b4762d79d26
+[CAL-G113]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2003b34dc885babe9f655de9b34fdad2b3ad45eb
+[CAL-G115]: https://api.github.com/repos/theislampill/orthemology/git/blobs/804afc7e0636df2ad2ec200b446402974d9aff56
+[CAL-G116]: https://api.github.com/repos/theislampill/orthemology/git/blobs/28d5f068f52d438d542dfce8476e128efd879bc2
+[CAL-G118]: https://api.github.com/repos/theislampill/orthemology/git/blobs/723e3d5292a2c51eb83c1317bc24ad6d827f8e1a
+[CAL-G119]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6a0ee4e1275efeaaf32ba03520accd2b300ab4f8
+[CAL-G123]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c0675e2cd36258fbb6de5b28ffae7a8ff0d1d52c
+[CAL-G125]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f95a2741cdac014e65fcda028873e3a0d1673253
+[CAL-G126]: https://api.github.com/repos/theislampill/orthemology/git/blobs/28592a6faa5f0988043b603e8318a48ea7a85794
+[CAL-G129]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b1800b3be65b38ef4116817afd7b9ff4a6ef759d
+[CAL-G131]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8cbfc831a732c9738089f86acfd60e5baa31aaf2
+[CAL-G132]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d175ce0204cdbd4556f2aa2914021193ac10448c
+[CAL-G134]: https://api.github.com/repos/theislampill/orthemology/git/blobs/323b35e3a4827ab25416d551c84372cf88b11ed7
+[CAL-G137]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fd1c39b4bed42c37d997c95be9fb64b4b7d1a33b
+[CAL-G141]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b6f90e933cdba73072c489049414b1697be29b39
+[CAL-G142]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0e36c9ded80d8dd66672cf9fede89f2b9d551ad5
+[CAL-G155]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e0e2c715a00d6f30ebcbaeb6481c169f4c1c5538
+[CAL-G196]: https://api.github.com/repos/theislampill/orthemology/git/blobs/63a1c424dec9dd07651388b7bef35c55d050e436
+[CAL-G198]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e631f2dab46506d48cfc2768f5309ae0ef95655e
+[CAL-G199]: https://api.github.com/repos/theislampill/orthemology/git/blobs/659eebbe5efe9d41589672e9f1cb028522d4db8c
+[CAL-G220]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d9b737b26933106a0b9d1514885258615f1be0ff
+[CAL-G222]: https://api.github.com/repos/theislampill/orthemology/git/blobs/15ae2b54e8f03d1ad77ec847ac13b6c90d3d5542
+[CAL-G226]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f0db1129d302068796b259a1336a1705cbca2b5a
+[CAL-G227]: https://api.github.com/repos/theislampill/orthemology/git/blobs/25e35d5edaf99b6d5ac27ddf1127b2f6c37da9ec
+[CAL-G232]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b8f59704178741de31e2892dc7b7c3a22acad857
+[CAL-G234]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f9472f2eedcda5ab8730c9b39b4cc8ba56a05409
+[CAL-G235]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c2a93f4852ebc75537c5c1f0d9d8fe63f1aef1b3
+[CAL-G236]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fbf8d798308fa7908e9087e669a3f4d062b5d723
+[CAL-G250]: https://api.github.com/repos/theislampill/orthemology/git/blobs/33a695f9e7757917e97c5a45955778833f29fc8a
+[CAL-G258]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1ff7aecfe72f0b58be22568a1b930fd5726b6b67
+[CAL-G259]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f90c8890bf1aac14d97b9d1aa6d916d00f36927a
+[CAL-G263]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ffa0f99c8497c8db4fb320794d9dfb522702a434
+[CAL-G264]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f2e0acfba79f13f46d75f7dc3fe357f8b2786552
+[CAL-G265]: https://api.github.com/repos/theislampill/orthemology/git/blobs/675a0768967d78edec1c3e468a6fe825f7e38efb
+[CAL-G277]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4b0fe3410c068ef3d1df425d0f55222627665a92
+[CP09-INTERIOR-PROBABILITY]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5dfdd66444601c47ba4c32272eb29fb1371bdc87
+[CP09-KL-RATE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f78244c657922e59291a613448a2205787e7be2d
+[CP09-KL-REVIEW]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8753df7f4b6bef586619c189ff6a74ac784e757b
+[CP09-PANEL]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fb05690672522a0ba5e8ce8497cba1ec8ccabd5c
+[CP09-READOUT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6b94bb3513a3c6feda47a85c60c7f1dd60fd6bfe
+[CP09-READOUT-REVIEW]: https://api.github.com/repos/theislampill/orthemology/git/blobs/94c8c7cd740e946536cb42b2f67d69d985ddbf94
+[FINITE-GEOMETRIC-COMPARATOR]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1d0c78e5619eb924404551e0cdb4f87b315bf583
+[FINITE-GEOMETRIC-SCORE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b4a993ae5430dd04d6ccf316011e9dac4f0f4164
+[FINITE-SKYLINE-READOUT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0f3dfe5549fa141ddf1e7622fd4c90ebfcf83b31
+[R44-BA01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d3fe73b8da69da58562bed55f69dcdb2fc783f53
+[R44-BA02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c4e5f623c4e2c2a158063834877ec28e1ed1edf5
+[R44-BA03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/604f6ec1d45109c9074a36f299ee5cb6e8b5779e
+[R44-BA04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4cb7702ad1ab47873d8059ca22c4b76d61db8100
+[R44-BB01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c742dcb30bd7153981b34d5294d0d4c94de3b21d
+[R44-BB02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5b26d5a04fc8ec9afe87346b7cc738217670482c
+[R44-BB03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7102855d7a1af2be14ac3d9d25ca0d7edf925450
+[R44-BB04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7989f01bb0e810562d4ae40db3ce012d0dc29032
+[R44-BB05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8a767b4709b8d5ce89f459fd16dcf5304ac9154c
+[SHARP-SKYLINE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/95a544a08a4d29d3db1cb0584ae57538a3a223ac
+[SKYLINE-BASELINE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/12e47a63dd7f047be456d62a61b684e59cee7b32
+[SKYLINE-COUNT]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cc529b668b68fc42cfecdfeb2ed62bd402f200c6
+[SKYLINE-LIKELIHOOD]: https://api.github.com/repos/theislampill/orthemology/git/blobs/651035bd014b84ac3b994fae2d9eae29e2f2429a
+[SKYLINE-POISSON]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1caa7aea0cb34844ecdf3710b535992bd170c3b2
+[SKYLINE-SCORE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8ec02672bb555c06cc212514e561fe7b40e9efda
+[specialist-a-predictive]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R12_PREDICTIVE_QUOTIENT.md

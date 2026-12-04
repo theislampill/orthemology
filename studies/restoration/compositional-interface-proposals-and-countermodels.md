@@ -303,4 +303,4 @@ At the close of `Deep CJ` and `Frontier Round 20`, neutral parity remains unbrok
 
 ## Archival Provenance
 
-This chapter is a second-pass intellectual consolidation (Issue #38) synthesizing 533 original files from pre-consolidation `main` ([`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6)). All original raw files remain permanently recoverable in Git history; see [docs/CONSOLIDATION-PROOF.md](../../docs/CONSOLIDATION-PROOF.md) and [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md).
+This chapter is a second-pass intellectual consolidation (Issue #38) synthesizing 533 original files from pre-consolidation `main` ([`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6)). All original raw files remain permanently recoverable in Git history; see [docs/CONSOLIDATION-PROOF.md](../../docs/CONSOLIDATION-PROOF.md) and [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md).

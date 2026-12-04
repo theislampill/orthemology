@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
         with:
@@ -26,6 +26,13 @@ jobs:
         run: |
           python scripts/check_consolidated_links.py
           python scripts/verify_lossless_ledger.py
+      - name: Promoted Python witness execution
+        run: |
+          python formal/witnesses/test_certificate_checker.py
+          python formal/witnesses/check_certificate.py
+          python formal/witnesses/check_parity.py
+          python formal/witnesses/countermodel.py --prefix 15 > /dev/null
+          python formal/witnesses/test_guard_countermodels.py
       - name: Core verdict, notation, and semantic-role registries
         run: |
           python scripts/validate_verdict_semantics.py --fixtures tests/verdict-fixtures.json

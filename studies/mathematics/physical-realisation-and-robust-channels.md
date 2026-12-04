@@ -991,7 +991,7 @@ The public reproducibility route separates finite model replay from historical s
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [CONT]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/theory/lineages/h-continuation/continuation_complete_orthing.md
@@ -1001,3 +1001,67 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [SEL42]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/09ecb596817c6df3371f4570ddd7855c863e34863e07aab2ad130d4178cf38f9/CertifiedSelectorFamily.lean
 [SEL8]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0292fcacef3e13fa618c20bc5eea58ed617d85cc43e7624f60f549a3d803c5cb/SCIENTIFIC_SCOPE.md
 [SEL91]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1d6960b44f149cafab4de9b53c35155fe4f29cad6b9f82137b60d011e2ebf11a/ReviewerTransportBoundaries.lean
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[AL]: https://lamport.azurewebsites.net/pubs/abadi-existence.pdf
+[BC]: https://research-explorer.ista.ac.at/record/5677
+[BEL]: https://arxiv.org/abs/2111.03559
+[BIO]: https://www.wisdom.weizmann.ac.il/~lbn/new_pages/Abstract.html
+[BS]: https://arxiv.org/abs/1512.08464
+[BUB]: https://cba.mit.edu/docs/papers/07.02.bubble.pdf
+[CHAN]: https://arxiv.org/abs/1503.07919
+[CLAY]: https://www.claymath.org/millennium/navier-stokes-equation/
+[CLAYNEWS]: https://www.claymath.org/news/navier-stokes-announcement/
+[DAMB]: https://biblio.ugent.be/publication/2972574
+[ECK]: https://arxiv.org/abs/0812.1554
+[EULER]: https://arxiv.org/abs/2012.12828
+[FEF]: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
+[GJP]: https://sites.ecse.rpi.edu/~agung/Research/DEDS.pdf
+[GPTQ]: https://arxiv.org/abs/2210.17323v2
+[LEI]: https://arxiv.org/abs/1212.5968
+[LM]: physical-realisation-sources.md#source-manuscript
+[N250-146]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e203c1b497da4db352d8d26fb17d835d7c89104ca8b5382da7c2c70ade9053e4/REPRODUCIBILITY.md
+[N250-161]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/221a50045570edb56a62012eff862df258f9af0ae51d74d116ff224e5c5498e7/ARTICLE.md
+[N250-162]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b824c43b4f4fad672bb96e930241787b8d07d36a69d49f20ea9d85d2d51b43d2/EXACT_EFFECT_ALGEBRA.md
+[N250-163]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a282ebf891d26ca2e55fc93bdb73fa3159f60a6388545b930076c17fd73c7571/ORACLE_AND_FORCE_PRECISIONS.md
+[N250-164]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/66e0a9c2856b28ea2c701dba5c88350b4de6c513ff0922232863b17e2744f69d/PRIOR_ART_DISPOSITION.md
+[N250-165]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6e3c5aee5d3c339d8a58a4087ea78ded5b75c616dc18ffa697732d44c16ccae6/REALISABILITY_AND_RESOURCE_ACCOUNT.md
+[N250-167]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/08d2b29597f4ee32240d7c54ed0fa70b1aa6d1e35d6d16253fd3fde078ddb04d/README.md
+[N250-168]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0f65f172926e61ff7280ec2e13fd36b4ff287ea530ebbfa00c9dce831f3355fa/context_effects.py
+[N250-169]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7614ed0a2d9eca6c2e07c74ee0e02c902cff4956b07347ee9b1b47e70edd8ee2/exhaustive_validation.py
+[N250-170]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/808a9297d27b903722b4fc04ad9a526d3cfc3e371b14e5047e1d33d1c6e3e79f/read_cover.py
+[N250-171]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/090c48a908c2780f5eccce07c7b211e3970f0f24ea1188d3528a5195fafe8130/semantic_mutations.py
+[N250-172]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d286e1099431a64390a14c9533d96cdd7aebc673f68ea74953c9c4852e5e24db/source_and_release_validation.py
+[N250-173]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/af8ae17bd3881ab703fc773bf91bffad9859a4fa8f9cb3559d39ed43b4696bf8/test_contract.py
+[N250-174]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a25c4464f85c4b9a8f920b2e208e35164cf821ef69f352d341b4c86046b434a4/BOUNDED_RELEASE_DECISION.md
+[N250-175]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/68d885c2cec1f9551dc9899bac224c17ddb3ebd0f9e2858b7989fea19c12c9dc/PREMISE_AND_ALTERNATIVE_LEDGER.md
+[N250-180]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cb9aa16dc764ad0aa193ca464e2335a8474b782084a573ab1ede1420eda228ff/COLLATION_ADDENDUM.md
+[N250-182]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/61deeb33635687c7206fe0b70bf0160d4ed42ad72200f42ef7214bcc2ecb839c/INDEPENDENT_REVIEW_v1.md
+[N250-183]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ba4f0fa9ed04750b629b5a504c976de589c3899c9c753742dd34cbb0cdcd644c/check_observations.py
+[N250-196]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1dff5f73b342b3685837468887215898a1754786cf22127497587c99c3622fb5/INDEPENDENT_REVIEW_v1.md
+[N250-197]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cf9ac967668e35fc47c89214efbd9f84aa97a820ec255ffff4d48b41b1af1d3a/independent_models.py
+[N250-198]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b94b8df9b31c8b635743440afc3525fb6abff282336ef1ba9e2dd9a316f6fee4/run_independent_mutations.py
+[N250-199]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e1303f10bbe5da403553c2be7f2b7ff468f0567b501f63d854cfb3f908cabcf2/run_independent_review.py
+[N250-205]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/05f00f5678a39cc0e608b3ded1184321a2a42112150b7c1841a9a345ad701fbf/REVIEW_RECEIPT.md
+[N250C-114]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/e2fe376205e5690cd7928f19650e8ff02d96b661385a2f4100d38e10505a2c0d/README.md "Next-250 cohort index 114; SHA-256 e2fe376205e5690cd7928f19650e8ff02d96b661385a2f4100d38e10505a2c0d"
+[N250C-115]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/7962950f50dcaedd6df77814cd65376783e7473e05e305472b98e5037d1c076e/A1_SOURCE_REVIEW.md "Next-250 cohort index 115; SHA-256 7962950f50dcaedd6df77814cd65376783e7473e05e305472b98e5037d1c076e"
+[N250C-116]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/7faba8ad9cb427ecaf7ee478ad7fb70836896f22ae5bd34e15853181197e040a/A2_SOURCE_REVIEW.md "Next-250 cohort index 116; SHA-256 7faba8ad9cb427ecaf7ee478ad7fb70836896f22ae5bd34e15853181197e040a"
+[N250C-117]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/dc7966ef933a7327571d50034f9db6c948fbe11cdf3edd321da900913294b271/A3_SOURCE_REVIEW.md "Next-250 cohort index 117; SHA-256 dc7966ef933a7327571d50034f9db6c948fbe11cdf3edd321da900913294b271"
+[N250C-118]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/70f00b8ea97851e72057b89da66b6e1dea7f30c774ea75e5dabc4ebc3c89de0b/check_original_replay_guards.py "Next-250 cohort index 118; SHA-256 70f00b8ea97851e72057b89da66b6e1dea7f30c774ea75e5dabc4ebc3c89de0b"
+[N250C-119]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/1ef7df66227a399d74d48aea827605846cd753f12c45cf3493c85b0c2a89b787/finite_controls.py "Next-250 cohort index 119; SHA-256 1ef7df66227a399d74d48aea827605846cd753f12c45cf3493c85b0c2a89b787"
+[N250C-120]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/314fb0521f809e3c5ca471363341546f9bcb88737109f861dff14b78414f0dc1/A2_replay.py "Next-250 cohort index 120; SHA-256 314fb0521f809e3c5ca471363341546f9bcb88737109f861dff14b78414f0dc1"
+[N250C-121]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/a02ac9ee8c6108bd247c64c8a5fdfd66741dfdc24370600b90fe1ae15c2c6946/replay.py "Next-250 cohort index 121; SHA-256 a02ac9ee8c6108bd247c64c8a5fdfd66741dfdc24370600b90fe1ae15c2c6946"
+[N250C-122]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/6867f7a07652ed5f5f7982007ebe478e69e6b5502b4f7c41343be180a76ebc01/test_artifact.py "Next-250 cohort index 122; SHA-256 6867f7a07652ed5f5f7982007ebe478e69e6b5502b4f7c41343be180a76ebc01"
+[N250C-123]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/4876c53cfb35f3b4df7f4a34c1d932107cede8b1d3a9682598d91d3dee36b74a/test_replay_guards.py "Next-250 cohort index 123; SHA-256 4876c53cfb35f3b4df7f4a34c1d932107cede8b1d3a9682598d91d3dee36b74a"
+[N250C-124]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/667c870e8b04f8486008ee43bb4cf6a6486d88160941c667443c2d702f0a2fe4/verify_artifact.py "Next-250 cohort index 124; SHA-256 667c870e8b04f8486008ee43bb4cf6a6486d88160941c667443c2d702f0a2fe4"
+[NIST]: https://csrc.nist.gov/glossary/term/air_gap
+[NOAA]: https://www.spaceweather.gov/impacts/hf-radio-communications
+[NSR]: https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
+[PDE]: https://arxiv.org/abs/1609.06401
+[PFM]: https://arxiv.org/abs/2604.27911
+[SHAN]: https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+[SHEN]: https://arxiv.org/html/1610.02365v1
+[SINDY]: https://arxiv.org/abs/1509.03580
+[TAO]: https://arxiv.org/abs/1402.0290
+[TEMPEST]: https://csrc.nist.gov/glossary/term/tempest
+[WRIGHT]: https://arxiv.org/abs/2104.13386

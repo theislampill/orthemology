@@ -31,6 +31,9 @@ HEADING_RE = re.compile(r"(?m)^#{1,6}\s+(.+)$")
 PINNED_URL_RE = re.compile(
     r"https://github\.com/theislampill/orthemology/(blob|tree)/a7ff0e33[0-9a-f]*/([^\s\)\]>\"'#]+)"
 )
+BARE_BLOB_RE = re.compile(
+    r"https://github\.com/theislampill/orthemology/blob/[0-9a-f]{7,40}(?=[\)\]\s>\"']|$)"
+)
 
 
 def slugify(heading: str) -> str:
@@ -101,7 +104,9 @@ def main() -> int:
             if not os.path.exists(resolved):
                 broken_files.append((rel_file, target))
 
-        # Check pinned a7ff0e33 GitHub URLs
+        # Check pinned a7ff0e33 GitHub URLs and reject bare /blob/<sha> without a pathname
+        for m in BARE_BLOB_RE.finditer(text):
+            broken_pinned.append((rel_file, m.group(0) + " (bare /blob/<sha> without path)"))
         for m in PINNED_URL_RE.finditer(text):
             kind, target = m.group(1), m.group(2).replace("%20", " ")
             if kind == "blob":

@@ -1764,4 +1764,9 @@ The [geometry proof review][geometry-proof-review], [finite-hull review][finite-
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[GUIDE105-G023]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/39510850bf6cce0af6b35f98367240015afad94db5eebe5c4fa5db60f79dbb8b/README.md
+[GUIDE105-G040]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/726ce66e66d1b1ab39571baf9009b4ee7803e8b1fa9b1a39a3ed58c94cdfdf1f/README.md
+[GUIDE105-G044]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/805e6b3b36cb6b4c25efbcd76e4e93dac970ce31deaa0ae2b9e86558e82e589d/README.md

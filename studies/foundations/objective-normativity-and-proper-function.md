@@ -760,7 +760,7 @@ The primary calibration file reports **50,000** random cases, **30,000** exact c
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [b29-profile-obstructions]: https://api.github.com/repos/theislampill/orthemology/git/blobs/23160036165f4907606f77987f79756aa6c81727
@@ -793,3 +793,27 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [receipt-p-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d918a6e0322ca8e21653e350e0584442b83fb477
 [receipt-p-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c6209be1157069f26b67bec966d4c631d011d978
 [receipt-p-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9a6c7526477cf14ae3b7398504c216229c141a05
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[BZ-N02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4ceff9a6f092876749d2226710882a6ff95048b6
+[BZ-N04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cea30d2044a8860b65367df944764ce3c4676f49
+[BZ-N06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/64a10687764322be6f0f42c4ae45cd18ffdc591d
+[BZ-X01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3419f01230e20643f7b24b4a36af599cb784766a
+[BZ-X02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7feee3f1cbbfb36a66eb677338cd231dfacc844d
+[BZ-X04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2f53c34c70907e538be63df078d8ce75dd6dba12
+[R359BZ-D]: interventions-intrinsic-reasons-and-rivals.md#r359-bz-ref-d
+[R359BZ-N]: interventions-intrinsic-reasons-and-rivals.md#r359-bz-ref-n
+[R359BZ-Q]: interventions-intrinsic-reasons-and-rivals.md#r359-bz-ref-q
+[R359BZ-X]: interventions-intrinsic-reasons-and-rivals.md#r359-bz-ref-x
+[R359BZ-Y]: interventions-intrinsic-reasons-and-rivals.md#r359-bz-ref-y
+[R44-BH01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/89a1ff22a6f2f7d1eee7457546619b5ef36d5538
+[R44-BH02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3790a3a3ffee59f86a9fed4a069382213b569e8a
+[R44-BH03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/982fb1b9447f23bb98c33e6dde87aad70b48a9dd
+[R44-BH04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ae8a329cdc295ba174ebf14e5dff8f450482d73f
+[R44-BI01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c95d30a61e069013fe81a4daffc5a34ea9598763
+[R44-BI02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6a2d27bc88173057f3e59f89c654bf2f712dc61b
+[R44-BI03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/bc698bd08b32687314104bac9bf8a2e58e3963b8
+[R68-S046]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a6c6d2ca42cee5f36a8ed1b8e5c128b2228e155c
+[R68-S047]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cd70099b415e269500aac711ad794cb33e4fe688
+[R68-S048]: https://api.github.com/repos/theislampill/orthemology/git/blobs/59ef46858621f12205bc58f03e4d13998eccc8ee
+[R68-S049]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3882be8b380b1e6eebeebe6ee0c54ecea4f601fe

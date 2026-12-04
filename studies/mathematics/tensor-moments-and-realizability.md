@@ -1323,7 +1323,7 @@ The guides expressly classify the proof-route check as participating work, rathe
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [coercive-source]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/204f63e544b1afd9538230f95f8ebfbc613b9847c579dfb901de6d10e40ebb10/coercive-square-positivity-20261010__RESULT.md
@@ -1340,3 +1340,24 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [signed-source]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/2ac90188cc0cb17d3bb80f3ba63d9dfe62742db5919cf86d7001c7e0baf39e55/RESULT.md
 [tensor-review-source]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/448ace340a04d56aaa26b1cab0d7f720dcda56c3fe1a37bdff76c8375c30ad07/tensor-realizability-independent-review-20261010__REVIEW.md
 [tensor-source]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/449a28007af5a4d372d95be4d8f961a3ac577e723760f7a352327a05d4b6e17a/tensor-realizability-extension-20261010__RESULT.md
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[GUIDE105-G002]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/03a89ae96e6612620b0312aaef1ecb907eff535f66d31d7a4d5dc6f226074e2d/README.md
+[GUIDE105-G004]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/05602a7c8e1353961c33efecd62b7d955064901ca43315aca2c94e704fdbe0cc/README.md
+[GUIDE105-G005]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/0a5cd3af281313de7821dddc9d12bfd5a05af6bd48d818ea29eff48f74893dd0/README.md
+[GUIDE105-G007]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/0fc42ccc06a810a8fb6406ecaf00d4a110d2a1f46d4924fa4eab92859142bd61/README.md
+[GUIDE105-G010]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/1587c146d95459a94d221faf0b67cb18215bc3d97eccf1256b82e9b05cc74d19/README.md
+[GUIDE105-G011]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/1b6017227ffcf86072dc569a06cef3bc88ee6d5eab0c8dbf738d1c4c57fd6b82/README.md
+[GUIDE105-G012]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/1cfb7b8d434f92d76f5c0e207659b8fe8b81e9f07cf0c67a9a03127fc526ccde/README.md
+[GUIDE105-G016]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/280362da432793d6e725fcdab291bf2813f810e4a20832a688f1d966254a3390/README.md
+[GUIDE105-G019]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/2b0b8b6a74b7fdc5ba1dbe6b46008caefa538e1d3b259ea04ed0e2b9585b307a/README.md
+[GUIDE105-G029]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/5335293a33ddba5e10ceb44ec35dd91dbe86f23d107e784cfcb8fa68aafa4ca5/README.md
+[GUIDE105-G035]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/6a76213d0f1df8a2f4e563d2f0fd1ce681823e8d4bdd8f3b2f0801df690fbb0b/README.md
+[GUIDE105-G038]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/719293c172700fb5415668d1237d2be96be74c525451c3d448c7cbfdc2c2449a/README.md
+[GUIDE105-G046]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/823138c702525d3e680a0ba9fab3e733e09179a32389c281902a33f0272e6d1c/README.md
+[GUIDE105-G053]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/914c6786931bacf832a80d8e32941cfbebbdff66f2bc574aad48e5170989c782/README.md
+[GUIDE105-G061]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/9c6ec5263abf1a42e0dea266078d87c572bfc92439236acbaa6bfc4c0ea13242/README.md
+[GUIDE105-G067]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/a8c79cf80ba9fd5643dea744bfc6c9d679421404c9d0ada722e4f3626a76e2b7/README.md
+[GUIDE105-G083]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/d5581d7beec9da984e667a2f66afd97cd98bc2ab2b94f1e76e743ba7ae41c856/README.md
+[GUIDE105-G094]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/e2139a907c0af4aba7dd0e02d838bcef0d0cf521e478adf2bd338a9fa04673ba/README.md
+[GUIDE105-G101]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/e9214d31a3dd05329d0cfde1745d3fe870a0f3c7690ed10f4aefa05f23d124c9/README.md

@@ -392,7 +392,7 @@ The audit corpus preserves failed drafts and code mutations explicitly so refute
 
 ## Archival Provenance
 
-This chapter is a second-pass intellectual consolidation (Issue #38) synthesizing 268 original files from pre-consolidation `main` ([`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6)). All original raw files remain permanently recoverable in Git history; see [docs/CONSOLIDATION-PROOF.md](../../docs/CONSOLIDATION-PROOF.md) and [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md).
+This chapter is a second-pass intellectual consolidation (Issue #38) synthesizing 268 original files from pre-consolidation `main` ([`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6)). All original raw files remain permanently recoverable in Git history; see [docs/CONSOLIDATION-PROOF.md](../../docs/CONSOLIDATION-PROOF.md) and [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md).
 
 <!-- Restored Reference Definitions -->
 [coarse]: https://github.com/theislampill/orthemology/tree/6be7b96e8248b86b12d3cc6213495246f2adafad

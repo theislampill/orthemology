@@ -1096,7 +1096,7 @@ Positive provenance and weighted deduction provide the mathematical ancestry: al
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [FORM]: https://github.com/theislampill/orthemology/blob/28679eaed33ee48cf0c5d15ba6dc3b27aac9067b/theory/lineages/h-formalisation/orthing_formalisation_v1.md
@@ -1123,3 +1123,53 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [receipt-r18-v1-audit]: https://api.github.com/repos/theislampill/orthemology/git/blobs/012add33775207c04204d33e5b618a46378a5e18
 [receipt-r18-v3-audit]: https://api.github.com/repos/theislampill/orthemology/git/blobs/153a21e6676402637c5cda1245914180231db8e8
 [receipt-r18-v4-audit]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4f580ef115a23249672bb1113ebf6706ad06e265
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[13]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6
+[14]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6
+[15]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6
+[16]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6
+[19]: https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Karp.pdf
+[20]: https://www.cs.utexas.edu/users/emerson/Pubs/1991-10.ej.FOCS.ta-games-mu.ps
+[25]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP23/warranted-discrimination-kernel-20261009/RESULT.md
+[26]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP23/certificate-compilation-boundary-20261009/RESULT.md
+[29]: https://homepages.cwi.nl/~rdewolf/publ/qc/dectree.pdf
+[31]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP23/warranted-discrimination-kernel-20261009/CertificateFrontier.lean
+[4]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/178adaf0d9c8f19f2d0eaf5b8118b157e582b356fa9dddfee6ba8ebe6e5da71b/finite-audit-gradient-classification.md
+[42]: https://github.com/theislampill/orthemology/blob/c1a30e5ab19c2160e469b0632d3bdad48ad4b0e8/theory/lineages/h-reflexive-v3/reflexive_revision_evidence_budget_v3.tex
+[5]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/root_math/FINITE_SIDECAR_GEOMETRY_BOUNDARY.md
+[6]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/8aad39f6fb030620059edd4e0639f58078537a10181836b64089f6d82dbe10f4/whole.md
+[BZ-V01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/694f62256d3603f2d6cc1b7d76e00b8493591998
+[BZ-V02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7bc597a7972ab36dd005ae2398eb7bc6af9d810a
+[BZ-V04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3f951e070d4c7d65c5871814d4a3b28727d241f4
+[BZ-W01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/09b2305105d87ca93784f594ac9f49e5af387f0e
+[BZ-W03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8e355e45ea830063cae8af28972dfb4a55627e8e
+[BZ-W05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5c7ddbc2313501613bef77f19be7e00083f89d61
+[BZ-Z01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ee87e9e682b2a5240f642cd25fad306227799115
+[BZ-Z02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/20a23dae5434b7e32ab6f8c5708bd8f3f5889c88
+[BZ-Z04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3e7642792f5a8454c15c949b0ccd42c82be79c13
+[BZ-Z05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/df3ee462f5656b4d2ed8dc5a1f0318b48cc6f4f1
+[CPCT-CQ]: information-and-inquiry-attribution.md
+[CPCT-CR]: information-and-inquiry-attribution.md
+[N250-216]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/e5ede6ba73201e6e3f332d10af259185596644d7e01f90f2544800fe6f685c2b.lean
+[N250-219]: https://github.com/theislampill/orthemology/blob/ffca0abdf25079ef7639fe19776a21db60272fc4/experiments/orthemology-v5-continuations/source-store/bfce50158f65cd757948eb2db6e9e7b885bd9c18ce8d2db3e8c4e481777d2828.lean
+[R250-093]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4/CORPUS_AND_TRANSFER_SCOPE.md "Retained public DERIVED assessment projection; Git 2288057541be6de7c9c876cb62fea97ab1ed55cc; SHA-256 1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4"
+[R359-AR]: information-and-inquiry-attribution.md#r132s-ref-ar
+[R359-AW]: information-and-inquiry-attribution.md#r132s-ref-aw
+[R359BZ-V]: information-and-inquiry-attribution.md#r359-bz-ref-v
+[R359BZ-V; R359BZ-W; R359BZ-Z]: information-and-inquiry-attribution.md#r359-bz-ref-v
+[R359BZ-W]: information-and-inquiry-attribution.md#r359-bz-ref-w
+[R359BZ-Z]: information-and-inquiry-attribution.md#r359-bz-ref-z
+[R44-BJ01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c1058e9cb4263986409838c65c2e8e9e9ab5203e
+[R44-BJ02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/66ca94570444eca6cf651396760f4d9da739dda0
+[R44-BJ03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ff1e5c1696bf479da05048f4609ca148911d80e4
+[R68-S023]: https://api.github.com/repos/theislampill/orthemology/git/blobs/29df89255d3656a069f1d8b6cf35a8b1507a3bd3
+[R68-S024]: https://api.github.com/repos/theislampill/orthemology/git/blobs/11c60c3ca6bc39eeaec2ce0249ef69a40a421060
+[R68-S025]: https://api.github.com/repos/theislampill/orthemology/git/blobs/de2665d5d74d6f969e0dba5c7d81c9aefbd6dc0c
+[R68-S026]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b9caeb31d20e101f8a44fb79a782646da645d2a1
+[R68-S041]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cf03f02e2b6824b196d7a95c4eebc5534b44e288
+[R68-S050]: https://api.github.com/repos/theislampill/orthemology/git/blobs/311cf4a4ce64eb031bf8a390c04f3d455c7d8bb3
+[R68-S051]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2407ca5ba6223b4f804728258aa66383c3a8373f
+[R68-S052]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9d387cf5e81e5e63d859971621f59bf194c40de4
+[R68-S056]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a5e5b85f2057031dccac4346cc928df4fc67f4ab
+[R68-S057]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7ffc6e3cbcc538ad484e5e75bfae93a8c24e166e

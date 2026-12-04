@@ -1386,112 +1386,83 @@ The results identify a claim-specific gap between a coherent description and a p
 
 ## 13. Sources and attribution
 
-### Source manuscript
-
-[LM] *The Last Moat, Third Edition: Physical Realisability, Cross-Substrate Communication, and Holarchic Agency*, dated 10 September 2026, is the source manuscript family consolidated here. Its main TeX body has Git blob `6d5153cc4944f8bd74465cafed4de505d21298f9` and SHA-256 `06256dd01149f7351d4c5fdcd876cc8d8ae0f264c0636b23e699b242165bc8da`. The family comprises that body and 22 dependent components, including substantive sections, worked examples, an edition-change account, claim index and bibliography. It is one manuscript, not 23 independent papers. Its user-originated, AI-assisted authorship and research-stage status do not imply peer review, new physical experiments or proof-assistant verification.
-
-The channel, residual, continuation, export, packing, parity, evidence, support, viability, progress, scheduling, undecidability, attribution and evaluation arguments above retain the manuscript's declared assumptions and negative controls. Proposition 4 and its information consequences compose its export obstruction with the existing finite task-partition result; Corollary 1 explicitly optimises its uniform channel certificate. Neither addition asserts an otherwise unproved physical implementation.
-
-External references below support particular definitions, reported experiments, methodological connections and historical attributions. The use of an abstract or a theorem statement does not imply a complete independent verification of its paper. The Navier–Stokes report's full 166-page proof and Lean development, and the cited physical experiments, are not independently verified or reproduced here.
-
-[CONT] Orthemology, *Continuation-Complete Orthings: Sharp information loss, minimal predictive memory, and safe strategic composition*, 8 September 2026, “From fluid reduction to an Orthemological obligation.” [Exact public source][CONT]. Section 5.4 derives its elementary elimination and averaging identities and preserves the source-relative status of its discovery/certification comparison. The other continuation results are treated in Information and Inquiry and Collective Inquiry.
-
-[FORM] Orthemology, *Graded Representations, Witnessed Revision, and Inquiry Landscapes: A conditional mathematical extension of Orthemology*, version 1 research draft, 8 September 2026. [Exact public source][FORM]. Section 5.5 develops the source's Theorems 10.1–10.2, Corollary 10.3, Proposition 10.4 and Counterexamples 10.6 and 10.8, including their strict hypotheses, degenerate cases and continuation limits. The displayed concentration-and-damping condition is an explicit algebraic composition of its two estimates. The source relates these abstract mechanisms to an uploaded Euler manuscript; no PDE-specific constants, full proof, formal development or physical application of that manuscript is independently verified here. The source's broader representation, witnessed-history and inquiry-landscape arguments remain distinct from this bounded treatment.
-
-Section 5.6 also develops [FORM]'s exact transient-amplification model, uniform-parameter barrier and general surrogate-margin calculation. Its discussion of search, certified reference and target solution retains the source-relative reading limits of that research draft. The finite flow/reset and stability-versus-target arguments are connected to the existing proofs in §§7–8; the infinite-event degree example is stated in Tensor Moments. No new fluid proof, numerical certification or execution of the source's historical checks is claimed.
-
-### Physical channels, processors and representation
-
-The proposed case/type terminology is attributed by the Third Edition to the Orthemology project’s research-stage *Orthemic Core Formalization—Orthing, Episodes, Metaorthemes, Pathway Adequacy*, at historical Git commit `f50dc1aee52356cc6adbef342387576b02afc124`. Section 9 states the relevant definitions and their limits; this historical attribution supplies no independent empirical validation [LM].
-
-- **NIST.** *Air gap* and *TEMPEST*, Computer Security Resource Center glossary. [Air-gap definition][NIST]; [TEMPEST definition][TEMPEST].
-- **Thermal, acoustic and electromagnetic channels.** Guri, Monitz, Mirski and Elovici, *BitWhisper* (2015); Guri, Solewicz, Daidakulov and Elovici, *Fansmitter* (2016); Guri, Kedma, Kachlon and Elovici, *AirHopper* (2014); Guri and colleagues, *GSMem*, USENIX Security (2015), pp. 849–864. [BitWhisper][CHAN]; [Fansmitter][FAN]; [AirHopper][AIR]; [GSMem][GSM].
-- **NOAA Space Weather Prediction Center.** *HF Radio Communications*. [Technical account][NOAA].
-- **Eckford, A. W.** *Molecular Communication: Physically Realistic Models and Achievable Information Rates* (2008). [Author preprint][ECK].
-- **Prakash, M., and Gershenfeld, N.** *Microfluidic Bubble Logic*, Science 315 (2007), 832–835. [Author-hosted paper][BUB].
-- **Benenson, Y., Paz-Elizur, T., Adar, R., Keinan, E., Livneh, Z., and Shapiro, E.** *Programmable and Autonomous Computing Machine Made of Biomolecules*, Nature 414 (2001), 430–434. [Primary author abstract][BIO]; DOI `10.1038/35106533`.
-- **Shen, Y., and colleagues.** *Deep Learning with Coherent Nanophotonic Circuits*, Nature Photonics 11 (2017), 441–446. The experimental qualification used here is from the [2016 first preprint][SHEN].
-- **Wright, L. G., and colleagues.** *Deep Physical Neural Networks Trained with Backpropagation*, Nature 601 (2022), 549–555. [Author preprint][WRIGHT].
-- **Wright, L. G., Wang, T., Onodera, T., and McMahon, P. L.** *Physical Foundation Models: Fixed Hardware Implementations of Large-Scale Neural Networks* (2026), version 1. [Research proposal][PFM].
-- **Frantar, E., Ashkboos, S., Hoefler, T., and Alistarh, D.** *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers*, ICLR (2023). [Version 2 preprint][GPTQ].
-- **Dambre, J., Verstraeten, D., Schrauwen, B., and Massar, S.** *Information Processing Capacity of Dynamical Systems*, Scientific Reports 2 (2012), 514. [Author-institution record][DAMB].
-- **Andreas, J., Dragan, A., and Klein, D.** *Translating Neuralese*, ACL (2017), 232–242. [Primary proceedings record][NEUR].
-- **Rao, R. P. N., and colleagues.** *A Direct Brain-to-Brain Interface in Humans*, PLOS ONE 9 (2014), e111332. [Primary article][RAO].
-
-### Dynamics, information and system design
-
-- **Fefferman, C. L.** *Existence and Smoothness of the Navier–Stokes Equation*, official six-page Clay problem statement with errata. [Problem statement][FEF].
-- **OpenAI.** *Finite Time Blowup for Navier–Stokes*, September 2026, 166 pages. [Research report][NSR]. *On the Navier–Stokes Millennium Prize Problem*, 8 September 2026, [announcement][NSA].
-- **Clay Mathematics Institute.** *Navier–Stokes Equation*, status page read 26 October 2026; *Navier–Stokes Announcement*, 11 September 2026. [Status page][CLAY]; [dated response][CLAYNEWS].
-- **Tao, T.** *Finite Time Blowup for an Averaged Three-Dimensional Navier–Stokes Equation*, Journal of the American Mathematical Society 29 (2016), 601–674. [Author preprint][TAO].
-- **Cardona, R., Miranda, E., Peralta-Salas, D., and Presas, F.** *Constructing Turing Complete Euler Flows in Dimension 3*, PNAS 118 (2021), e2026818118. [Author preprint][EULER].
-- **Cardona, R., Miranda, E., and Peralta-Salas, D.** *Computability and Beltrami Fields in Euclidean Space*, Journal de Mathématiques Pures et Appliquées 169 (2023), 50–81. [Author preprint][BEL].
-- **Lei, Z.** *On Axially Symmetric Incompressible Magnetohydrodynamics in Three Dimensions*, first posted 2012. [Author preprint][LEI].
-- **Bousquet, G. D., and Slotine, J.-J. E.** *A Contraction Based, Singular Perturbation Approach to Near-Decomposability in Complex Systems* (2015). [Author preprint][BS].
-- **Brunton, S. L., Proctor, J. L., and Kutz, J. N.** *Discovering Governing Equations from Data by Sparse Identification of Nonlinear Dynamical Systems*, PNAS 113 (2016), 3932–3937. [Author preprint][SINDY].
-- **Rudy, S. H., Brunton, S. L., Proctor, J. L., and Kutz, J. N.** *Data-Driven Discovery of Partial Differential Equations*, Science Advances 3 (2017), e1602614. [Author preprint][PDE].
-- **Shannon, C. E.** *A Mathematical Theory of Communication*, Bell System Technical Journal 27 (1948), 379–423 and 623–656. [Corrected reprint][SHAN].
-- **Bennett, C. H.** *Notes on Landauer's Principle, Reversible Computation, and Maxwell's Demon*, Studies in History and Philosophy of Modern Physics 34 (2003), 501–510. [Author preprint][BEN].
-- **Abadi, M., and Lamport, L.** *The Existence of Refinement Mappings*, Theoretical Computer Science 82 (1991), 253–284; earlier LICS version (1988). [Author-hosted earlier paper][AL].
-- **Girard, A., Julius, A. A., and Pappas, G. J.** *Approximate Simulation Relations for Hybrid Systems*, IFAC Proceedings Volumes 39(5) (2006), 106–111; extended journal treatment, Discrete Event Dynamic Systems 18 (2008), 163–179. [Author-hosted journal paper][GJP]; [coauthor's publication list][GJPB]. The source manuscript's two-author 2006 entry omitted Julius; this attribution includes him.
-- **Benveniste, A., and colleagues.** *Contracts for System Design*, Foundations and Trends in Electronic Design Automation 12 (2018), 124–400. [Author-institution record][BC].
-- **Schneider, F. B.** *Implementing Fault-Tolerant Services Using the State Machine Approach: A Tutorial*, ACM Computing Surveys 22 (1990), 299–319. [Author-hosted paper][SCH].
-- **Cerf, V., and colleagues.** *Delay-Tolerant Networking Architecture*, RFC 4838, IRTF (2007), informational architecture. [RFC][DTN].
-- **Fischer, M. J., Lynch, N. A., and Paterson, M. S.** *Impossibility of Distributed Consensus with One Faulty Process*, Journal of the ACM 32 (1985), 374–382. [Author-hosted paper][FLP].
-- **Turing, A. M.** *On Computable Numbers, with an Application to the Entscheidungsproblem*, Proceedings of the London Mathematical Society 42 (1936–1937), 230–265. [Paper][TUR].
-- **Hoeffding, W.** *Probability Inequalities for Sums of Bounded Random Variables*, Journal of the American Statistical Association 58 (1963), 13–30. [Publication identity][HOEF].
-
-[LM]: #source-manuscript
-[NIST]: https://csrc.nist.gov/glossary/term/air_gap
-[TEMPEST]: https://csrc.nist.gov/glossary/term/tempest
-[CHAN]: https://arxiv.org/abs/1503.07919
-[FAN]: https://arxiv.org/abs/1606.05915
-[AIR]: https://arxiv.org/abs/1411.0237
-[GSM]: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/guri
-[NOAA]: https://www.spaceweather.gov/impacts/hf-radio-communications
-[ECK]: https://arxiv.org/abs/0812.1554
-[BUB]: https://cba.mit.edu/docs/papers/07.02.bubble.pdf
-[BIO]: https://www.wisdom.weizmann.ac.il/~lbn/new_pages/Abstract.html
-[SHEN]: https://arxiv.org/html/1610.02365v1
-[WRIGHT]: https://arxiv.org/abs/2104.13386
-[PFM]: https://arxiv.org/abs/2604.27911
-[GPTQ]: https://arxiv.org/abs/2210.17323v2
-[DAMB]: https://biblio.ugent.be/publication/2972574
-[NEUR]: https://aclanthology.org/P17-1022/
-[RAO]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111332
-[FEF]: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
-[NSR]: https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
-[NSA]: https://openai.com/index/navier-stokes-solution/
-[CLAY]: https://www.claymath.org/millennium/navier-stokes-equation/
-[CLAYNEWS]: https://www.claymath.org/news/navier-stokes-announcement/
-[TAO]: https://arxiv.org/abs/1402.0290
-[EULER]: https://arxiv.org/abs/2012.12828
-[BEL]: https://arxiv.org/abs/2111.03559
-[LEI]: https://arxiv.org/abs/1212.5968
-[BS]: https://arxiv.org/abs/1512.08464
-[SINDY]: https://arxiv.org/abs/1509.03580
-[PDE]: https://arxiv.org/abs/1609.06401
-[SHAN]: https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
-[BEN]: https://arxiv.org/abs/physics/0210005
-[AL]: https://lamport.azurewebsites.net/pubs/abadi-existence.pdf
-[GJP]: https://sites.ecse.rpi.edu/~agung/Research/DEDS.pdf
-[GJPB]: https://sites.ecse.rpi.edu/~agung/pubs.html
-[BC]: https://research-explorer.ista.ac.at/record/5677
-[SCH]: https://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf
-[DTN]: https://datatracker.ietf.org/doc/html/rfc4838
-[FLP]: https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf
-[TUR]: https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf
-[HOEF]: https://doi.org/10.1080/01621459.1963.10500830
-
-[CONT]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/theory/lineages/h-continuation/continuation_complete_orthing.md
-
-[FORM]: https://github.com/theislampill/orthemology/blob/28679eaed33ee48cf0c5d15ba6dc3b27aac9067b/theory/lineages/h-formalisation/orthing_formalisation_v1.md
+The full source attribution and edition-boundary apparatus for this chapter is maintained in [Physical Realisation and Continuation — Sources and Attribution](physical-realisation-sources.md).
 
 ---
 
 ## Archival Provenance
 
-Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
 [JOIN79]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1847d9defcef9bf83a4aa5caf8f7658d468ef497d45548514c5a66dcc99cd247/CANDIDATE_RELATION_AND_SCOPE.md
+
+<!-- Restored PR #40 owner-work reference definitions -->
+[GUIDE105-G003]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/051d8f8ebc0b27421fef9812de14b59ec9ccb55c46d00685faf75b2fee671698/README.md
+[GUIDE105-G020]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/2bf4aa20d6c009bee1e1a5161163fa1686f48809cc9a37a01d6dc800e5e8e20a/README.md
+[GUIDE105-G043]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/76507e2b3b55b455d380530dd9a152004a79f4a43001e1839b687131b268ffcf/README.md
+[GUIDE105-G068]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/aa25f70324cba0ee0b90ed368549a2344b66c4470b5a7d5da3ec56a2c45c3e6c/README.md
+[GUIDE105-G073]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/b3cdfd7d4208143c2f37da8f9ae2d220622a6af37f9acd6c633a61d657f13d9e/README.md
+[GUIDE105-G075]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/bc1f50cf87277c4f726da9089d1ffded10bec3c149db94bc6d86a6c15a3e8be5/README.md
+[GUIDE105-G082]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/d5287737a29ebdc21d94ada81bd78e77bcc6d7b904d101e541d536852a7b3329/README.md
+[GUIDE105-G091]: https://github.com/theislampill/orthemology/blob/561b6bffea7af95a5eed767ba2e37d9dcc34f31e/research/t20-v6-20261012/sources/e0b751137b92a04177bcf5b2ca4452306cf082bc503cc794062310f6cfc9e8a6/README.md
+[N250-159]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/10d15cd1df71ca909c3598e98d090df25cdcd745861d8bbc9cea9ea9d513be13/validate.sh
+[N250-160]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a67f3ae196aa45d895f881b02787ec04db4a97c344b73a7aa7e126a0d6ded5c7/validate.sh
+[N250-184]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/9ef042d82a12e7aadb8219e41741a21297172dcef72bea3102916eef84f960ad/INVERSE_LIMIT_AND_CONVERGENCE_CORRECTION.md
+[N250-186]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4c9e8a08260d26b8b1821c190c715518d0b763ee1327d396aefd2bbe903dc87a/INDEPENDENT_NONUNIFORM_ACCEPTANCE.md
+[N250-187]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cdff07e133a38347c1a0f5b31787af914c50f3023e6690a42a356ec97ab4e74e/VERIFICATION_NOTE.md
+[N250-188]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/94a47f2ed5926fcef2e178544640eb7f713af3d33b49dd55d0a45445c8769320/MINIMAL_ADDENDUM.md
+[N250-189]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/efb057ac25c9abdb28da8208830f102f18fe225146325a507231605345515747/REVIEW.md
+[N250A-000]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ff64060c0e14ba67437f92f5b714aa7018941c26b9afdf2aa86aba9cbe8bad69/REVIEW.md
+[N250A-001]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e39f418d04d5bb4e5e7a8866150a0aca063a79da707d450f48afbf43623785b1/SPEC.md
+[N250A-002]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1b8136e143af5a48f0c92191e8722e82ec939f441a1b5793514e842a72bfb54f/PUBLIC_VERIFICATION.md
+[N250A-003]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7657c1ef78490a622fd17d88a7737e716da7ee6a5325248bf2a7cefc985b0e6c/CRITERION_REVIEW_V3.md
+[N250A-004]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/73691b50b7a287522d03076011756b9e7c57dd3214935a10062f565c4a889f3f/REVIEW_V2.md
+[N250A-011]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/59ac68fa9278932de6f35d30ef219bc7af9eca63e84f843e4b256103c2afb16e/CANDIDATE_E_COLD_ASSESSMENT.md
+[N250A-012]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4df16d4432931594e928292b9b1535f195588d8ac5bd6af4ab5cd7aa1b0cf7c2/CRITERION_INSTALLATION_ARGUMENT.md
+[N250A-013]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b0782e11f4873366bcc603a687553e717d0ee20e37e66e71cc75970a7f38d9a2/CRITERION_INSTALLATION_SPEC.md
+[N250A-014]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/289830061d35809c9ab1d3103b04898ba066a2d4bfd7519ffbcec79c1367cf2b/REVIEW_SUMMARY.md
+[N250A-015]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0455329eb125848dbdb0601e5e75221804355094382cdf20cd004e59dded8603/SPECIFICATION.md
+[N250A-016]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/855b8f438e5d5f05b53e2d6ee151375a1601d3e568f53b31316b336f07f3def1/TRANSPORT_ARGUMENT.md
+[N250A-017]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/5af09df76949eac6fc6d179b3be863f77bb7c0fcf1bdfe09fcd2d7b67f38d8ef/bounded_audit.py
+[N250A-018]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/dbe3d8618c340acea59a052b4a8ccef2526b93b2f50b3f9db334101fe327aa11/criterion_model.py
+[N250A-019]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/5fdc620bae68555e3f99e1626887553f90038505059cb2f1dc5b75efd03ad94a/rule_install_audit.py
+[N250A-020]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a9a7c5efa87b3e714799a501834bd1fa0cdf2c251693d34a8a79da1f08b9b9f7/rule_install_model.py
+[N250A-021]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3d3ba9169f19449c44428ce8b873a585bb527750a4c68633fca95e0d060a681d/shared_fixture_check.py
+[N250A-022]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6109638cb1ea2d2d427e37867974e2670751b60caf71514078bc01df3e1b0807/test_criterion_model.py
+[N250A-023]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/267fffa1ff0237bb291dd28e07a59519c83514bcde1dc0b87de77ab3639cc1ce/test_rule_installation.py
+[N250A-025]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/f2707b7041e595ac32c378e871abef835b2b3e9e0cb7c15a2e0c8c13b3852466/REVIEW_CHANGELOG.md
+[N250A-026]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d67b95645512d78c51cab469cc71fc4fc5fd622a7c379481f1ee178e1031052a/dynamic_interlock.py
+[N250A-028]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ac4170a11a1487f4a4ae8079c7d8cc5d2971434968c92bec970922b0a2f80230/verify_dynamic.py
+[N250A-031]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7ae9af2dec2088c39766758f5565f2c2bd6536fbb7a9bd80f140087d3fb17a62/STATEMENT_AND_SOURCE.md
+[N250A-032]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/90162a106383eedfb2f7be6a31236c42a81c78d563500d21090b1fb4e2fd3745/check_controls.py
+[N250A-033]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b72e810387325bbde14d9a565b03501b2b1326e26cd63df85069ce1a2789dfa2/REVIEW.md
+[N250A-034]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cada8edbe323dcb7d3ca352103afc0e3e8a30622b0ed08687643672e4e13c6ba/source_replay.py
+[N250C-095]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/ec1c011309d1d4c35fb867cd18366f3a02c52f0217c282c0189d9c8c2cce7c55/PUBLIC_ACCEPTANCE.md "Next-250 cohort index 95; SHA-256 ec1c011309d1d4c35fb867cd18366f3a02c52f0217c282c0189d9c8c2cce7c55"
+[N250C-096]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/aed43e209215077ef16e9855537f2a895dcbd9e82af5c00626a17c74f08e650b/PUBLIC_OCCURRENCE_ATTRIBUTION_CASE.md "Next-250 cohort index 96; SHA-256 aed43e209215077ef16e9855537f2a895dcbd9e82af5c00626a17c74f08e650b"
+[N250C-097]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/edb51175abfa5a10afea085802e37f95cfc4840d68f9ecd0c7d860b9e94fa83b/RESTRICTED_REPAIR_AND_NEXT_HANDOFF_MODEL.md "Next-250 cohort index 97; SHA-256 edb51175abfa5a10afea085802e37f95cfc4840d68f9ecd0c7d860b9e94fa83b"
+[N250C-098]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/79291b4294872f89ea37dc834dd4fb38b49acb5777c0b106007dbb2a1091e21c/SYNTHESIS_RESULT.md "Next-250 cohort index 98; SHA-256 79291b4294872f89ea37dc834dd4fb38b49acb5777c0b106007dbb2a1091e21c"
+[N250C-099]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/c040382cd3b5d7be31e243f837edbaf335d5f265c4e4e5e8ee38bd5d6c42ffcb/PUBLIC_ACCEPTANCE.md "Next-250 cohort index 99; SHA-256 c040382cd3b5d7be31e243f837edbaf335d5f265c4e4e5e8ee38bd5d6c42ffcb"
+[N250C-113]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/f6d0b984c520cb95073765bae052c13990cc9bd85fda622f2cc750cfd58dc82c/REVIEW.md "Next-250 cohort index 113; SHA-256 f6d0b984c520cb95073765bae052c13990cc9bd85fda622f2cc750cfd58dc82c"
+[N250C-125]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/bcd09b50664b6041e13399040878262b6f1e34c54fce46564f91e3a6dfc5adb2/README.md "Next-250 cohort index 125; SHA-256 bcd09b50664b6041e13399040878262b6f1e34c54fce46564f91e3a6dfc5adb2"
+[N250C-126]: https://github.com/theislampill/orthemology/blob/542170635a2b01c57d02d1e01eb195c588509dc5/experiments/orthemology-v5-successors/source-store/ad8dd5d7ad058a5931c19d6b84da0164b29be577eefe541fa2c004b453387b88/ORDERED_COMMAND_TRANSPORT_ACCEPTANCE.md "Next-250 cohort index 126; SHA-256 ad8dd5d7ad058a5931c19d6b84da0164b29be577eefe541fa2c004b453387b88"
+[R250-019]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/050d8724874a2f1c472ea60ac25ce1519cde3a0b2758352d5573b519b0c5e887/RuntimeCancellationControls.lean
+[R250-084]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1a3afb0987c9132f807f0579d1e120819a5741ca301c4ea0f00d978c88dc1ea5/BatchReadiness.lean
+[R250-113]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/21caabe1a994a1f137a91f5c15123a32e61ecc0c9c37ba98b9a7be7c918c8a65/BatchSurvivalModel.lean
+[R250-124]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/25c695850ade6c70755dfe4cd87cb252079f0d9b219ed23945bba4d77dcfeac7/JoinModel.lean
+[R250-128]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/2660006e89558df2b8e21f19fc8e5d8d8ecadbafeb2aa00a7a35ce7860fba3ee/RuntimeV4Challenges.lean
+[R250-136]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/29ea2310e781b1854a06965507c04f4eab3833c1152d1b7d79795abd31571563/Diagnostic_changed_action_has_no_receipt.lean
+[R250-148]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/2dcdece2b95688d09b736bc46fe1258a05ecf93a2dfd05f322637511a3e3edbb/FAMILY104_CURRENT_SCOPE.md "Retained public DERIVED assessment projection; Git 597c89055e2e95edb6f5c3f8f255a1ec2c72379b; SHA-256 2dcdece2b95688d09b736bc46fe1258a05ecf93a2dfd05f322637511a3e3edbb"
+[R250-181]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/35e98610c0aefb3305142db213b83934f790ce7fee78f599e93ef344d7e19bce/BatchExactProgress.lean
+[R250-182]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/36420f1e75f388c264ce66945c8106de0c1eb5df6c4898a4d9af8be981e20419/BatchExactControls.lean
+[R250-194]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3993e78269f82b3bdf9df60e456ca5cec31bb9589a4ecb57d6341ceb2a9a46fa/Diagnostic_fresh_nonce_has_no_receipt.lean
+[R250-204]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3c664ba712bd1edcd2547f280b6e51e56a7088662b746a4c3837dca21209a4f8/SharedTrial.lean
+[R250-205]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3cf48bc4bcd643d8731360235688fb214b48c664f95d77d851c2a9ceec0d52ba/RuntimeCancellationTrace.lean
+[R250-206]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3d00e3902bcae260c5da8f97e1c09584095081c7fc094df8e5f8e3e800043f7c/ContractControls.lean
+[R250-213]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3f1f515f339a1ee07b2c148e4e143c286833b63a9b8feed12f818235efdfc1f6/BatchMemory.lean
+[R250-216]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3fd4d907b3c6b3b41cc608767cd3f48e603303cff76842aa5c62db20f42de94a/CoreChallenges.lean
+[R250-228]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/41e847dd182ef3bedae7fb6c3461cca2382904119cfc04fbef56c7146a84218e/CoreContractControls.lean
+[R250-229]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/41e94ef85091bee475d23e9c7e8d3126db7ad45f665034bdd84059ec4842fd3a/BatchUniqueness.lean
+[R250-237]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/43fcfb07d40fddb7a0a5bf980255aa24df81426f157d8f70d5c4a01f95b1d07c/SourceController.lean
+[R250-248]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4565c5e0f9b2aa7748588a56cc923ae1ca6f15fbd34f5da18b197a43388fcd24/BatchRetryControls.lean
+[R250-249]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4583107aeea76ec0de8470f890406ba7e1c31fb9aa1b8918fc252e02c5d796f0/SharedController.lean
