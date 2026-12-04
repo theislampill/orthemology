@@ -6,7 +6,9 @@ from itertools import product
 import runpy, json, time, hashlib
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
-cm_path=HERE/'countermodel.py' if (HERE/'countermodel.py').exists() else ROOT/'full-polynomial-moment-countermodel-20261010/countermodel.py'
+cm_path=HERE/'countermodel.py'
+if not cm_path.is_file():
+ raise FileNotFoundError(f'Missing required local countermodel: {cm_path}')
 source=runpy.run_path(str(cm_path),run_name='inherited_schur')
 model=source['SchurMoment']()
 def indices(n): return [(a,n-a) for a in range(n+1)]

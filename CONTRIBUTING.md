@@ -38,7 +38,7 @@ Run `python scripts/validate_repo.py` plus the validators in `.github/workflows/
 
 ## Reader maintenance
 
-The existing policies above remain unchanged. The six reader pages are navigation and explanation over source owners, not a second scientific registry. Start at the [verification guide](docs/reader/VERIFICATION-GUIDE.md) and the [work/source crosswalk](docs/project-closure/reader-refactor-issue-35/CROSSWALK.json). An editorial work key is not a scientific result identifier or an acceptance decision.
+The existing policies above remain unchanged. The reader guides are navigation and explanation over source owners, not a second scientific registry. Start at the [verification guide](docs/reader/VERIFICATION-GUIDE.md) and the [consolidation accounting proof](docs/CONSOLIDATION-PROOF.md). An editorial work key is not a scientific result identifier or an acceptance decision.
 
 ### Edit the actual owner
 
@@ -58,12 +58,12 @@ For reader-only changes, edit the affected explanation and its one crosswalk rel
 
 **M05 — Changed conclusion:** inspect the changed source passage, then review its bound synopsis and dependent routes. Do not silence the source-currentness failure by merely replacing its checksum. Unrelated explanations need no gratuitous rewrite.
 
-The [collection reading and maintenance record](docs/project-closure/reader-refactor-issue-35/COLLECTION-COVERAGE.md) retains actual exercises and qualifications; the instructions here are not a claim that all five final-candidate exercises have already passed. Resolve changed scope at the existing owner rather than admitting external bibliographies recursively.
+The [archive provenance guide](docs/ARCHIVE-PROVENANCE.md) and [integration qualification report](docs/INTEGRATION-QUALIFICATION-REPORT.md) record historical retrieval routes and qualification boundaries; the instructions here are not a claim that all maintenance exercises have already passed. Resolve changed scope at the existing owner rather than admitting external bibliographies recursively.
 
 ### Generate and verify through the existing tools
 
-Stage intended additions/removals before generation, because the source digest and manifest use tracked paths. Run `python scripts/generate_current_state.py`, then `python scripts/make_manifest.py`; preserve the authored state block and inspect the generated diff. Neither output may contain a demand to equal its own containing commit hash.
+Stage intended additions/removals before generation, because the source digest and manifest use tracked paths. Run `python -B scripts/generate_current_state.py`, then `python -B scripts/make_manifest.py`; preserve the authored state block and inspect the generated diff. Neither output may contain a demand to equal its own containing commit hash.
 
-Run `python -B tests/test_reader_census.py`, `python -B tests/test_reader_pilot.py` and `python -B scripts/check_reader_pilot.py` for reader identity, edition and route controls. Also run `python scripts/generate_current_state.py --check`, `python scripts/validate_current_state.py`, `python scripts/validate_internal_references.py` and the unchanged mandatory gates in [the actual CI workflow](.github/workflows/validate.yml). Repeating generation must leave the candidate unchanged. Use the workflow’s pinned environment when claiming native qualification; a different local interpreter is not the same environment.
+Run `python -B scripts/check_consolidated_links.py`, `python -B scripts/verify_lossless_ledger.py`, `python -B scripts/generate_current_state.py --check`, `python -B scripts/validate_current_state.py`, and the mandatory gates in [the actual CI workflow](.github/workflows/validate.yml). Repeating generation must leave the candidate unchanged. Use the workflow’s pinned environment when claiming native qualification; a different local interpreter is not the same environment.
 
 A historical command in a source archive is evidence of that source’s procedure, not automatically a supported command for this checkout. Respect public/private input boundaries and do not run a broad scientific replay merely to validate a documentation link. Mechanical checks do not establish scholarly comprehension, empirical validity, independent review or owner acceptance.

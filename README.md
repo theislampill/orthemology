@@ -87,8 +87,8 @@ A recovered instruction can be genuine, accurately copied, and issued by an auth
 ## Repository Reference
 
 - **Normative registries:** [docs/verdict-registry.yaml](docs/verdict-registry.yaml) · [docs/notation-registry.yaml](docs/notation-registry.yaml)
-- **Schemas & examples:** [schemas/](schemas/) · [examples/](examples/)
+- **Schemas & examples:** [schemas/](schemas/) · [examples/](examples/) (<!-- state:example-json-count -->9<!-- /state:example-json-count --> JSON examples)
 - **Applications & terminology:** [applications/](applications/) · [terminology/README.md](terminology/README.md)
-- **Decision records:** [docs/decisions/](docs/decisions/) (0001–0041)
+- **Decision records:** [docs/decisions/](docs/decisions/) (<!-- state:decision-range -->0001–0041<!-- /state:decision-range -->)
 - **Sourcing & bibliography:** [references/orthemology.bib](references/orthemology.bib) · [docs/sourcing/](docs/sourcing/)
 - **Citing:** No stable release or DOI exists (see [OPEN-DECISIONS.md](OPEN-DECISIONS.md)). Cite by commit per [docs/CITING.md](docs/CITING.md).

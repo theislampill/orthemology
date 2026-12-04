@@ -16,15 +16,22 @@ REQUIRED_BINDINGS={
  'countermodel.py',
 }
 bindings_path=HERE/'INPUT_BINDINGS.json'
-assert bindings_path.is_file(), 'Missing required INPUT_BINDINGS.json'
+if not bindings_path.is_file():
+ raise FileNotFoundError('Missing required INPUT_BINDINGS.json')
 bindings=json.loads(bindings_path.read_text())
-assert isinstance(bindings, dict) and REQUIRED_BINDINGS.issubset(bindings.keys()), 'Incomplete or empty INPUT_BINDINGS.json'
+if not (isinstance(bindings, dict) and REQUIRED_BINDINGS.issubset(bindings.keys())):
+ raise ValueError('Incomplete or empty INPUT_BINDINGS.json')
 for relative,expected in bindings.items():
- target=(HERE/relative) if (HERE/relative).is_file() else (ROOT/relative)
- assert target.is_file(), 'Missing bound input file: '+relative
- assert hashlib.sha256(target.read_bytes()).hexdigest()==expected, 'Input hash mismatch: '+relative
+ target=HERE/relative
+ if not target.is_file():
+  raise FileNotFoundError('Missing bound local input file: '+relative)
+ actual=hashlib.sha256(target.read_bytes()).hexdigest()
+ if actual!=expected:
+  raise ValueError('Input hash mismatch: '+relative)
 runpy.run_path(str(HERE/'compute_hidden_bound.py'),run_name='__main__')
 hidden=json.loads((HERE/'HIDDEN_BOUND.json').read_text())
+if hidden.get('source_sha256')!=bindings['countermodel.py']:
+ raise ValueError('Executed countermodel digest mismatch')
 checks=[]
 def check(name,condition):
  if not condition: raise AssertionError(name)

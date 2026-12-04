@@ -128,6 +128,9 @@ def main() -> int:
                     unresolved_refs.append((rel_file, m.group(1)))
 
     ok = True
+    if checked == 0:
+        ok = False
+        print("FAIL: 0 Markdown files checked (empty target population)")
     if broken_files:
         ok = False
         print(f"FAIL: {len(broken_files)} broken relative file link(s):")
