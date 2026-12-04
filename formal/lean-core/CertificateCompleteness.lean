@@ -1,211 +1,1081 @@
-import CertificateSoundness
+/- Completeness is proved by actual mutual source-derivation induction.
+Finite formation families become literal finite child lists; no proof object,
+choice oracle, or derivability predicate is stored in a certificate. -/
+import CertificateRules
+namespace JointCertificates
+set_option maxRecDepth 32768
+set_option maxHeartbeats 32000000
+set_option linter.unusedVariables false
 
-/-! Proof-side finite choice constructs actual submitted syntax. None of these
-constructions occurs in the executable checker's dependency closure. -/
-noncomputable section
-namespace OrthemicCertificate
-open HiddenParity HiddenParity.Stage HiddenParity.Necessity
-variable {q n k : ℕ}
+theorem e_ctx_complete {Γ : P01AC.Tel} (h : P01AC.ExtensionalRepair.CtxE Γ) :
+    Proved (.ctxE Γ) := by
+  induction h using P01AC.ExtensionalRepair.CtxE.rec
+    (motive_2 := fun Γ A _ => Proved (.formE Γ A))
+    (motive_3 := fun Γ p A _ => Proved (.hasE Γ p A)) with
+  | @nil  =>
+      apply proved_rule (.CtxE_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxE_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormE_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormE_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormE_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormE_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasE_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasE_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasE_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasE_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasE_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasE_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasE_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
 
-theorem Component.exists_valid {I : Input q n k} (hI : I.Valid)
-    {B : Support q} {θ : Fin q} {A E : Finset (Pair n k)} {entry : Fin n}
-    (hq : MarkovQualifying (I.kernel hI) Prod.fst B I.priority θ A E)
-    (hentry : entry ∈ usedStates Prod.fst E) :
-    ∃ c : Component n k, c.pairs = E ∧ c.Valid I B θ A entry := by
-  classical
-  obtain ⟨hEA,hno,hEC,hpar⟩ := hq
-  obtain ⟨e,he⟩ := hEC.nonempty
-  let root := e.1
-  let U := usedStates Prod.fst E
-  have hr : root ∈ U := Finset.mem_image.mpr ⟨e,he,rfl⟩
-  have pathExists : ∀ s ∈ U, ∃ p : Path (Fin n) (Fin k), Path.Valid E (I.internal B) s root p := by
-    intro s hs
-    apply Path.exists_valid
-    simpa only [Input.internal_kernel I hI B] using hEC.connected s hs root hr
-  have reverseExists : ∀ s ∈ U, ∃ p : Path (Fin n) (Fin k), Path.Valid E (I.internal B) root s p := by
-    intro s hs
-    apply Path.exists_valid
-    simpa only [Input.internal_kernel I hI B] using hEC.connected root hr s hs
-  let toRoot (s : Fin n) : Path (Fin n) (Fin k) :=
-    if hs : s ∈ U then Classical.choose (pathExists s hs) else ⟨s,[]⟩
-  let fromRoot (s : Fin n) : Path (Fin n) (Fin k) :=
-    if hs : s ∈ U then Classical.choose (reverseExists s hs) else ⟨root,[]⟩
-  let links : List (Link n k) := U.toList.map (fun s => ⟨s,toRoot s,fromRoot s⟩)
-  refine ⟨⟨E,root,links⟩,rfl,?_⟩
-  refine ⟨hEC.nonempty,hEA,hr,hentry,?_,?_,?_,?_,?_⟩
-  · simpa [links,List.map_map,Function.comp_def] using U.nodup_toList
-  · simp [links,List.map_map,Function.comp_def,Component.used,U,usedStates]
-  · intro l hl
-    obtain ⟨s,hs,rfl⟩ := List.mem_map.mp hl
-    have hsU : s ∈ U := Finset.mem_toList.mp hs
-    constructor
-    · simpa [toRoot,hsU] using Classical.choose_spec (pathExists s hsU)
-    · simpa [fromRoot,hsU] using Classical.choose_spec (reverseExists s hsU)
-  · intro f hf
-    refine ⟨?_,?_,?_⟩
-    · simpa only [Input.internal_kernel I hI B] using hEC.successors_nonempty f hf
-    · simpa only [Input.internal_kernel I hI B] using hEC.closed f hf
-    · intro y hy
-      simpa only [Input.internal_kernel I hI B] using hno f hf y hy
-  · intro σ hσ hm
-    obtain ⟨d,⟨⟨f,hf,hfd⟩,hmin⟩,hev⟩ := hpar σ hσ (fun f hf => funext (hm f hf))
-    exact ⟨f,hf,by simpa [hfd] using hev,by simpa [hfd] using hmin⟩
+theorem e_form_complete {Γ : P01AC.Tel} {A : P01AC.Ty} (h : P01AC.ExtensionalRepair.FormE Γ A) :
+    Proved (.formE Γ A) := by
+  induction h using P01AC.ExtensionalRepair.FormE.rec
+    (motive_1 := fun Γ _ => Proved (.ctxE Γ))
+    (motive_3 := fun Γ p A _ => Proved (.hasE Γ p A)) with
+  | @nil  =>
+      apply proved_rule (.CtxE_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxE_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormE_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormE_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormE_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormE_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasE_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasE_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasE_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasE_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasE_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasE_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasE_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
 
-theorem Witness.exists_valid {I : Input q n k} (hI : I.Valid)
-    {B : Support q} {θ : Fin q} {A : Finset (Pair n k)} {s : Fin n}
-    (h : ReachableExit (I.kernel hI) B θ A s ∨
-      ∃ t ∈ markovTargetStates (I.kernel hI) Prod.fst B I.priority θ A,
-        Reach Prod.fst (internalSuccessors (I.kernel hI) B) A s t) :
-    ∃ w : Witness n k, w.Valid I B A s θ := by
-  classical
-  rcases h with ⟨e,he,hp,y,hy,_,hc⟩ | ⟨t,ht,hp⟩
-  · have hpr : Reach Prod.fst (I.internal B) A s e.1 := by simpa only [Input.internal_kernel I hI B] using hp
-    obtain ⟨p,hp⟩ := Path.exists_valid hpr
-    exact ⟨.exit p e y,hp,he,hy,by simpa using hc⟩
-  · obtain ⟨E,hE,htE⟩ := (markovTargetStates_exact _ _ _ _ _ _ _).mp ht
-    obtain ⟨c,_,hc⟩ := Component.exists_valid hI hE htE
-    have hpr : Reach Prod.fst (I.internal B) A s t := by simpa only [Input.internal_kernel I hI B] using hp
-    obtain ⟨p,hp⟩ := Path.exists_valid hpr
-    exact ⟨.target p c t,hp,hc⟩
+theorem e_has_complete {Γ : P01AC.Tel} {p : P01D.Poly} {A : P01AC.Ty} (h : P01AC.ExtensionalRepair.HasE Γ p A) :
+    Proved (.hasE Γ p A) := by
+  induction h using P01AC.ExtensionalRepair.HasE.rec
+    (motive_1 := fun Γ _ => Proved (.ctxE Γ))
+    (motive_2 := fun Γ A _ => Proved (.formE Γ A)) with
+  | @nil  =>
+      apply proved_rule (.CtxE_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxE_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormE_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormE_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormE_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormE_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormE_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasE_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasE_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasE_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasE_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasE_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasE_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasE_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasE_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasE_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasE_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasE_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
 
-/-- Finite keyed obligations can be selected independently for every submitted
-state/candidate key. No certificate-existence premise appears here. -/
-theorem obligations_exist {I : Input q n k} (hI : I.Valid)
-    (B : Support q) (W : Finset (Fin n)) (A : Finset (Pair n k))
-    (hw : ∀ s ∈ W, ∀ θ ∈ B, ∃ w : Witness n k, w.Valid I B A s θ) :
-    ∃ obs : List (Obligation q n k),
-      (obs.map (fun o => (o.state,o.candidate))).Nodup ∧
-      (obs.map (fun o => (o.state,o.candidate))).toFinset = W ×ˢ B ∧
-      ∀ o ∈ obs, o.witness.Valid I B A o.state o.candidate := by
-  classical
-  letI : NeZero k := ⟨Nat.ne_of_gt hI.1.2.2.1⟩
-  let keys := W ×ˢ B
-  let witness (z : Fin n × Fin q) : Witness n k :=
-    if hz : z ∈ keys then Classical.choose (hw z.1 (Finset.mem_product.mp hz).1 z.2 (Finset.mem_product.mp hz).2)
-    else .exit ⟨z.1,[]⟩ (z.1,0) z.1
-  let obs := keys.toList.map (fun z => (⟨z.1,z.2,witness z⟩ : Obligation q n k))
-  refine ⟨obs,?_,?_,?_⟩
-  · simpa [obs,List.map_map,Function.comp_def] using keys.nodup_toList
-  · simp [obs,List.map_map,Function.comp_def,keys]
-  · intro o ho
-    obtain ⟨z,hz,rfl⟩ := List.mem_map.mp ho
-    have hzkeys : z ∈ keys := Finset.mem_toList.mp hz
-    simpa [witness,hzkeys] using Classical.choose_spec
-      (hw z.1 (Finset.mem_product.mp hzkeys).1 z.2 (Finset.mem_product.mp hzkeys).2)
+theorem j_ctx_complete {Γ : P01AC.Tel} (h : JointCompletion.CtxJ Γ) :
+    Proved (.ctxJ Γ) := by
+  induction h using JointCompletion.CtxJ.rec
+    (motive_2 := fun Γ A _ => Proved (.formJ Γ A))
+    (motive_3 := fun Γ p A _ => Proved (.hasJ Γ p A)) with
+  | @ctxBase Γ pr0 =>
+      have base0 := e_ctx_complete pr0
+      apply proved_rule (.CtxJ_ctxBase Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @nil  =>
+      apply proved_rule (.CtxJ_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxJ_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @formBase Γ A pr0 =>
+      have base0 := e_form_complete pr0
+      apply proved_rule (.FormJ_formBase Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormJ_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormJ_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @hasBase Γ p A pr0 =>
+      have base0 := e_has_complete pr0
+      apply proved_rule (.HasJ_hasBase Γ p A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasJ_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasJ_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasJ_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasJ_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasJ_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasJ_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasJ_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
+  | @sigmaElim Γ A B P d z pr0 pr1 pr2 pr3 pr4 pr5 ih0 ih1 ih2 ih3 ih4 ih5 =>
+      apply proved_rule (.HasJ_sigmaElim Γ A B P d z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, True.intro⟩
+  | @natInduction Γ P p s pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_natInduction Γ P p s)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
 
-/-- A node's finite keyed syntax is constructed from the inherited fixed point. -/
-theorem node_syntax_exists (I : Input q n k) (hI : I.Valid) (B : Support q) (hB : B.Nonempty) :
-    ∃ N : Node q n k, N.support = B ∧
-      N.states = winningRegion (I.kernel hI) I.menu I.priority B ∧
-      N.pairs = regionAllowed (I.kernel hI) I.menu B
-        (winningRegion (I.kernel hI) I.menu I.priority) N.states ∧
-      N.KeysValid ∧ ∀ o ∈ N.obligations,
-        o.witness.Valid I N.support N.pairs o.state o.candidate := by
-  classical
-  let W := winningRegion (I.kernel hI) I.menu I.priority B
-  let A := regionAllowed (I.kernel hI) I.menu B (winningRegion (I.kernel hI) I.menu I.priority) W
-  have hw : ∀ s ∈ W, ∀ θ ∈ B, ∃ w : Witness n k, w.Valid I B A s θ := by
-    intro s hs θ hθ
-    have hfixed := winningRegion_fixed (I.kernel hI) I.menu I.priority B hB
-    have hstep : s ∈ regionStep (I.kernel hI) I.menu I.priority B
-        (winningRegion (I.kernel hI) I.menu I.priority) W := by
-      rw [hfixed]
-      exact hs
-    exact Witness.exists_valid hI (((mem_regionStep _ _ _ _ _ _ _).mp hstep).2 θ hθ)
-  obtain ⟨obs,hnd,hkeys,hobs⟩ := obligations_exist hI B W A hw
-  exact ⟨⟨B,W,A,obs⟩,rfl,rfl,rfl,⟨hnd,hkeys⟩,hobs⟩
+theorem j_form_complete {Γ : P01AC.Tel} {A : P01AC.Ty} (h : JointCompletion.FormJ Γ A) :
+    Proved (.formJ Γ A) := by
+  induction h using JointCompletion.FormJ.rec
+    (motive_1 := fun Γ _ => Proved (.ctxJ Γ))
+    (motive_3 := fun Γ p A _ => Proved (.hasJ Γ p A)) with
+  | @ctxBase Γ pr0 =>
+      have base0 := e_ctx_complete pr0
+      apply proved_rule (.CtxJ_ctxBase Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @nil  =>
+      apply proved_rule (.CtxJ_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxJ_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @formBase Γ A pr0 =>
+      have base0 := e_form_complete pr0
+      apply proved_rule (.FormJ_formBase Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormJ_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormJ_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @hasBase Γ p A pr0 =>
+      have base0 := e_has_complete pr0
+      apply proved_rule (.HasJ_hasBase Γ p A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasJ_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasJ_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasJ_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasJ_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasJ_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasJ_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasJ_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
+  | @sigmaElim Γ A B P d z pr0 pr1 pr2 pr3 pr4 pr5 ih0 ih1 ih2 ih3 ih4 ih5 =>
+      apply proved_rule (.HasJ_sigmaElim Γ A B P d z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, True.intro⟩
+  | @natInduction Γ P p s pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_natInduction Γ P p s)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
 
-/-- Completeness constructs an actual finite AST from winning regions. The
-powerset here is proof-side finite selection and is absent from checking. -/
-theorem region_has_certificate (I : Input q n k) (hI : I.Valid)
-    (B₀ : Support q) (s₀ : Fin n)
-    (hs₀ : s₀ ∈ winningRegion (I.kernel hI) I.menu I.priority B₀) :
-    ∃ c : Body q n k, check I c B₀ s₀ = true := by
-  classical
-  letI : NeZero n := ⟨Nat.ne_of_gt hI.1.2.1⟩
-  let P := I.kernel hI
-  let G := winningRegion P I.menu I.priority
-  let supports := B₀.powerset.filter (fun B => B.Nonempty ∧ (G B).Nonempty)
-  have hsupport : ∀ B ∈ supports, B.Nonempty := fun B hB => (Finset.mem_filter.mp hB).2.1
-  let select (B : Support q) : Node q n k :=
-    if hB : B.Nonempty then Classical.choose (node_syntax_exists I hI B hB)
-    else ⟨B,∅,∅,[]⟩
-  have select_spec : ∀ B ∈ supports, (select B).support = B ∧
-      (select B).states = G B ∧
-      (select B).pairs = regionAllowed P I.menu B G (select B).states ∧
-      (select B).KeysValid ∧ ∀ o ∈ (select B).obligations,
-        o.witness.Valid I (select B).support (select B).pairs o.state o.candidate := by
-    intro B hB
-    simpa only [select, dif_pos (hsupport B hB)] using
-      Classical.choose_spec (node_syntax_exists I hI B (hsupport B hB))
-  let c : Body q n k := (sortSupports supports).map select
-  have cmem : ∀ B ∈ supports, select B ∈ c := by
-    intro B hB
-    exact List.mem_map.mpr ⟨B,(mem_sortSupports supports B).mpr hB,rfl⟩
-  have ckeys : c.map Node.support = sortSupports supports := by
-    change ((sortSupports supports).map select).map Node.support = sortSupports supports
-    rw [List.map_map]
-    conv_rhs => rw [← List.map_id (sortSupports supports)]
-    apply List.map_congr_left
-    intro B hB
-    exact (select_spec B ((mem_sortSupports supports B).mp hB)).1
-  have valid : BodyValid I c := by
-    refine ⟨hI,?_,?_⟩
-    · exact ⟨ckeys ▸ sortSupports_pairwise supports, ckeys ▸ sortSupports_nodup supports⟩
-    · intro N hN
-      obtain ⟨B,hB,rfl⟩ := List.mem_map.mp hN
-      have hBs : B ∈ supports := (mem_sortSupports supports B).mp hB
-      obtain ⟨hNB,hW,hA,hkeys,hobs⟩ := select_spec B hBs
-      refine ⟨hNB.symm ▸ hsupport B hBs,hkeys,?_,hobs⟩
-      intro e he
-      rw [hA] at he
-      obtain ⟨hsource,hmenu,hchild⟩ := (mem_regionAllowed _ _ _ _ _ _).mp he
-      refine ⟨hsource,by simpa only [hNB] using hmenu,?_⟩
-      intro y hy
-      have hsemantic : (liveUpdate P B e y).Nonempty := by simpa [hNB] using hy
-      have hc := hchild y hsemantic
-      by_cases heq : I.live (select B).support e y = (select B).support
-      · have heq' : liveUpdate P B e y = B := by simpa [hNB] using heq
-        simpa only [heq,heq',if_true] using hc
-      · have heq' : liveUpdate P B e y ≠ B := by simpa [hNB] using heq
-        simp only [heq,if_false,heq'] at hc ⊢
-        let C := I.live (select B).support e y
-        have hCB : C ⊆ B := by simpa only [C,hNB] using (Finset.filter_subset (fun σ => 0 < I.row σ e y) B)
-        have hC0 : C ⊆ B₀ := hCB.trans (Finset.mem_powerset.mp (Finset.mem_filter.mp hBs).1)
-        have hyG : y ∈ G C := by simpa only [C,hNB,Input.live_kernel I hI B] using hc
-        have hCs : C ∈ supports := Finset.mem_filter.mpr
-          ⟨Finset.mem_powerset.mpr hC0,hy,⟨y,hyG⟩⟩
-        have hCspec := select_spec C hCs
-        refine ⟨Finset.ssubset_iff_subset_ne.mpr ⟨?_,heq⟩,
-          select C,cmem C hCs,hCspec.1,?_⟩
-        · exact Finset.filter_subset _ _
-        · rw [hCspec.2.1]
-          exact hyG
-  have hB₀ : B₀.Nonempty := HiddenParity.Sufficiency.winningRegion_mem_support_nonempty
-    P I.menu I.priority B₀ s₀ hs₀
-  have hB₀s : B₀ ∈ supports := Finset.mem_filter.mpr
-    ⟨Finset.mem_powerset.mpr (Finset.Subset.refl _),hB₀,⟨s₀,hs₀⟩⟩
-  have hroot := select_spec B₀ hB₀s
-  refine ⟨c,(check_iff I c B₀ s₀).mpr ⟨valid,hB₀,select B₀,cmem B₀ hB₀s,hroot.1,?_⟩⟩
-  rw [hroot.2.1]
-  exact hs₀
+theorem j_has_complete {Γ : P01AC.Tel} {p : P01D.Poly} {A : P01AC.Ty} (h : JointCompletion.HasJ Γ p A) :
+    Proved (.hasJ Γ p A) := by
+  induction h using JointCompletion.HasJ.rec
+    (motive_1 := fun Γ _ => Proved (.ctxJ Γ))
+    (motive_2 := fun Γ A _ => Proved (.formJ Γ A)) with
+  | @ctxBase Γ pr0 =>
+      have base0 := e_ctx_complete pr0
+      apply proved_rule (.CtxJ_ctxBase Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @nil  =>
+      apply proved_rule (.CtxJ_nil )
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+  | @ext Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.CtxJ_ext Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @formBase Γ A pr0 =>
+      have base0 := e_form_complete pr0
+      apply proved_rule (.FormJ_formBase Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @param Γ n pr0 ih0 =>
+      apply proved_rule (.FormJ_param Γ n)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @bottom Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_bottom Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @all Γ B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_all Γ B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @raw Γ pr0 ih0 =>
+      apply proved_rule (.FormJ_raw Γ)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @pi Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_pi Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @sigma Γ A B pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.FormJ_sigma Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @identity Γ A p q pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.FormJ_identity Γ A p q)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @hasBase Γ p A pr0 =>
+      have base0 := e_has_complete pr0
+      apply proved_rule (.HasJ_hasBase Γ p A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨base0, True.intro⟩
+  | @var Γ A n pr0 pr1 ih0 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.lookup_complete pr1
+      apply proved_rule (.HasJ_var Γ A n aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @i Γ A pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_i Γ A)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @k Γ A B pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_k Γ A B)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @s Γ A B C pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_s Γ A B C)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @finite C Γ t τ pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.finite_complete pr3
+      apply proved_rule (.HasJ_finite C Γ t τ aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr0, haux0, True.intro⟩
+      · simp only [Rule.premises, all_append, all_ofFn, All]
+        exact ⟨fun i => ih0 i.val i.isLt, ⟨ih1, True.intro⟩⟩
+  | @allIntro Γ B p pr0 pr1 ih0 ih1 =>
+      apply proved_rule (.HasJ_allIntro Γ B p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @allElim Γ B A p pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_allElim Γ B A p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @rawAtom Γ t pr0 ih0 =>
+      apply proved_rule (.HasJ_rawAtom Γ t)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, True.intro⟩
+  | @rawApp Γ f a pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_rawApp Γ f a)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @piIntro Γ A B b pr0 pr1 pr2 ih0 ih1 =>
+      apply proved_rule (.HasJ_piIntro Γ A B b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr2, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piElim Γ A B a f pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_piElim Γ A B a f)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaIntro Γ A B a b pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_sigmaIntro Γ A B a b)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
+  | @sigmaFst Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaFst Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @sigmaSnd Γ A B z pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_sigmaSnd Γ A B z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @identityIntro Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 ih2 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr3
+      apply proved_rule (.HasJ_identityIntro Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @proofErase Γ A x y p pr0 pr1 pr2 ih0 ih1 ih2 =>
+      apply proved_rule (.HasJ_proofErase Γ A x y p)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, True.intro⟩
+  | @j Γ A x B y e d pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_j Γ A x B y e d)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @conv Γ A p q pr0 pr1 pr2 pr3 ih0 ih1 =>
+      obtain ⟨aux0, haux0⟩ := AuxiliaryCertificates.poly_complete pr2
+      apply proved_rule (.HasJ_conv Γ A p q aux0)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨haux0, pr3, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, True.intro⟩
+  | @piExt Γ A B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 pr11 pr12 pr13 ih0 ih1 ih2 ih3 ih4 ih5 ih6 ih7 ih8 =>
+      apply proved_rule (.HasJ_piExt Γ A B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr9, pr10, pr11, pr12, pr13, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, ih7, ih8, True.intro⟩
+  | @allExt Γ B p q h pr0 pr1 pr2 pr3 pr4 pr5 pr6 pr7 pr8 pr9 pr10 ih0 ih1 ih2 ih3 ih4 ih5 ih6 =>
+      apply proved_rule (.HasJ_allExt Γ B p q h)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+        exact ⟨pr7, pr8, pr9, pr10, True.intro⟩
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, ih6, True.intro⟩
+  | @sigmaElim Γ A B P d z pr0 pr1 pr2 pr3 pr4 pr5 ih0 ih1 ih2 ih3 ih4 ih5 =>
+      apply proved_rule (.HasJ_sigmaElim Γ A B P d z)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, ih4, ih5, True.intro⟩
+  | @natInduction Γ P p s pr0 pr1 pr2 pr3 ih0 ih1 ih2 ih3 =>
+      apply proved_rule (.HasJ_natInduction Γ P p s)
+      · simp only [Rule.checkSide, decide_eq_true_eq]
+      · simp only [Rule.premises, All]
+        exact ⟨ih0, ih1, ih2, ih3, True.intro⟩
 
-/-- Any admitted measurable-seed common policy supplies finite accepted syntax. -/
-theorem policy_has_certificate [NeZero n] {R : Type*} [MeasurableSpace R]
-    (I : Input q n k) (hI : I.Valid) (B : Support q) (s : Fin n) (d : Pair n k)
-    (w : WinningPolicy (R := R) (I.kernel hI) I.menu I.priority d B s) :
-    ∃ c : Body q n k, check I c B s = true :=
-  region_has_certificate I hI B s (winning_policy_mem_winningRegion _ _ _ _ _ _ w)
+/-- Every actual frozen Joint or old-E judgment has a finite accepted certificate. -/
+theorem complete {j : Claim} (h : j.denote) : ∃ c : DerivationCertificate, check c j = true := by
+  cases j with
+  | ctxJ Γ => exact j_ctx_complete h
+  | formJ Γ A => exact j_form_complete h
+  | hasJ Γ p A => exact j_has_complete h
+  | ctxE Γ => exact e_ctx_complete h
+  | formE Γ A => exact e_form_complete h
+  | hasE Γ p A => exact e_has_complete h
 
-/-- The independently checked syntax presents exactly the inherited deterministic
-common-policy existence predicate. It is not a new winning-region theorem. -/
-theorem semantic_iff_certificate [NeZero n] (I : Input q n k) (hI : I.Valid)
-    (B : Support q) (s : Fin n) (d : Pair n k) :
-    SemanticWinning (R := Unit) (I.kernel hI) I.menu I.priority d B s ↔
-      ∃ c : Body q n k, check I c B s = true := by
-  constructor
-  · rintro ⟨w⟩
-    exact policy_has_certificate I hI B s d w
-  · rintro ⟨c,hc⟩
-    exact check_sound hc d
-end OrthemicCertificate
+theorem derivable_iff_certificate (j : Claim) :
+    j.denote ↔ ∃ c : DerivationCertificate, check c j = true :=
+  ⟨complete, fun ⟨_,hc⟩ => check_sound hc⟩
+
+theorem hasJ_iff_certificate (Γ : P01AC.Tel) (p : P01D.Poly) (A : P01AC.Ty) :
+    JointCompletion.HasJ Γ p A ↔ ∃ c : DerivationCertificate, check c (.hasJ Γ p A) = true :=
+  derivable_iff_certificate (.hasJ Γ p A)
+
+#print axioms complete
+#print axioms derivable_iff_certificate
+#print axioms hasJ_iff_certificate
+end JointCertificates

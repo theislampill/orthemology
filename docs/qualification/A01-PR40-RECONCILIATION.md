@@ -14,7 +14,8 @@
 | `ADDED_ON_PR40` | `RETAINED_BYTE_IDENTICAL` | 47 |
 | `MODIFIED_ON_PR40` | `ACCOUNTED_IN_GIT_HISTORY_AND_STUDIES` | 49 |
 | `MODIFIED_ON_PR40` | `CONSOLIDATED_OR_SUPERSEDED_DOC` | 13 |
-| `MODIFIED_ON_PR40` | `RETAINED_UPDATED_SUCCESSOR` | 32 |
+| `MODIFIED_ON_PR40` | `RETAINED_BYTE_IDENTICAL_TO_PR40` | 1 |
+| `MODIFIED_ON_PR40` | `RETAINED_UPDATED_SUCCESSOR` | 31 |
 | **Total Added + Modified PR #40 Paths** | **100% Accounted** | **181** |
 
 ## Complete 181-Path PR #40 Delta Table
@@ -173,7 +174,7 @@
 | `MODIFIED_ON_PR40` | `sha256:48c9094a8614e9ed (legacy baseline path)` | `ACCOUNTED_IN_GIT_HISTORY_AND_STUDIES` | `docs/ARCHIVE-PROVENANCE.md` |
 | `MODIFIED_ON_PR40` | `sha256:4dfa36ef5ffff204 (legacy baseline path)` | `ACCOUNTED_IN_GIT_HISTORY_AND_STUDIES` | `docs/ARCHIVE-PROVENANCE.md` |
 | `MODIFIED_ON_PR40` | `scripts/validate_candidate_state.py` | `ACCOUNTED_IN_GIT_HISTORY_AND_STUDIES` | `docs/ARCHIVE-PROVENANCE.md` |
-| `MODIFIED_ON_PR40` | `scripts/validate_cross_record_semantics.py` | `RETAINED_UPDATED_SUCCESSOR` | `scripts/validate_cross_record_semantics.py` |
+| `MODIFIED_ON_PR40` | `scripts/validate_cross_record_semantics.py` | `RETAINED_BYTE_IDENTICAL_TO_PR40` | `scripts/validate_cross_record_semantics.py` (restored verbatim from `6be7b96e`: fail-closed config handling + unconditional `EVIDENCE_SUPPORT` governance check; contrary mutant rejected) |
 | `MODIFIED_ON_PR40` | `scripts/validate_experiment_readiness.py` | `RETAINED_UPDATED_SUCCESSOR` | `scripts/validate_experiment_readiness.py` |
 | `MODIFIED_ON_PR40` | `scripts/validate_internal_references.py` | `ACCOUNTED_IN_GIT_HISTORY_AND_STUDIES` | `docs/ARCHIVE-PROVENANCE.md` |
 | `MODIFIED_ON_PR40` | `scripts/validate_math_source.py` | `RETAINED_UPDATED_SUCCESSOR` | `scripts/validate_math_source.py` |

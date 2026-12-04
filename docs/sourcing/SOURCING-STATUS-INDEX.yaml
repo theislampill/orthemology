@@ -17,23 +17,21 @@ surfaces:
 - path: references/quran-loci.yaml
   classification: current-authoritative
   scope: Qur'anic loci (primary-verified registry with its own validator)
-- path: docs/project-closure/restoration-v11/fable-research/Fable-R1-SOURCING.md
+- path: studies/restoration/fibre-factorization-synthesis-and-challenges.md
   classification: current-authoritative
   scope: >
-    Fable round-1 prior-art correspondence attributions only (all rows
-    UNVERIFIED; classification and relationship, never source truth)
-- path: docs/project-closure/restoration-v11/post-merge-proposals/PMR007-DEEP-BF-BK-SOURCING-CORRECTION.md
+    Consolidated Fable round-1 prior-art correspondence attributions and
+    six-lane V14 bounded source-locator/prior-art relations (all Fable R1
+    correspondence rows UNVERIFIED; classification and relationship only, never
+    theorem truth, source-world truth, empirical validation, novelty, adoption,
+    champion, meniscus, or closure credit)
+- path: studies/restoration/compositional-interface-proposals-and-countermodels.md
   classification: current-authoritative
   scope: >
     PMR-007 Deep BF-BK proposal-only scholarly attributions and repository
-    ancestry; classification and relationship only, never theorem truth,
+    ancestry consolidated from the baseline PMR007-DEEP-BF-BK-SOURCING-CORRECTION
+    surface; classification and relationship only, never theorem truth,
     source-world truth, novelty, adoption, or meniscus credit
-- path: docs/project-closure/restoration-v11/post-merge-proposals/six-lane-v14-intake/external-evidence/Restoration-Programme-SIX-LANE-V14-SOURCING-CORRECTION.md
-  classification: current-authoritative
-  scope: >
-    Six-lane V14 bounded source-locator and prior-art relations only; never
-    theorem truth, source-world truth, empirical validation, novelty,
-    adoption, champion, meniscus, or closure credit
 - path: docs/sourcing/R3-SOURCING-LEDGER.md
   classification: overlay
   base: docs/sourcing/SOURCING-LEDGER.md
@@ -60,8 +58,8 @@ current_status_by_claim_area:
   project_extension: references/source-status.yaml rows EXT-*
   quranic_loci: references/quran-loci.yaml (29 loci, primary-verified R3)
   academic_corpus: docs/sourcing/R3-SOURCING-LEDGER.md regraded rows over the R2 baseline
-  pmr007_deep_bf_bk_proposal: docs/project-closure/restoration-v11/post-merge-proposals/PMR007-DEEP-BF-BK-SOURCING-CORRECTION.md
-  six_lane_v14_intake: docs/project-closure/restoration-v11/post-merge-proposals/six-lane-v14-intake/external-evidence/Restoration-Programme-SIX-LANE-V14-SOURCING-CORRECTION.md
+  pmr007_deep_bf_bk_proposal: studies/restoration/compositional-interface-proposals-and-countermodels.md
+  six_lane_v14_intake: studies/restoration/fibre-factorization-synthesis-and-challenges.md
   companion_philosophical_and_classical: companion/sourcing/R3-COMPANION-SOURCING-LEDGER.md over the R2 companion baseline
 standing_research_triggers:
   - CIR-1W promotion — direct publisher full-text access (registry row)

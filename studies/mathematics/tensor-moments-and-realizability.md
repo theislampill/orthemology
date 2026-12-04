@@ -938,6 +938,14 @@ $`0\le t<T_0=(1-w)/(2e^{1/2})`$. Every coordinate is positive, the equations $`a
 Suppose a probability $`\sigma`$ represented the record at some $`t>0`$. Then
 $`(B_0(t)-w)\sigma+w\delta_0`$ would have all moments of $`e^{-tx}\mu`$. That latter finite measure has a positive exponential moment and is determinate. The two measures would be equal, although the first has mass at least $`w`$ at zero and the second has none. This is impossible. ∎
 
+**Finite horizons and the endpoint.** Because $`\mu((0,\infty))=1`$, the function $`B_0`$ is continuous and strictly decreasing from $`1`$ to $`0`$, so there is a unique finite endpoint $`t_*>0`$ at which $`B_0(t_*)=w`$. The construction (13) is strictly positive throughout $`[0,t_*)`$, and the normalizing mass $`a_0(t)`$ tends to $`0`$ as $`t\uparrow t_*`$; since a probability Laplace transform cannot vanish at a finite nonnegative time, this supplies a second obstruction to representing the entire scalar path alongside the pointwise moment obstruction above. Moreover, for **every prescribed finite horizon $`H>0`$, there exists an initial law and hierarchy with the stated properties on $`[0,H)`$**: choose $`\lambda>0`$ with $`\lambda H<T_0`$ and replace $`x`$ by $`\lambda x`$ in $`\mu`$ and $`\eta_K`$. Positive scaling leaves the zero-atom mass $`w`$ unchanged, preserves Hamburger determinacy of the initial law (12), and yields
+```math
+a_0(t)=\frac{B_0(\lambda t)-w}{1-w},
+\qquad
+a_r(t)=\frac{\lambda^r B_r(\lambda t)}{1-w}\ (r\ge 1),
+```
+which satisfies $`a_r'=-a_{r+1}`$ with strictly positive coordinates and no Stieltjes representative at any $`t\in(0,H)`$. There is no assertion of a single hierarchy remaining coordinate-positive for all nonnegative times.
+
 The construction uses established extremal-measure results, with the zero-atom premise supplied by [Jabłoński, Jung and Stochel](corrective-dynamics-and-hidden-coordinates.md#references), §2.1, and the full deletion step by [Berg and Christensen](corrective-dynamics-and-hidden-coordinates.md#references), Theorem 7. The logical lesson is precise: uniqueness of the initial representative plus positivity of every *individual moment* does not force later moment realizability.
 
 Here the atom is itself computable. With $`q=e^{-1}`$, the finite Christoffel extremal values are

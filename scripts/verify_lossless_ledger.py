@@ -112,6 +112,33 @@ def main() -> int:
         if path.endswith(".lean"):
             base_lean_shas.add(sha)
 
+    tracked_raw = subprocess.check_output(
+        ["git", "-C", REPO_ROOT, "ls-files", "-z"]
+    )
+    tracked_files = {p.decode("utf-8") for p in tracked_raw.split(b"\x00") if p}
+    repo_real = os.path.realpath(REPO_ROOT)
+
+    def _is_admissible_target(rel_target: str) -> bool:
+        if not rel_target or rel_target.startswith("/") or "\\" in rel_target or os.path.isabs(rel_target):
+            return False
+        parts = rel_target.split("/")
+        if any(seg in ("", ".", "..") for seg in parts):
+            return False
+        if rel_target not in tracked_files:
+            return False
+        cur = REPO_ROOT
+        for seg in parts:
+            cur = os.path.join(cur, seg)
+            if os.path.islink(cur):
+                return False
+        real_full = os.path.realpath(cur)
+        try:
+            if os.path.commonpath([repo_real, real_full]) != repo_real:
+                return False
+        except ValueError:
+            return False
+        return os.path.isfile(cur)
+
     # 2. Verify ledger completeness, uniqueness, SHAs, byte lengths, allowlists, and targets
     ledger_paths: dict[str, str] = {}
     duplicate_rows = 0
@@ -166,7 +193,7 @@ def main() -> int:
                 bad_methods.add(method)
 
             target_full = os.path.join(REPO_ROOT, target)
-            if not os.path.isfile(target_full):
+            if not _is_admissible_target(target):
                 missing_targets.add(target)
                 continue
 
@@ -269,8 +296,34 @@ def main() -> int:
         print("FAIL: formal/lean-core/dependencies/StatisticalRepair.lean does not match path-bound StatisticalRepair.lean")
         return 1
 
+    # Verify disambiguated CertificateCompleteness editions and AuxiliaryCertificates provider (F01)
+    expected_editions = {
+        "formal/lean-core/CertificateCompleteness.lean": (
+            "00a1b081562fc33f99a78dff001f7040e706032659a632932049d566e84107c8",
+            "namespace JointCertificates",
+        ),
+        "formal/lean-core/AuxiliaryCertificates.lean": (
+            "c2c3ebad5fdb7040827f71d4f007bfad410b91188c06da553227a0df7ebc65c5",
+            "namespace AuxiliaryCertificates",
+        ),
+        "formal/lean-core/orthemic-certificate/CertificateCompleteness.lean": (
+            "94ad1e2f7d6e7ef106b108a79459a4b5103b15867711bebb7daea76005934953",
+            "namespace OrthemicCertificate",
+        ),
+    }
+    for rel_ed, (exp_sha256, exp_marker) in expected_editions.items():
+        ed_path = os.path.join(REPO_ROOT, rel_ed)
+        if not os.path.isfile(ed_path):
+            print(f"FAIL: Missing required disambiguated Lean edition: {rel_ed}")
+            return 1
+        ed_raw = open(ed_path, "rb").read()
+        if hashlib.sha256(ed_raw).hexdigest() != exp_sha256 or exp_marker not in ed_raw.decode("utf-8", errors="replace"):
+            print(f"FAIL: Wrong Lean edition or namespace at {rel_ed} (expected {exp_sha256[:12]} / {exp_marker!r})")
+            return 1
+
     print(
-        f"[PASS] 0 mid-file imports, 0 injected sorry, 100% path-bound baseline-blob identity, and "
+        f"[PASS] 0 mid-file imports, 0 injected sorry, 100% path-bound baseline-blob identity, "
+        f"verified disambiguated CertificateCompleteness/AuxiliaryCertificates editions, and "
         f"0 unresolved qualified local imports across {lean_core_count} formal/lean-core/ modules "
         f"({len(active_pairs)} active formal/ Lean declaration pairs)"
     )

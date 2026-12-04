@@ -57,7 +57,7 @@ Two randomness contracts are strictly separated:
 
 All distinguishable channels—including timing and silence—must be counted in $M$, and a shared-random protocol cannot be collapsed into averaged decoder distributions $\bar{p}_m = \mathbb{E}_Z[p_{m,Z}]$, which destroys conditioning $m$ on $Z$.
 
-**Four-Schedule Timing Taxonomy:** Varying when the adversary selects $C$ ($|C|\le b$) relative to $Z$, $m$, and the realized root yields strictly ordered optimal risks (all conditional independence is restricted to fresh unrevealed coins relative to earlier choices given the current public transcript):
+**Four-Schedule Timing Taxonomy:** Varying when the adversary selects $C$ ($|C|\le b$) relative to $Z$, $m$, and the realized root yields weakly ordered optimal risks $S(u,b,M) \le F(u,b,M) \le b/u \le \mathbf{1}_{b\ge 1}$ across all $u > b \ge 0$ and $M \ge 1$, with strict separation possible in general (all conditional independence is restricted to fresh unrevealed coins relative to earlier choices given the current public transcript):
 
 | Schedule | Timing of Adversary Choice $C$ | Optimal Minimax Risk | Structural Mechanism |
 |---|---|---|---|
@@ -66,7 +66,7 @@ All distinguishable channels—including timing and silence—must be counted in
 | **3. After full public transcript/message** | $Z, m$ public before $C$; receiver coin fresh | $b/u$ (independent of $M$) | Largest $b$ coordinates of conditional law $q$ sum to $\ge b/u$; uniform $q$ attains |
 | **4. After realized root revealed** | Adversary sees chosen root before landing | $1$ if $b \ge 1$, $0$ if $b=0$ | Requires noncorruptible actuator or protected commitment |
 
-At $(u,b,M) = (8,3,2)$, these values separate strictly: $3/28 < 1/4 < 3/8 < 1$ (with sorted averaging $5/14$). Transplanting Schedule 1's uniformly sampled 2-root menu into Schedule 2 raises worst-case loss from $3/28$ to $1$ (since $b=3 \ge 2$ corrupts both offered roots), whereas Schedule 2 requires switching to a constant $4+4$ disjoint uniform block partition.
+Equality can hold at boundary parameters: at $(u,b,M) = (3,1,1)$ the first three risks coincide ($1/3 = 1/3 = 1/3 < 1$), and at $b = 0$ all four vanish ($0 = 0 = 0 = 0$). By contrast, at $(u,b,M) = (8,3,2)$, all four values separate strictly: $3/28 < 1/4 < 3/8 < 1$ (with sorted averaging $5/14$). Transplanting Schedule 1's uniformly sampled 2-root menu into Schedule 2 raises worst-case loss from $3/28$ to $1$ (since $b=3 \ge 2$ corrupts both offered roots), whereas Schedule 2 requires switching to a constant $4+4$ disjoint uniform block partition.
 
 **Lean Zero-Error Subset:** Three Lean 4.19 modules (14 exact readbacks under standard axioms) formalize the deterministic/support zero-error boundary: a fixed deterministic decoder $d : \mathrm{Msg} \to U$ guarantees a safe root against all $|C| \le b$ iff $|\mathrm{im}(d)| > b$ (necessity takes $C = \mathrm{im}(d)$ when $|\mathrm{im}(d)| \le b$; sufficiency uses pigeonhole). Picking one representative per nonempty support reduces surely-safe support codes to deterministic decoders, requiring $M \ge b+1$ messages (duplicate labels add no image elements) and transferring directly across $\{\text{pending}, \text{restored}, \text{ruined}\}$ repair states.
 

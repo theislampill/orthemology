@@ -54,6 +54,10 @@ jobs:
           python scripts/validate_negative_fixtures.py
       - name: Companion firewall, sourcing, and noetic/application contracts
         run: |
+          python scripts/validate_source_status.py
+          python scripts/validate_evidence_boundary.py
+          python scripts/validate_claim_sources.py
+          python scripts/validate_sourcing_state.py
           python scripts/validate_quran_loci.py
           python scripts/validate_companion_references.py
           python scripts/validate_layer_map.py
@@ -79,4 +83,7 @@ jobs:
           python scripts/freeze_pilot0.py --packet pilot0-v2 --check
           python scripts/audit_terminology_matching.py
       - name: PDF clean rebuild and text-structure QA
-        run: python scripts/build_pdfs.py --check
+        run: |
+          python scripts/generate_latex_sources.py --check
+          python scripts/validate_latex_sources.py
+          python scripts/build_pdfs.py --check
