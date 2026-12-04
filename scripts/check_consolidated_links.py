@@ -116,8 +116,7 @@ def main() -> int:
             if not ok_pin:
                 broken_pinned.append((rel_file, f"{kind}/{target}"))
 
-        # Check CommonMark reference-link labels in studies/ (explicit [text][label], collapsed [label][],
-        # and shortcut [label] against known companion-defined labels)
+        # Check CommonMark reference-link labels in studies/ (explicit [text][label] and collapsed [label][])
         if rel_file.startswith("studies/"):
             for m in REFUSE_RE.finditer(text_nc):
                 lbl = m.group(1).strip().lower()

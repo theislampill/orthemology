@@ -754,6 +754,8 @@ The common original directory is `docs/project-closure/restoration-v11/post-merg
 
 ### Restored PR #40 CPCT Source Apparatus (`CPCT-CQ`, `CPCT-CR`, `CPCT-CS`, `CPCT-CT`)
 
+These exact source editions retain their own proposal, repair, and execution scopes. Their historical status fields do not report a new run or establish the source/world premises of this exposition. For the complete historical base-directory location of the relative filenames listed below, see the pinned PR #40 source-apparatus sections in [mathematics/information-and-inquiry.md](https://github.com/theislampill/orthemology/blob/6be7b96e8248b86b12d3cc6213495246f2adafad/mathematics/information-and-inquiry.md#L7486-L7512) (`CPCT-CQ`, `CPCT-CR`) and [foundations/objective-normativity-and-corrective-cognition.md](https://github.com/theislampill/orthemology/blob/6be7b96e8248b86b12d3cc6213495246f2adafad/foundations/objective-normativity-and-corrective-cognition.md#L2914-L2942) (`CPCT-CS`, `CPCT-CT`).
+
 <a id="cpct-cq"></a>
 
 **[CPCT-CQ]**

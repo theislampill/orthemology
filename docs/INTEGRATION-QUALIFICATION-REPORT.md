@@ -1,30 +1,22 @@
 # R-0002 Integration Qualification Report (Issue #38)
 
-- **Candidate Branch:** `refactor/clean-consolidation-20261201` (preserving `e0aaf69e` / tag `r0002-candidate-e0aaf69e`, `45fb33c7`, `987eae70`, and `9a2a616b`)
-- **Published Review Branch:** `refactor/r-0002-clean-review-20261204` (linear fast-forward updates on `1e053750` → `73f94f1a` → `ecf70afb` → current commit)
+- **Candidate Branch:** `refactor/clean-consolidation-20261201` (preserving `e0aaf69e` / tag `r0002-candidate-e0aaf69e`, `45fb33c7`, `987eae70`, `9a2a616b`, and `81975ccf`)
+- **Published Review Branch:** `refactor/r-0002-clean-review-20261204` (linear fast-forward updates on `1e053750` → `73f94f1a` → `ecf70afb` → `3b56aa36` → current commit)
 - **Original Baseline (`main`):** `a7ff0e33d1a299db640041c46b1af81ca70851f6` (`16,103` tracked files, `9,527` directories, `310,686,293` logical bytes)
 - **PR #40 Reference:** `6be7b96e8248b86b12d3cc6213495246f2adafad` (`12,762` tracked files)
-- **Status:** **READY FOR INDEPENDENT RE-REVIEW OF REPAIRED DEFECTS — NOT AUTHORIZED FOR MERGE OR ISSUE #38 CLOSURE**
+- **Status:** **REPAIR DELTA ACCEPTED (`B1`–`B6` CLOSED) — WHOLE-CANDIDATE INTEGRATION & ISSUE #38 CLOSURE WITHHELD PENDING REMAINING QUALIFICATION & OWNER DECISIONS**
 
 ---
 
-## 1. Summary of Bounded Remediation Following Third-Round Review of `ecf70afb`
+## 1. Closed Repair Delta (`45fb33c7` → `3b56aa36` → Current)
 
-All verified repairs from `45fb33c7` → `73f94f1a` → `ecf70afb` are retained, and all six concrete blockers (`B1`–`B6`) plus the nonblocking proof-precision edit from `R0002-Independent-Review-ecf70afb.md` have been repaired:
+Four rounds of independent adversarial review closed all identified mathematical, citation, formal-path, active-omission, and publication-consumer defects (`R1`–`R7`, `B1`–`B6`, and separation-proof precision):
 
-1. **`B1` — Restored exact Lean targets for `N250-154` and `N250-155` in self-knowledge:**
-   - `studies/foundations/self-knowledge-and-comprehensive-perfection.md`: Rebound `[N250-154]` and `[N250-155]` back to their exact Lean proof files (`76b7f9d4...lean` and `95832d98...lean`, proving `connected_control_is_constant` and the diagonal/three-edge controls), leaving `sovereignty-conformance-and-edition-scope.md`'s care/authority bindings untouched.
-2. **`B2` — Restored all 48 local reference definitions across the two split chapters:**
-   - Copied the `38` missing local definitions back into `studies/mathematics/reporting-clocks-and-root-queries.md` (`~261 KB <= 350 KB`) and the `10` missing local definitions back into `studies/mathematics/stateful-continuation-and-viability.md` (`~339 KB <= 350 KB`), resolving all `68` split-induced shortcut regressions. Updated `scripts/check_consolidated_links.py` to check collapsed `[label][]` forms alongside explicit `[text][label]` and narrowed its output wording accurately.
-3. **`B3` — Restored all four PR #40 `CPCT` source apparatus blocks (`13` Git identities):**
-   - Restored the exact `CPCT-CQ`, `CPCT-CR`, `CPCT-CS`, and `CPCT-CT` source blocks and edition notes from PR #40 `6be7b96e` into `studies/mathematics/information-and-inquiry-attribution.md` with stable `#cpct-cq`, `#cpct-cr`, `#cpct-cs`, and `#cpct-ct` anchors, and updated `[CPCT-CQ]`, `[CPCT-CR]`, `[CPCT-CS]`, and `[CPCT-CT]` in `certificate-selection-and-completion-costs.md` and `interventions-intrinsic-reasons-and-rivals.md` to target those exact anchors.
-4. **`B4` — Satisfied the retained publication compatibility consumer:**
-   - Restored the exact `5,494`-byte `docs/project-closure/r7e-sol/R7E-SOL-ARXIV-COMPATIBILITY.md` (Git blob `f60720ae4c106f36c62730fa48eecc89c869e50c`) consumed by `scripts/build_pdfs.py`, updated its ledger row in `docs/CONSOLIDATION-LEDGER.tsv.gz` to `RETAINED_VERBATIM`, and verified `build_pdfs.compatibility_report_table_issues()` returns `[]` (`0` issues). (Hosted run `47321155001` on `ecf70afb` already established fresh twice-to-clean convergence for all `6` generated PDFs totaling `62` pages before hitting the missing compatibility report.)
-5. **`B5` — Bound `formal/lean-core/dependencies/StatisticalRepair.lean` strictly:**
-   - Hardened `scripts/verify_lossless_ledger.py` to require exact byte-equality between `formal/lean-core/dependencies/StatisticalRepair.lean` and the path-bound `formal/lean-core/StatisticalRepair.lean` (Git blob `7fd4a9c0f6f36167dfde34ef44084bde270d0c00`), verified to reject substitution with authentic `LiteralSourceQ.lean` (`exit 1`).
-6. **`B6` & nonblocking proof precision:**
-   - Scoped `studies/logic/formal-proof-audits-and-type-boundaries.md:381` (internal negation already excluded in unchanged `HasE`; live questions require an explicitly changed calculus or target) and `studies/mathematics/codebook-bounds-and-continuation-viability.md:41,415,483` (literal `x` vs. `x+0` iteration fusion already settled negatively in unchanged `HasE`; live extensions require an explicitly restricted domain or changed calculus/target).
-   - Updated `studies/restoration/fibre-factorization-synthesis-and-challenges.md:139` from "leaves $|S|-f$ surviving tests" to "leaves at most $|S|-f$ surviving tests" (accounting for shared resources).
+- **Scientific fidelity (`R1`–`R3`, `B6`, proof precision):** Closed. Original unchanged-`HasE` noninhabitation and internal-negation exclusion, exact fixed-codebook values ($V_{\mathrm{fixed}}(11,5,2)=3/8$, $V_{\mathrm{fixed}}(9,4,3)=1/4$), fixed-row private-sampling scope, guarded separation inequality ($\operatorname{sep}_0 \le |S_{\text{surviving}}| \le |S|-f$), and `T352` semantic error-exhaustiveness premise are verified closed.
+- **Citations & PR #40 apparatus (`R4`–`R5`, `B1`–`B3`):** Closed, including the final `B3` shared CPCT scope/location preamble paragraph in `studies/mathematics/information-and-inquiry-attribution.md` linking the pinned PR #40 `6be7b96e` apparatus sections without copying prohibited historical directory names into active prose. `4,504` source-matched citation occurrences (`0` unresolved) and `4,908` baseline-pinned URLs (`0` broken).
+- **Formal/executable & verifier hardening (`R6`–`R7`, `B4`–`B5`):** Closed. `formal/lean-core/` (`256` distinct flat modules / `257` files including `dependencies/StatisticalRepair.lean`) has `0` unresolved qualified local imports and `100%` path-bound baseline-blob identity; `formal/witnesses/check_certificate.py` enforces all `4` original `INPUT_BINDINGS.json` digests; all `7/7` destructive contrary controls reject (`exit 1`).
+- **Hosted CI (`validate` run `739`, [47326355500](https://github.com/theislampill/orthemology/actions/runs/47326355500)):** **GREEN (`success`)** on Ubuntu 24.04 / Python 3.11.9, including promoted Python witnesses (`10/10`, `28/28`, parity), link/ledger checks, registry/schema validators, and `6/6` twice-to-clean PDF builds (`62` pages total, `TOTAL: 0 failures`) with the restored `R7E-SOL-ARXIV-COMPATIBILITY.md` consumer.
+- **Documentary reconciliation:** Synchronized `docs/CONSOLIDATION-PROOF.md` (`565` retained verbatim, `3,194` synthesized, `1,485` Lean-bundle, `256` promoted verbatim / `257` core files, `65` checked Markdown files, `47` non-README study docs) and aligned `scripts/check_consolidated_links.py`'s internal comment with its explicit/collapsed scope.
 
 ---
 
@@ -32,18 +24,18 @@ All verified repairs from `45fb33c7` → `73f94f1a` → `ecf70afb` are retained,
 
 | Gate | Original Issue #38 Requirement | Current Status | Concrete Evidence & Remaining Boundary |
 |---|---|---|---|
-| **A01** | Intellectual **and** physical consolidation of all 16,103 original paths, later deltas, 448 coverage entries, and discovered contributions | **PARTIAL / READY FOR RE-REVIEW** | `16,103 / 16,103` baseline paths accounted for; `B1`–`B3` and `B6` repaired. Full contribution/coverage reconciliation and independent semantic re-review remain required. |
-| **A02** | Exact independent empty-destination restoration, every byte length/SHA-256/blob/mode/tree and required history/dependency closure | **BASELINE VERIFIED / WIDER CLOSURE UNRECEIVED** | Prior baseline materialization and current archive-byte equality verified (`2,354` Lean + `1,492` Python members); wider Profile A history/supplement closure remains unreceived. |
-| **A03** | Actual custody/eligibility in designated private GitHub archive, including holds | **BLOCKED_OWNER_REQUIRED** | No designated-private-destination recovery receipt supplied from this public workspace. |
-| **A04** | Every affected consumer/scientific contract, original denominator, CI, identity/status/evidence contracts | **PARTIAL / REPAIRED FOR B1–B4; OBLIGATION MAPPING PENDING** | `B1`–`B4` and `R6`–`R7` repaired; `build_pdfs.compatibility_report_table_issues()` returns `[]`. Complete obligation dispositions across all original workflow consumers remain pending. |
-| **A05** | Eight fixed reproducibility selections and every additionally affected family, with exact dependency/identity carry or execution | **PARTIAL (Python + 6 PDFs PASS / Lean NOT_RUN)** | Promoted Python witnesses (`10/10`, `28/28`, parity) and `6` publication build chains pass under Python `3.11.9`; `formal/lean-core/` (`257` files) has `0` unresolved qualified imports. Lean/Lake kernel compilation and exact inherited A05 dependency carry remain unreceived. |
+| **A01** | Intellectual **and** physical consolidation of all 16,103 original paths, later deltas, 448 coverage entries, and discovered contributions | **PARTIAL / REPAIRED DEFECTS CLOSED** | `984` tracked files (`93.89%` reduction), `16,103/16,103` baseline paths accounted for, all `R1`–`R5`/`B1`–`B3`/`B6` repairs closed. Complete contribution/coverage reconciliation remains unqualified. |
+| **A02** | Exact independent empty-destination restoration, every byte length/SHA-256/blob/mode/tree and required history/dependency closure | **BASELINE VERIFIED / WIDER CLOSURE UNRECEIVED** | Baseline materialization and exact archive-byte equality verified (`2,354` Lean + `1,492` Python members); wider Profile A history/supplement closure remains unreceived. |
+| **A03** | Actual custody/eligibility in designated private GitHub archive, including holds | **BLOCKED_OWNER_REQUIRED** | Designated private-destination recovery receipt remains outside this public workspace. |
+| **A04** | Every affected consumer/scientific contract, original denominator, CI, identity/status/evidence contracts | **NAMED FAILURES CLOSED / OBLIGATION MAPPING PENDING** | `B1`–`B4` and `R6`–`R7` closed; hosted CI run `739` passes. Complete original-obligation dispositions remain pending. |
+| **A05** | Eight fixed reproducibility selections and every additionally affected family, with exact dependency/identity carry or execution | **PARTIAL (Python + 6 PDFs PASS / Lean NOT_RUN)** | Finite Python witnesses and `6` publication chains pass under Python `3.11.9`. Complete inherited A05 dependency carry or required changed-closure Lean/Lake execution remains unreceived. |
 | **A06** | Scientific comprehension across all twelve avenues in at least three independent cold sessions, with source-keyed adjudication | **BLOCKED / UNSCORED (OWNER/ADJUDICATOR REQUIRED)** | Segregated in owner/adjudicator custody. |
-| **A07** | Frozen anti-rediscovery questions: 15 base + 2 held-outs, score threshold, misses/retests, no status promotion | **CONTENT REPAIRED / INSTRUMENT UNSCORED** | Named `R1` and residual `B6` status contradictions reconciled; frozen 15+2 instrument remains in owner/adjudicator custody. |
-| **A08** | Complete, legible, directly readable actual scholarship and required companions | **LOCAL_REPAIRED / READY FOR RE-REVIEW** | `47` non-README study files (`<= 350 KB`), `8/8` byte-identical PDFs, `B1`–`B3` & `B6` repaired. Independent scholarly re-review required. |
+| **A07** | Frozen anti-rediscovery questions: 15 base + 2 held-outs, score threshold, misses/retests, no status promotion | **CONTENT DEFECTS CLOSED / INSTRUMENT UNSCORED** | Identified content/status contradictions (`R1`, `B6`) closed; frozen 15+2 scoring remains in owner/adjudicator custody. |
+| **A08** | Complete, legible, directly readable actual scholarship and required companions | **REPAIR DELTA CLOSED / WHOLE-CORPUS QUALIFICATION PENDING** | `47` non-README study docs (`max 342 KB <= 350 KB`), `8/8` byte-identical PDFs, `B1`–`B3` (including CPCT preamble) & `B6` closed. |
 | **A09** | Four maintainability scenarios and actual subsequent contributions | **NOT_RUN** | Four disposable maintainability scenarios remain outstanding qualification work. |
-| **A10** | Applicable failure/rollback adversarial classes and positive liveness | **PARTIAL (7/7 VERIFIER CONTROLS PASS / ROLLBACK PENDING)** | All `7/7` destructive contrary controls (4 original + active flagship omission + empty `INPUT_BINDINGS.json` + `B5` wrong-authentic-source alias substitution) reject (`exit 1`). Full rollback drill remains unreceived. |
-| **A11** | Every retained generator/publication chain, twice-to-clean convergence, exact old publications/new provenance and rendering | **6/6 PDF CHAINS PASS; COMPATIBILITY FIX PENDING HOSTED RUN** | Run `47321155001` verified twice-to-clean convergence on all `6` generated PDFs (`62` pages); `B4` compatibility report restored and verified locally; full green hosted run pending on this commit. |
-| **A12** | Whole-candidate independent mathematical/philosophical/engineering qualification, A01–A11 joins, tested rollback and authorized integrated receiving | **BLOCKED_OWNER_REQUIRED** | Withheld pending independent re-review, green hosted CI run, A05/A09/A10 completion, entitled A02/A03/A06/A07 evidence, §3.3 ¶3 naming ruling, and explicit owner authorization. |
+| **A10** | Applicable failure/rollback adversarial classes and positive liveness | **7/7 VERIFIER CONTROLS QUALIFIED / ROLLBACK PENDING** | Positive liveness passes and `7/7` destructive contrary controls reject (`exit 1`). Full applicable recovery/rollback evidence remains unreceived. |
+| **A11** | Every retained generator/publication chain, twice-to-clean convergence, exact old publications/new provenance and rendering | **PASS FOR CONFIGURED 6-PUBLICATION ROUTE (RUN 739)** | Hosted run `739` (`47326355500`) verified twice-to-clean convergence on all `6` generated PDFs (`62` pages, `TOTAL: 0 failures`) including compatibility. Broader retired-consumer reconciliation remains pending. |
+| **A12** | Whole-candidate independent mathematical/philosophical/engineering qualification, A01–A11 joins, tested rollback and authorized integrated receiving | **WITHHELD (OWNER & QUALIFICATION BOUNDARY)** | Integration and Issue #38 closure remain withheld pending complete A01–A11 joins, naming resolution, tested rollback, and explicit owner authorization. |
 
 ---
 
@@ -51,12 +43,13 @@ All verified repairs from `45fb33c7` → `73f94f1a` → `ecf70afb` are retained,
 
 Issue #38 §3.3 currently requires literal zero case-insensitive occurrences across tracked paths and contents and disallows an archival exception without an explicit owner amendment.
 
-In this candidate:
+Observed census at `3b56aa36` (unchanged in raw/archive surfaces by the current documentary edits):
 - **Tracked paths:** `0` hits.
-- **Raw tracked content:** residual occurrences appear strictly in immutable provenance surfaces:
-  1. Immutable pinned baseline GitHub URLs pointing to `a7ff0e33` (`421` occurrences observed at `ecf70afb`, plus any URLs inside the restored `CPCT` apparatus blocks).
-  2. Four explicitly quoted historical path strings in restored PR #40 apparatus (`studies/foundations/interventions-intrinsic-reasons-and-rivals.md` and `studies/foundations/received-actuality-references.md`).
-  3. Three byte-identical historical lineage files under `theory/lineages/` (`25` occurrences).
-  4. Hash-bound historical baseline inventories (`docs/CONSOLIDATION-LEDGER.tsv.gz`, `docs/provenance/RELEASE-MANIFEST.sha256`) and compressed archive member names and preserved body text inside `archive/lossless-bundles/{lean-theorems-16433,python-witnesses-1492}.tar.gz`.
+- **Raw tracked content:** `453` occurrences across `23` files:
+  1. `424` immutable pinned baseline GitHub URLs pointing to `a7ff0e33`.
+  2. `4` explicitly quoted historical path strings in restored PR #40 apparatus (`studies/foundations/interventions-intrinsic-reasons-and-rivals.md` and `studies/foundations/received-actuality-references.md`).
+  3. `25` occurrences across three byte-identical historical lineage files under `theory/lineages/`.
+- **Decoded ledger:** `3,987` occurrences (`docs/CONSOLIDATION-LEDGER.tsv.gz`).
+- **Compressed archives:** Lean archive (`10` matching member names; `37` body occurrences in `8` members); Python archive (`129` matching member names; `31` body occurrences in `20` members).
 
-**Requested Owner Decision:** Either issue a narrow explicit Issue #38 amendment enumerating these exact immutable provenance surfaces (while keeping zero active organizational naming and zero tracked-path hits), or direct full migration to edited successors with designated private archival custody for the originals.
+**Requested Owner Decision:** Either issue a narrow explicit Issue #38 amendment enumerating these exact immutable provenance surfaces (while preserving zero active organizational naming and zero tracked-path hits), or direct full migration to edited successors with designated private archival custody for the originals.
