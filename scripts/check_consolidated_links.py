@@ -44,15 +44,25 @@ def slugify(heading: str) -> str:
 
 
 def iter_md_files():
+    missing_roots = []
+    empty_roots = []
+    found = []
     for rel in TARGETS:
         p = os.path.join(REPO_ROOT, rel)
         if os.path.isfile(p):
-            yield p
+            found.append(p)
         elif os.path.isdir(p):
+            dir_files = []
             for root, _, files in os.walk(p):
                 for f in sorted(files):
                     if f.endswith(".md"):
-                        yield os.path.join(root, f)
+                        dir_files.append(os.path.join(root, f))
+            if not dir_files:
+                empty_roots.append(rel)
+            found.extend(dir_files)
+        else:
+            missing_roots.append(rel)
+    return found, missing_roots, empty_roots
 
 
 def main() -> int:
@@ -73,7 +83,8 @@ def main() -> int:
     unresolved_refs = []
     checked = 0
 
-    for fpath in iter_md_files():
+    md_files, missing_roots, empty_roots = iter_md_files()
+    for fpath in md_files:
         checked += 1
         rel_file = os.path.relpath(fpath, REPO_ROOT).replace("\\", "/")
         sz = os.path.getsize(fpath)
@@ -128,6 +139,12 @@ def main() -> int:
                     unresolved_refs.append((rel_file, m.group(1)))
 
     ok = True
+    if missing_roots:
+        ok = False
+        print(f"FAIL: {len(missing_roots)} declared mandatory target root(s) missing: {missing_roots}")
+    if empty_roots:
+        ok = False
+        print(f"FAIL: {len(empty_roots)} declared directory root(s) contain 0 Markdown files: {empty_roots}")
     if checked == 0:
         ok = False
         print("FAIL: 0 Markdown files checked (empty target population)")
@@ -161,7 +178,7 @@ def main() -> int:
         return 1
 
     print(
-        f"OK: 0 broken links, 0 broken #anchors, 0 oversized (>350 KB) files, "
+        f"OK: 0 broken relative file links, 0 broken same-document #anchors in studies/, 0 oversized (>350 KB) files, "
         f"0 broken pinned a7ff0e33 URLs, and 0 unresolved explicit/collapsed reference links across {checked} Markdown files."
     )
     return 0

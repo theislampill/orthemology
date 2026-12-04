@@ -12,7 +12,7 @@ Conventionally accessible Lean 4 modules and runnable Python countermodels/check
 
 ## Complete Historical Formal Code Archives
 
-Historical/remaining iterations across `2,354` unmodified `.lean` files (`16,609 / 16,609` `(namespace, theorem/lemma)` pairs, including all indented declarations and alternate editions) and `1,492` unmodified scientific Python scripts remain preserved intact in:
+Historical/remaining iterations across `2,544` unmodified `.lean` files (`17,782 / 17,782` `(namespace, theorem/lemma)` pairs, including indented and attribute-prefixed declarations, definition providers, and alternate editions) and `1,492` unmodified scientific Python scripts remain preserved intact in:
 - [archive/lossless-bundles/lean-theorems-16433.tar.gz](../archive/lossless-bundles/README.md)
 - [archive/lossless-bundles/python-witnesses-1492.tar.gz](../archive/lossless-bundles/README.md)
 

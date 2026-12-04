@@ -25,7 +25,7 @@ LEAN_BUNDLE = os.path.join(REPO_ROOT, LEAN_BUNDLE_REL)
 PY_BUNDLE = os.path.join(REPO_ROOT, PY_BUNDLE_REL)
 
 LEAN_DECL_RE = re.compile(
-    r"(?m)^\s*(?:private\s+|noncomputable\s+|protected\s+)?(theorem|lemma)\s+([A-Za-z0-9_.']+)"
+    r"(?m)^\s*(?:@\[[^\]]*\]\s*)*(?:private\s+|noncomputable\s+|protected\s+)*(theorem|lemma)\s+([A-Za-z0-9_.']+)"
 )
 NS_RE = re.compile(r"(?m)^\s*namespace\s+([A-Za-z0-9_.]+)")
 LOCAL_IMPORT_RE = re.compile(r"(?m)^\s*import\s+([A-Za-z0-9_.]+)")

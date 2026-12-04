@@ -28,6 +28,7 @@ jobs:
           python scripts/verify_lossless_ledger.py
           python scripts/generate_current_state.py --check
           python scripts/validate_current_state.py
+          python scripts/make_manifest.py --check
       - name: Promoted Python witness execution
         run: |
           python formal/witnesses/test_certificate_checker.py

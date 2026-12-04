@@ -4,12 +4,12 @@ This directory stores unmodified baseline formal Lean 4 modules and executable P
 
 ## Bundles
 
-1. **`lean-theorems-16433.tar.gz`** (`2,543` regular `.lean` members, `~4.20 MB` compressed)
-   - Preserves unmodified baseline `.lean` modules covering all `16,609 / 16,609` regex-extracted `(namespace, theorem/lemma)` pairs (including indented declarations and alternate editions) **plus** `189` recovered definition-bearing provider modules (`def`, `structure`, `inductive`, `class`, `abbrev`, `instance`, `opaque`, `axiom` without theorem declarations, such as `SourceChecker`, `NativeDecoder`, and `NativeProofGrammar`).
+1. **`lean-theorems-16433.tar.gz`** (`2,544` regular `.lean` members, `~4.20 MB` compressed)
+   - Preserves unmodified baseline `.lean` modules covering all `17,782 / 17,782` regex-extracted `(namespace, theorem/lemma)` pairs (including indented and attribute-prefixed declarations such as `@[simp] theorem` in `JoinOperations.lean`) **plus** `190` provider modules recovered from the earlier `NON_THEOREM_LEAN_WRAPPER` screen (definition-bearing providers such as `SourceChecker`, `NativeDecoder`, and `NativeProofGrammar`, along with modules like `FiniteLists.lean` and `JoinOperations.lean` whose attribute-prefixed theorems were missed by the earlier regex).
    - Pure `lakefile.lean` / non-definition wrapper/audit stubs remain in Git history at `a7ff0e33`.
 2. **`python-witnesses-1492.tar.gz`** (`1,492` regular `.py` members)
    - Preserves unmodified baseline scientific Python witness scripts from `a7ff0e33`.
 
 ## Verification Scope
 
-`python scripts/verify_lossless_ledger.py` verifies exact member existence and Git blob SHA-1 equality against `a7ff0e33` for every archived row in `docs/CONSOLIDATION-LEDGER.tsv.gz`. Archive-byte identity establishes exact preservation of included members; it does **not** by itself establish Lean/Lake compilation or universal dependency completeness outside verified families.
+`python -B scripts/verify_lossless_ledger.py` verifies exact member existence and Git blob SHA-1 equality against `a7ff0e33` for every archived row in `docs/CONSOLIDATION-LEDGER.tsv.gz`. Archive-byte identity establishes exact preservation of included members; it does **not** by itself establish Lean/Lake compilation or universal dependency completeness outside verified families.
