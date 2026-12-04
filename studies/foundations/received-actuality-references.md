@@ -259,7 +259,7 @@ Orthemology. *The Epistemological Architecture of Sound Reason*, especially §§
 
 The following public records preserve the critical audits, repairs, declared limits and historical numerical reports cited above. Their PASS and FAIL labels describe those records; they are not new executions or external review of this exposition. Mathematical ancestry and translated-primary versus secondary-source roles remain as stated in the analyses.
 
-The common source directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each listed filename together with that directory gives its original source path; the immutable Git blob identifies the exact received body.
+The common source directory is the historical proposal-artifacts directory (at baseline commit `a7ff0e33`). Each listed filename together with that directory gives its original source path; the immutable Git blob identifies the exact received body.
 
 <a id="r132s-ref-ai"></a>
 
@@ -318,7 +318,7 @@ The common source directory is `docs/project-closure/ar8r-v11/post-merge-proposa
 
 These exact public records support the preceding arguments, correction history and historical numerical reports. Their recorded PASS, repair and admission labels retain their original scope. They do not report new execution or external review of this exposition. Source acceptance, translated-primary access, custody, formal entailment and world application remain separate evidence levels.
 
-The common original directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each filename below completes that path; the immutable Git-blob link identifies its exact body.
+The common original directory is the historical proposal-artifacts directory (at baseline commit `a7ff0e33`). Each filename below completes that path; the immutable Git-blob link identifies its exact body.
 
 <a id="r359-bz-ref-i"></a>
 

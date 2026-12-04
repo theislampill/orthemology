@@ -503,14 +503,14 @@ For studies, use the [canonical experiment status][c03-experiment-status]. FCSP-
 
 The crosswalk records this curation's actual reading scope. Complete owner indexes give direct note navigation; only specified bodies and proof sources were read in detail. Index-based dispositions are not proof-review credit, and the preserved theorem-origin counts do not measure independent discoveries.
 
-[c03-restoration-programme-bw]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/README.md
-[c03-restoration-programme-deep-index]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/PROPOSED_RESULT_INDEX.yaml
-[c03-restoration-programme-fable-correction]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/fable-research/AR8R-FABLE-R1-CORRECTION-RECEIPT-V1.md
-[c03-restoration-programme-osw]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.md
-[c03-restoration-programme-pilot]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/experiments/t299-t300-negative-synthetic-pilot.md
-[c03-restoration-programme-six]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/README.md
-[c03-restoration-programme-synthesis-lean]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/codex-corpus-synthesis-v14/lean/CodexFibreSynthesis.lean
-[c03-restoration-programme-synthesis-receipt]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/codex-corpus-synthesis-v14/lean/LEAN_RECEIPT.json
+[c03-restoration-programme-bw]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 5fdf44893b3ac100148ff6a0edf5dbcc4f951aa2"
+[c03-restoration-programme-deep-index]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 9f1eed861a12f4029cc218a9a453887cc2b0b8ad"
+[c03-restoration-programme-fable-correction]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob c30fe3dccbcc4fcafbc6cb9efbd7dcd015a1baf1"
+[c03-restoration-programme-osw]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 244fcfd8f31a5e45c5c1c1c52855db4617ec220f"
+[c03-restoration-programme-pilot]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 43bdd734d262ce320d6bfa8586f3ac5dc4ab8992"
+[c03-restoration-programme-six]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 7cd37637b92ab616fc2ee79cd52237fa11369909"
+[c03-restoration-programme-synthesis-lean]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob c40732df4b6bb3ca3e01125e409545d4ca050783"
+[c03-restoration-programme-synthesis-receipt]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 4a5b2908ec6a696617d76992af8d74034d7c2144"
 [c03-experiment-status]: ../../experiments/experiment-status.yaml
 
 

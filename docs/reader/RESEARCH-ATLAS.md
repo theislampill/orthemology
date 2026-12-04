@@ -371,9 +371,9 @@ is the region from which such a policy can force finite entry into that viable r
 
 The connection is conditional but substantive: interpreting sources can change the admitted model class; that change can alter the policy region; the resulting policy still needs a target-faithful causal and empirical interpretation. The [six-lane intake][c03-restoration-programme-six] keeps the source notes, mathematical proposals, finite checks and unrun experiments at those separate evidential scopes.
 
-[c03-restoration-programme-cq]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/central/source-files/PROPOSAL_ARTIFACTS/deep_cq/PMR-007_DEEP_ROUND_CQ_NORM_UNCERTAIN_ROBUST_RESTORATION_V2.md
-[c03-restoration-programme-cr]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/central/source-files/PROPOSAL_ARTIFACTS/deep_cr/PMR-007_DEEP_ROUND_CR_FITRAH_SOURCE_RESTRICTION_AND_RESTORATION_V2.md
-[c03-restoration-programme-pmr-fitrah]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-pmr001-source/FITRAH_REMINDER_RESTORATION_SOURCE_FINDING_PMR001.md
-[c03-restoration-programme-six]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/README.md
-[c03-restoration-programme-spb4]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-b/source-files/05_ROUND_4_FITRAH_OCCLUSION_RESTORATION.md
-[c03-restoration-programme-t299]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md
+[c03-restoration-programme-cq]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 37de4b9fc498f2bb03bb4557a0bedf6149a9aa93"
+[c03-restoration-programme-cr]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob e7559b21586ddaaace269ad49abc8e81d3677b85"
+[c03-restoration-programme-pmr-fitrah]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 7d842e7013509fddcc373dcdcdd2ab8ac8640ab3"
+[c03-restoration-programme-six]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 7cd37637b92ab616fc2ee79cd52237fa11369909"
+[c03-restoration-programme-spb4]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 9e73d8d55194aecf6743dc65a758adf2dc7a3850"
+[c03-restoration-programme-t299]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 09aab3ce1a1c1e06ab42e2945fe1928cb5095ebe"

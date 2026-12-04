@@ -800,7 +800,7 @@ These exact source editions retain their own proposal, repair, and execution sco
 
 [CP09-INTERIOR-PROBABILITY]: https://api.github.com/repos/theislampill/orthemology/git/blobs/5dfdd66444601c47ba4c32272eb29fb1371bdc87
 
-[specialist-a-predictive]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R12_PREDICTIVE_QUOTIENT.md
+[specialist-a-predictive]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 9779a6395e21fa9f3f4fe122ff4e8f72b1023efa"
 
 [R250-051]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0df33942b13f157d7952adb89c43d6f9934892c52af8c5d511973945e2b2dea2/TraceControls.lean
 [R250-093]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4/CORPUS_AND_TRANSFER_SCOPE.md "Retained public DERIVED assessment projection; Git 2288057541be6de7c9c876cb62fea97ab1ed55cc; SHA-256 1db37f08cdb7a7d8e31fef95b48e4c6720c29f1550ca0549d8e7905bc9aff5e4"
@@ -841,11 +841,11 @@ These exact source editions retain their own proposal, repair, and execution sco
 
 [CPCT-CT]: #cpct-ct
 
-[specialist-a-resource]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R3_RESOURCE_QUOTIENT.md
+[specialist-a-resource]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob f82bd98f997f6ca0a9fdc8d3030d60166e50c773"
 
 [b29-profile-obstructions]: https://api.github.com/repos/theislampill/orthemology/git/blobs/23160036165f4907606f77987f79756aa6c81727
 
-[specialist-a-deletion]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R2_DELETION_CLASS_CRITERION.md
+[specialist-a-deletion]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 293b0552916ff4fb9f3f48efe9b78b5fd9a464ab"
 
 #### Sources for the worked corrective application
 

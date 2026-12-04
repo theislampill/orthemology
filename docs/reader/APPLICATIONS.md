@@ -362,8 +362,8 @@ For restoration across time, [Deep CQ and CR](RESEARCH-ATLAS.md#restoration-when
 
 The empirical programme provides separate designs for testing incremental value: [FCSP-2][c03-fcsp] tests the reasoning machinery against a matched ordinary baseline, [ER-2][c03-er] tests explicit episode records at matched case information, and [terminology Pilot 0 v2][c03-term-pilot] assesses instrumentation before later efficacy or adoption decisions. The [status owner][c03-experiment-status] records no run for those public packets; they remain research designs rather than demonstrated applications.
 
-[c03-restoration-programme-pmr-adoption]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-pmr001-source/PMR_AGCOM_01_CANDIDATE.md
-[c03-restoration-programme-synthesis]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11/post-merge-proposals/codex-corpus-synthesis-v14/AR8R-CODEX-CORPUS-SYNTHESIS-V14.md
+[c03-restoration-programme-pmr-adoption]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 75cc30cc196707edb1c8b91cee996ca986a03c15"
+[c03-restoration-programme-synthesis]: https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6 "Git blob 4e2327f2a55176158e68164e381acb1fa94fa593"
 [c03-er]: ../../experiments/episode-reification-v2/PROTOCOL.md
 [c03-example-aliasing]: ../../examples/latent-state-sensory-aliasing.md
 [c03-example-stale]: ../../examples/compaction-stale-steer.md

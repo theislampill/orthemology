@@ -1,3 +1,5 @@
+> **Reviewed Current Successor Notice (Issue #38 §3.3 Option B):** This file preserves the complete text and arguments of the historical lineage edition (unmodified baseline Git blob `410dfe3f9465675481234ea36ec716f4641b4abe` at commit `a7ff0e33`), updating only trailing bibliography path citations to remove deprecated organizational labels and bind exact Git blob identities.
+
 ---
 title: "Orthability and Necessary Being"
 subtitle: "Modal support, concrete grounding, and the common-bearer frontier"
@@ -1213,21 +1215,21 @@ All repository paths below are pinned to commit `f50dc1aee52356cc6adbef342387576
 
 **[R1]** `companion/orthability-and-the-ground-of-intelligibility.md`. The principal school-neutral companion, with its objective-evaluability, anti-total-emergence, intellectual, and attribute arguments. Its original distinction from both a standard contingency argument and a modal-ontological argument controls our classification of the new side routes.
 
-**[R2]** `docs/project-closure/ar8r-v11/programs/track-t-authority-and-bridge-status.md`. The current scope of Track T's accepted negative and conditional claims; not a completed necessary-ground proof.
+**[R2]** Git blob `1fa365090f3b` (at baseline commit `a7ff0e33`). The current scope of Track T's accepted negative and conditional claims; not a completed necessary-ground proof.
 
-**[R3]** `docs/project-closure/ar8r-v11/programs/AR8R-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml`. B0–B16 bridge owners, rival and premise status. The crosswalk above does not amend this ledger.
+**[R3]** Git blob `584c4e6241ff` (at baseline commit `a7ff0e33`). B0–B16 bridge owners, rival and premise status. The crosswalk above does not amend this ledger.
 
-**[R4]** `docs/project-closure/ar8r-v11/programs/ar8r-r5-minimal-nonintegration-control.md`. Scope of the common-model withholding programme and what would be required to defeat it.
+**[R4]** Git blob `1c11bed97ba7` (at baseline commit `a7ff0e33`). Scope of the common-model withholding programme and what would be required to defeat it.
 
-**[R5]** `docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md`. Candidate N, root/role transports, common-bearer conditions, and surviving impersonal/plural rivals. These are prior project work, not newly recovered here.
+**[R5]** Git blob `068a33aa86fb` (at baseline commit `a7ff0e33`). Candidate N, root/role transports, common-bearer conditions, and surviving impersonal/plural rivals. These are prior project work, not newly recovered here.
 
-**[R6]** `docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md`. M10–M13, MEN-7/MEN-8, the anti-microresult rules, and source/formal/world distinctions; an owner programme charter, not a result certificate.
+**[R6]** Git blob `bb42d16e597a` (at baseline commit `a7ff0e33`). M10–M13, MEN-7/MEN-8, the anti-microresult rules, and source/formal/world distinctions; an owner programme charter, not a result certificate.
 
-**[R7]** `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/PROPOSED_THEOREM_FILES/PMR-007_DEEP_ROUND_J_COMMON_ANCESTRY_AND_UNDERIVED_ACTUALIZER_UNITY_V2.md`. Standard finite-DAG root theorem, conditional sufficiency guards, and common-bearer limitations.
+**[R7]** Git blob `96356241213d` (at baseline commit `a7ff0e33`). Standard finite-DAG root theorem, conditional sufficiency guards, and common-bearer limitations.
 
-**[R8]** `docs/project-closure/ar8r-v11/post-merge-pmr001-source/PMR_M3_01_CANDIDATE.md`. Necessary existence, originator, attributes, and Creator are separately typed. Its original proof uses declared predicates and does not itself establish cross-world necessity. The present world-explicit deductions are additional candidate work, not a renaming of its guarded predicate rules.
+**[R8]** Git blob `0c629836fcf4` (at baseline commit `a7ff0e33`). Necessary existence, originator, attributes, and Creator are separately typed. Its original proof uses declared predicates and does not itself establish cross-world necessity. The present world-explicit deductions are additional candidate work, not a renaming of its guarded predicate rules.
 
-**[R9]** `docs/project-closure/ar8r-v11/programs/p597-p620-source-ascent-status.md`. Later source-ascent status and continued external verification and review burdens. Also consulted: `companion/orthemic-modal-metaphysical-assessment.md` for the wider modal boundary.
+**[R9]** Git blob `98ad61e82160` (at baseline commit `a7ff0e33`). Later source-ascent status and continued external verification and review burdens. Also consulted: `companion/orthemic-modal-metaphysical-assessment.md` for the wider modal boundary.
 
 ## Primary philosophical and mathematical sources
 

@@ -1599,7 +1599,7 @@ The following subject descriptions identify the public Orthemology arguments use
 
 The following public records preserve the critical audits, repairs, declared limits and historical numerical reports cited above. Their PASS and FAIL labels describe those records; they are not new executions or external review of this exposition. Mathematical ancestry and translated-primary versus secondary-source roles remain as stated in the analyses.
 
-The common source directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each listed filename together with that directory gives its original source path; the immutable Git blob identifies the exact received body.
+The common source directory is the historical proposal-artifacts directory (at baseline commit `a7ff0e33`). Each listed filename together with that directory gives its original source path; the immutable Git blob identifies the exact received body.
 
 <a id="r132s-ref-aa"></a>
 
@@ -1793,7 +1793,7 @@ The common source directory is `docs/project-closure/ar8r-v11/post-merge-proposa
 
 These exact public records support the preceding arguments, correction history and historical numerical reports. Their recorded PASS, repair and admission labels retain their original scope. They do not report new execution or external review of this exposition. Source acceptance, translated-primary access, custody, formal entailment and world application remain separate evidence levels.
 
-The common original directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each filename below completes that path; the immutable Git-blob link identifies its exact body.
+The common original directory is the historical proposal-artifacts directory (at baseline commit `a7ff0e33`). Each filename below completes that path; the immutable Git-blob link identifies its exact body.
 
 <a id="r359-bz-ref-x"></a>
 
@@ -2025,16 +2025,16 @@ The common original directory is `docs/project-closure/ar8r-v11/post-merge-propo
 Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
 
 <!-- Restored Reference Definitions -->
-[COMMON-CHALLENGE]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/challenger-a-common-intervention/source-files/BOUNDED_CHALLENGER_A_COMMON_INTERVENTION_PACKET.md
-[COMMON-REVIEW]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/challenger-a-common-intervention/INDEPENDENT_REVIEW_FINDINGS.md
-[specialist-a-resource]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R3_RESOURCE_QUOTIENT.md
+[COMMON-CHALLENGE]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 92addb3ec6b8595682cdd97af22eddaf02baa66a"
+[COMMON-REVIEW]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob d6a1a7cb54125eb43031d87754016b8cc88d6b63"
+[specialist-a-resource]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob f82bd98f997f6ca0a9fdc8d3030d60166e50c773"
 
 <!-- Restored PR #40 owner-work reference definitions -->
-[COMMON-BW]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_BW_PMR-007-TCIS-1_REISSUE_V1.md
-[COMMON-CA]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CA_PMR-007-RCIG-1_REISSUE_V1.md
-[COMMON-CB]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CB_PMR-007-CRFW-1_REISSUE_V1.md
-[COMMON-CE]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CE_PMR-007-CDPS-1_REISSUE_V1.md
-[COMMON-CH]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-bw-cj-semantic-reissue/source-files/PROPOSAL/theorems/PMR-007_DEEP_CH_PMR-007-OIOT-1_REISSUE_V1.md
+[COMMON-BW]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 5f76ae15c46f60c0a7cb64324a4fb465044baad3"
+[COMMON-CA]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 79bda42ee7815c3bbc46d4eec112b3eec38471f8"
+[COMMON-CB]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 88f82be5de323de56eca6bfc598a5a7706bd6944"
+[COMMON-CE]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 0a38dd83fce229828489f45d73813ec2d89a11f0"
+[COMMON-CH]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 91dea4100bec60a0db748be9fe7ea54e84ee8101"
 [CPCT-CS]: ../mathematics/information-and-inquiry-attribution.md#cpct-cs
 [CPCT-CT]: ../mathematics/information-and-inquiry-attribution.md#cpct-ct
 [GAIN-INTAKE]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6a4b0832402177d79608bae6ca79959f5a970ef7
@@ -2072,4 +2072,4 @@ Raw tranche packets, dated review logs, and hash-addressed source bundles underl
 [R68-S011]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6a4a43aef59eb91e593ae49e044b028dbbda2397
 [R68-S012]: https://api.github.com/repos/theislampill/orthemology/git/blobs/99f62b1ab190cdbf5b9f6a236937fefc1025a4d7
 [R68-S013]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0d81a011b6206379fb9cce6640819611d4afb1cc
-[specialist-a-deletion]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R2_DELETION_CLASS_CRITERION.md
+[specialist-a-deletion]: https://github.com/theislampill/orthemology/commit/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce "Git blob 293b0552916ff4fb9f3f48efe9b78b5fd9a464ab"

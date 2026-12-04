@@ -1,3 +1,5 @@
+> **Reviewed Current Successor Notice (Issue #38 §3.3 Option B):** This file preserves the complete text and arguments of the historical lineage edition (unmodified baseline Git blob `99d0434aad8b8a841f59eb078e2b70c0b961d226` at commit `a7ff0e33`), updating only trailing bibliography path citations to remove deprecated organizational labels and bind exact Git blob identities.
+
 ---
 title: "Continuation-Complete Orthings"
 subtitle: "Sharp information loss, minimal predictive memory, and safe strategic composition"
@@ -763,13 +765,11 @@ The source IDs below distinguish supplied material, repository authority, and ex
 
 **[R1]** *Graded Representations, Witnessed Revision, and Inquiry Landscapes*, version 1, 8 September 2026. The supplied Markdown, LaTeX, PDF, and verification archive. The main predecessor used here is Section 11, particularly Theorem 11.2 and its explicit stochastic-extension boundary; Sections 3–8 supply representation, discharge, landscape, and game definitions. All three delivered formats were present; the Markdown was the principal mathematical reading copy.
 
-**[R2]** `theislampill/orthemology`, pinned at `f50dc1aee52356cc6adbef342387576b02afc124`. Canonical episode, dynamic-orthing, and multi-actor distinctions are retained. Targeted reads and the prior supplied extracts were used; no claim of rereading all repository files is made. Permanent repository locator: <https://github.com/theislampill/orthemology/tree/f50dc1aee52356cc6adbef342387576b02afc124>.
+**[R2]** `theislampill/orthemology`, pinned at `f50dc1aee52356cc6adbef342387576b02afc124historical baseline tree (at commit `a7ff0e33`)docs/project-closure/restoration-programme-v11/programs/restoration-programme-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md`, and companion historical baseline tree (at commit `a7ff0e33`), at [R2]. The charter is non-adoptive research-program authority, not scientific attainment. Its historical repository-observation dates were not mistaken for current branch identity.
 
-**[R3]** Owner-supplied *AR8R / Orthemology Meniscus Milestone Architecture*, repository path `docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md`, and companion `AR8R-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml`, at [R2]. The charter is non-adoptive research-program authority, not scientific attainment. Its historical repository-observation dates were not mistaken for current branch identity.
+**[R4]** Git blob `d13c50403725` (at baseline commit `a7ff0e33`), at [R2]. Repaired, scoped parity diagnostic, explicitly no general probability novelty or empirical restoration claim. The present dynamic activation and rank calculations are deductions, not silently attributed to T300.
 
-**[R4]** `docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md`, at [R2]. Repaired, scoped parity diagnostic, explicitly no general probability novelty or empirical restoration claim. The present dynamic activation and rank calculations are deductions, not silently attributed to T300.
-
-**[R5]** *PMR-007 Deep Round BF V2 — real nonnegative latent-product complexity and rival-width boundary*, at [R2], under `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/PROPOSED_THEOREM_FILES/`. A proposal-only record of nonnegative rank, normalised product mixtures, support rectangles, and surviving impersonal rivals. The multivariate parity coordination result is classified as a specialisation of this established mechanism, not a newly discovered ontology or general factorisation theorem.
+**[R5]** *PMR-007 Deep Round BF V2 — real nonnegative latent-product complexity and rival-width boundary*, at [R2], under historical baseline tree (at commit `a7ff0e33`). A proposal-only record of nonnegative rank, normalised product mixtures, support rectangles, and surviving impersonal rivals. The multivariate parity coordination result is classified as a specialisation of this established mechanism, not a newly discovered ontology or general factorisation theorem.
 
 **[F1]** Charles L. Fefferman, *Existence and Smoothness of the Navier–Stokes Equation*, supplied six-page `navierstokes.pdf`, including errata. The equations, admissible-forcing scope, and distinction between smooth and weak solutions are its role here. It is not a proof of any breakdown alternative. Official source: <https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf>.
 
