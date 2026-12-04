@@ -212,7 +212,7 @@ A small architecture comparison illustrates both the constructive result and its
 | $`i`$ | $`n`$ | 1 | 0 | 0 |
 | $`p`$ | $`n`$ | 0 | 0 | 0 |
 
-With only the neutral column eligible, no target-conflict pair is covered and the minimum is infinite. If the two formal coordinates are admitted, they jointly give profiles $`(1,1)`$, $`(1,0)`$, and $`(0,0)`$, so they identify the three candidates. Neither alone suffices: common bearer leaves $`u,i`$ together; uptake leaves $`i,p`$ together. The minimum is exactly two in that registry. The common-bearer values are input to this calculation. No bearer-identity or property-ontology theorem is being inferred from them; those questions belong to the separate treatment in [Received Actuality and Intrinsic Necessity, §10.10](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md#1010-what-isand-is-notunified-by-the-construction).
+With only the neutral column eligible, no target-conflict pair is covered and the minimum is infinite. If the two formal coordinates are admitted, they jointly give profiles $`(1,1)`$, $`(1,0)`$, and $`(0,0)`$, so they identify the three candidates. Neither alone suffices: common bearer leaves $`u,i`$ together; uptake leaves $`i,p`$ together. The minimum is exactly two in that registry. The common-bearer values are input to this calculation. No bearer-identity or property-ontology theorem is being inferred from them; those questions belong to the separate treatment in [Received Actuality and Intrinsic Necessity, §10.10](original-productive-unity.md#1010-what-isand-is-notunified-by-the-construction).
 
 The guarded source column induces the same partition as uptake in this table. If that package and the common-bearer coordinate are independently eligible in a source-conditioned comparison, their minimum is also two. Equality of partitions does not make their warrants interchangeable. In particular, the formal-coordinate calculation supplies no operational procedure for measuring uptake, and the source-conditioned calculation supplies no neutral measurement of it.
 
@@ -319,7 +319,7 @@ This clarification also prevents a source-critical error. Referent identificatio
 
 #### The content and level of the attributed source
 
-For the speech commitment in this comparison, the public source note reports volition and speech as true attributes while withholding unrestricted Divine Name status from *al-murīd* and *al-mutakallim*. It also reports the Qur'an as uncreated Speech subsisting in and spoken by Allah. These are particular school-internal source assertions. Their co-predication with the other attributes of one referent has substantive force when the interpretation is accepted, as [Received Actuality and Intrinsic Necessity, §§10.11 and 10.16](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md#1016-the-selected-source-argument-and-its-interpretive-conditions) explains. It is different from independently identifying that source referent with the target of a separate grounding argument. [S24]
+For the speech commitment in this comparison, the public source note reports volition and speech as true attributes while withholding unrestricted Divine Name status from *al-murīd* and *al-mutakallim*. It also reports the Qur'an as uncreated Speech subsisting in and spoken by Allah. These are particular school-internal source assertions. Their co-predication with the other attributes of one referent has substantive force when the interpretation is accepted, as [Received Actuality and Intrinsic Necessity, §§10.11 and 10.16](connected-source-and-explanatory-limits.md#1016-the-selected-source-argument-and-its-interpretive-conditions) explains. It is different from independently identifying that source referent with the target of a separate grounding argument. [S24]
 
 The accompanying dossier also distinguishes several source arguments. Bare necessary existence does not yet identify the Creator of originated beings; a merely mental absolute does not supply the extramental existent sought by that argument; and the a-fortiori attribute rule presupposes an established Creator together with its praiseworthiness, absence-of-defect and nonassimilation qualifications. The commentary's reported rejection of a particular composition or indistinguishability proof does not withdraw its affirmation of unity or reject every possible unity argument. The separate current treatment supplies that criticism's restricted semantic content and preserves the stronger productive and necessity arguments. These attributions retain the dossier's translated-source status and reported locators; they do not constitute a fresh receipt or Arabic verification of the underlying text. [S23]
 
@@ -378,7 +378,7 @@ The architecture comparison also makes a narrower descriptive judgment. Write $`
 
 This verifies **no strict dominance in that declared diagnostic**. It does not prove that the premise tokens have equal costs, that differently named premises are semantically independent, or that every reasonable explanatory ordering leaves the alternatives incomparable. Identifying two tokens, discharging a premise, or changing the consequence and countermodel assignments would require a new justified comparison. In particular, the richer affirmative arguments elsewhere in these works must be assessed before transporting this historical table to their conclusions. The table is not an objective cost metric, and source compatibility still does not become neutral dominance.
 
-The conclusion also runs in the other direction: the restricted comparison cannot erase a richer positive argument. Sections 4–6 defend additional intellectual, teleological, and normative premises, while §§9–11 develop actual source relations and truthful disclosure. [Received Actuality and Intrinsic Necessity, §§10.4 and 12.4](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md) gives affirmative, defeasible arguments for actual connected-field source unity and informed practical agency. Those appraisals must be assessed at their own premises. A historical profile deliberately omitting their disputed explanatory relations cannot supply a global verdict against them. Their warrant does not, in turn, authorize treating every older bridge as an unconditional formal theorem.
+The conclusion also runs in the other direction: the restricted comparison cannot erase a richer positive argument. Sections 4–6 defend additional intellectual, teleological, and normative premises, while §§9–11 develop actual source relations and truthful disclosure. [Received Actuality and Intrinsic Necessity, §§10.4 and 12.4](sovereignty-conformance-and-edition-scope.md) gives affirmative, defeasible arguments for actual connected-field source unity and informed practical agency. Those appraisals must be assessed at their own premises. A historical profile deliberately omitting their disputed explanatory relations cannot supply a global verdict against them. Their warrant does not, in turn, authorize treating every older bridge as an unconditional formal theorem.
 
 #### A comparison reclassified as an authority reconciliation
 
@@ -415,7 +415,7 @@ The guard list acquires philosophical content only when its different failure mo
 
 A further distinction remains even if agency and a fitting outcome are granted. Keep the same agent, output history, and objectively fitting outcome, but interpret the additional relation “selected this act because of that fittingness” as false. This is a formal behavioral twin with different reason-basing, not a claim that reasons are metaphysically independent of every possible behavioral fact. No premise consisting only of the retained outputs and agency label entails the additional relation in that declared semantics. The positive account in §6 explains why an act's fittingness, its agent's uptake, and the reason for choosing it each matter. The stronger source package also requires reliable realization, while wise direction itself can survive an unsuccessful execution.
 
-**Available roles and the bearer that has them.** A distributed interpretation can make every functional role available somewhere while assigning knowledge, selection, and efficacy to different bearers. The coordinating output then leaves open whether one bearer instantiates the entire required bundle. This is the common-witness issue treated by the incidence argument in [Received Actuality and Intrinsic Necessity, §10.10](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md#1010-what-isand-is-notunified-by-the-construction); the kernel does not supply a new proof of that subject. Both the impersonal and distributed examples preserve the weak functional profile. They do not thereby satisfy a source interpretation that independently requires the very intensional predicates or common bearer they lack.
+**Available roles and the bearer that has them.** A distributed interpretation can make every functional role available somewhere while assigning knowledge, selection, and efficacy to different bearers. The coordinating output then leaves open whether one bearer instantiates the entire required bundle. This is the common-witness issue treated by the incidence argument in [Received Actuality and Intrinsic Necessity, §10.10](original-productive-unity.md#1010-what-isand-is-notunified-by-the-construction); the kernel does not supply a new proof of that subject. Both the impersonal and distributed examples preserve the weak functional profile. They do not thereby satisfy a source interpretation that independently requires the very intensional predicates or common bearer they lack.
 
 **Denotation, actuality, and application.** Let one source expression $`s`$ have two interpretations $`d_1,d_2`$ in the admitted family, with $`d_1(s)=u`$ and $`d_2(s)=i`$, while the two candidates have the same retained functional profile. That profile does not choose between the denotations. Conversely, fixing a unique denotation within each candidate world does not select which candidate world is actual. A set containing a source-compatible candidate gives an existential compatibility claim; selecting that candidate as actual requires another premise.
 
@@ -675,7 +675,7 @@ The singleton admissibility set makes A the unique conforming policy. Changing r
 
 On the same states, take $`N=m+r+n`$ and $`F=mr+rn`$. Assigning each edge its N-difference makes path sums telescope. The mixed differences of F in $`(m,r)`$ and $`(r,n)`$ are one, while that in $`(m,n)`$ is zero. Every nontrivial coordinate partition therefore cuts an interaction in the connected chain $`m-r-n`$, excluding an additive decomposition of F across its blocks. This concerns the fixed registered coordinates, not arbitrary latent extensions. Additivity of N does not imply additivity of F; n is a nuisance for the policy, not for F.
 
-Allocate the knowledge and power role proxies to a and the will proxy to $`b\ne a`$. All roles are available but no bearer has all three, despite the connected interactions. Role availability is not divine Knowledge, Will or Power, and the labels establish no ontology. The separate role-allocation calculation is developed in [Received Actuality, §10.21](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md#1021-common-formal-models-and-the-burden-of-a-richer-interpretation). The construction supplies a positive formal consistency and nonentailment control, not actuality, metaphysical possibility, explanatory parity, a cognitive implementation or personal-architecture falsity. It leaves the source contract unaccepted; accepting an incompatible source predicate changes the premises. Its reported finite checks are historical evidence, not new executions here. [R359-AG]
+Allocate the knowledge and power role proxies to a and the will proxy to $`b\ne a`$. All roles are available but no bearer has all three, despite the connected interactions. Role availability is not divine Knowledge, Will or Power, and the labels establish no ontology. The separate role-allocation calculation is developed in [Received Actuality, §10.21](connected-source-and-explanatory-limits.md#1021-common-formal-models-and-the-burden-of-a-richer-interpretation). The construction supplies a positive formal consistency and nonentailment control, not actuality, metaphysical possibility, explanatory parity, a cognitive implementation or personal-architecture falsity. It leaves the source contract unaccepted; accepting an incompatible source predicate changes the premises. Its reported finite checks are historical evidence, not new executions here. [R359-AG]
 
 A comparison must consequently distinguish derived consequences from independently supplied assumptions, imported targets and unexplained stopping points. One carrier need not be one primitive, nor an imported target a derived benefit. Source-extended powers and abstract-order actualizers can satisfy a selected source-role package while owing further explanation; omitting them exaggerates the personal proposal's advantage. Conversely, an open bridge is not a false bridge or evidence that its positive philosophical warrant has been exhausted. [R359-AL]
 
@@ -1351,7 +1351,7 @@ Likewise, unredressed wrong and absence of any truth about wrongness are differe
 
 ### 13.3 Pure perfection and the correct bearer
 
-A benefit, a larger quantity of activity, or success at a stipulated end is not automatically an unmixed perfection appropriate to an original source. That classification needs argument. Conversely, an account cannot exempt a proposed unrestricted original from comparison merely by stipulating that it is essentially unable to receive the perfection at issue. Essential nonreceptivity and eligibility as an adequate original are distinct assessments; the detailed metaphysical argument belongs in [Received Actuality and Intrinsic Necessity](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/foundations/received-actuality-and-intrinsic-necessity.md).
+A benefit, a larger quantity of activity, or success at a stipulated end is not automatically an unmixed perfection appropriate to an original source. That classification needs argument. Conversely, an account cannot exempt a proposed unrestricted original from comparison merely by stipulating that it is essentially unable to receive the perfection at issue. Essential nonreceptivity and eligibility as an adequate original are distinct assessments; the detailed metaphysical argument belongs in [Received Actuality and Intrinsic Necessity](sovereignty-conformance-and-edition-scope.md).
 
 The normative arguments here retain the source-specific affirmative appraisals on which they depend. They do not infer all perfections from efficient nonreceipt alone, establish a numerical merger of sources, or replace the separate explanation of original agency. A distinction between standing capacity and wise exercise also does not create a newly admitted perfected-source injustice or falsehood. The character appraisal, the respect-specific judgment about a defective act, and the actual conformity of an exercise must be kept distinct.
 
@@ -1387,8 +1387,644 @@ The exact public-source citations identify inherited arguments, corrected propos
 
 The corrective-source argument in §7.4 incorporates the complete public synthesis [S33] while retaining its distinction between compatibility, causal access, authority, original representation and bearer identity. The organizational conditions in P29, the viability-definition and identity limitations in P30, and the intrinsic/derived intentionality and biological-realization discussion in P31 were checked in the cited primary texts at those bounded portions. This does not constitute a fresh assessment of their entire research programmes or a new experimental result.
 
+
+## References and Source-Access Qualifications (PR #40)
+
+### Primary literature
+
+**P1.** Stroud, Barry. “Transcendental Arguments.” *The Journal of Philosophy* 65, no. 9 (1968): 241–256. [DOI](https://doi.org/10.2307/2024395).
+
+**P2.** Goldman, Alvin I. “What Is Justified Belief?” In *Justification and Knowledge*, edited by George S. Pappas, 1–23. Dordrecht: D. Reidel, 1979. [DOI](https://doi.org/10.1007/978-94-009-9493-5_1).
+
+**P3.** Conee, Earl, and Richard Feldman. “The Generality Problem for Reliabilism.” *Philosophical Studies* 89, no. 1 (1998): 1–29. [DOI](https://doi.org/10.1023/A:1004243308503).
+
+**P4.** Millikan, Ruth Garrett. *Language, Thought, and Other Biological Categories*. Cambridge, MA: MIT Press, 1984.
+
+**P5.** Plantinga, Alvin. *Warrant and Proper Function*. Oxford: Oxford University Press, 1993. [DOI](https://doi.org/10.1093/0195078640.001.0001).
+
+**P6.** Anderson, James N., and Greg Welty. “The Lord of Noncontradiction: An Argument for God from Logic.” *Philosophia Christi* 13, no. 2 (2011): 321–338. [DOI](https://doi.org/10.5840/pc201113229).
+
+**P7.** Hume, David. *A Treatise of Human Nature* (1739–1740), 1.4.1.7–12, especially 1.4.1.12, Selby-Bigge/Nidditch pp. 186–187; *An Enquiry concerning Human Understanding* (1748), 12.24–25, Selby-Bigge/Nidditch pp. 161–162. [Treatise primary text](https://davidhume.org/texts/t/1/4/1) · [Enquiry primary text](https://davidhume.org/texts/e/12).
+
+**P8.** James, William. “The Moral Philosopher and the Moral Life.” In *The Will to Believe and Other Essays in Popular Philosophy*, 184–215. New York, London, and Bombay: Longmans, Green, and Co., 1897; retained scan witness is the May reprint. Originally an address published in the *International Journal of Ethics* in 1891. [Primary transcription](https://en.wikisource.org/wiki/The_Will_to_Believe_and_Other_Essays_in_Popular_Philosophy/The_Moral_Philosopher_and_the_Moral_Life) · [Historical scan](https://archive.org/download/willtobelieveoth00jameiala/willtobelieveoth00jameiala.pdf).
+
+**P9.** Railton, Peter. “Moral Realism.” *The Philosophical Review* 95, no. 2 (1986): 163–207. [DOI](https://doi.org/10.2307/2185589). The public source assessment cited as S18 records its complete primary reading; no new full-primary receipt is claimed here.
+
+**P10.** Smith, Michael. “Rethinking The Moral Problem.” *Belgrade Philosophical Annual* 37, no. 1 (2024): 7–32. [DOI](https://doi.org/10.5937/BPA2437007S) · [Author-hosted journal issue](https://msmith.scholar.princeton.edu/sites/g/files/toruqf7446/files/documents/Smith-The%20Moral%20Problem-Belgrade%20Philosophical%20Annual%202024_0.pdf).
+
+**P11.** Smith, Michael. “The Ethics of Agency: An Alternative Approach to Normative Ethics.” In *The Future of Normativity*, edited by Simon Kirchin, 341–366. Oxford: Oxford University Press, 2025. [Author-hosted twenty-page manuscript](https://msmith.scholar.princeton.edu/sites/g/files/toruqf7446/files/documents/Smith-Ethics%20of%20Agency-FINAL.pdf). Principal loci: manuscript pp. 9–14 and 16–17.
+
+**P12.** Bukoski, Michael. “A Critique of Smith's Constitutivism.” *Ethics* 127, no. 1 (2016): 116–146. [DOI](https://doi.org/10.1086/687339). The discussion here follows the source-bound comparison S20; it does not claim a fresh complete reading of the article.
+
+**P13.** Ameri, Sami. *Mushkilat al-sharr wa-wujūd Allāh* [The Problem of Evil and the Existence of God]. Rawasikh, 2023. [Official catalogue](https://almobadarah.com/publications/book-6). The public full-book appraisal S17 supplies the received edition and argument scope; its prefatory material and the author's argument remain distinct.
+
+**P14.** Ibn Taymiyya. *Majmūʿ al-fatāwā*, 8:428–436. Received electronic witness identifies the Majmaʿ al-Malik Fahd edition, 1416/1995. [Complete relevant chapter](https://www.islamweb.net/ar/library/content/22/865/). The source taxonomy and actual-response example are used at those loci.
+
+**P15.** Ibn Taymiyya. *Darʾ taʿāruḍ al-ʿaql wa-l-naql*. Edited by Muḥammad Rashād Sālim, second edition, 1411/1991, 8:490–494. The printed correction and speaker boundaries are preserved in S22; this chapter makes no new scan-collation claim.
+
+**P16.** Ibn Taymiyya. *Jāmiʿ al-masāʾil*, sixth collection. Edited by Muḥammad ʿUzayr Shams, supervised by Bakr Abū Zayd. Dār ʿĀlam al-Fawāʾid. Relevant loci: 186–193 and 234–252. [Received edition scan](https://csiislam.org/img/library_dine/c1473365dbab.pdf). Edition and incomplete-ending qualifications are stated above.
+
+**P17.** Ibn Taymiyya. *Minhāj al-sunna al-nabawiyya*. Muḥammad Rashād Sālim textual family; received host identifies Maktabat Ibn Taymiyya, first edition, 1406/1986, 3:104–106. [Page-marked core](https://islamweb.net/ar/library/content/108/301/) · [Continuous electronic unit](https://www.islamicbook.ws/tarekh/mnhaj-005.html).
+
+**P18.** Ibn Taymiyya. *Sharḥ al-Aṣbahāniyya*. Edited by Muḥammad ibn ʿAwḍa al-Saʿwī. Maktabat Dār al-Minhāj; imprint 1430 AH, distinct catalogue/copyright entry 1428 AH. Relevant printed pp. 444–450. [Received scan](https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Explaining_Alasbahaneia.pdf).
+
+**P19.** Ibn al-Qayyim. *Miftāḥ dār al-saʿāda*. Edited by ʿAbd al-Raḥmān ibn Ḥasan ibn Qāʾid, third edition, 1440/2019. Dār ʿAṭāʾāt al-ʿIlm / Dār Ibn Ḥazm. Principal loci: 1:17–18; 2:878–881, 926–947, 1067–1089, and 1121–1143. [Official edition download](https://ibnelqayem.com/ar/media/download/86). Received-edition attribution is inherited from S13–S16.
+
+**P20.** Ibn al-Qayyim. *Shifāʾ al-ʿalīl*. Received electronic text, display units 31–34; these are electronic locators, not an asserted print-edition pagination. [Primary transcription](https://www.islamicbook.ws/amma/shfa-alalil-001.html).
+
+**P21.** Ibn al-Qayyim. *Zād al-maʿād*, attributed ʿAṭāʾāt al-ʿIlm edition extract, 1:13–17. [Source extract](https://www.ibnalqayem.net/articles/774). The webpage attribution was received by S15; no new print apparatus is claimed.
+
+**P22.** Ibn Taymiyya. *Qāʿida fī al-maḥabba*. Edited and annotated by Muḥammad Rashād Sālim. Cairo: Maktabat al-Turāth al-Islāmī, undated in the received title/copyright witness. Relevant units: 19–25, 33–39, 120–132, and 178–183. [Received scan](https://d1.islamhouse.com/data/ar/ih_books/single_02/ar_Qaadah_fi_almahaba.pdf).
+
+**P23.** Kitcher, Philip. “Explanatory Unification.” *Philosophy of Science* 48(4) (1981): 507–531, especially §§5 and 8. [DOI](https://doi.org/10.1086/289019). [Institutional copy](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf).
+
+**P24.** Kovacs, David Mark. “Metaphysically explanatory unification.” *Philosophical Studies* 177 (2020): 1659–1683. [DOI and publisher's abstract](https://doi.org/10.1007/s11098-019-01279-z). The attribution above concerns the account stated in the abstract.
+
+**P25.** Cowling, Sam. “Ideological parsimony.” *Synthese* 190 (2013): 3889–3908, §§2–3. [DOI](https://doi.org/10.1007/s11229-012-0231-7). [Author's penultimate manuscript](https://personal.denison.edu/~cowlings/parsimony.pdf).
+
+**P26.** McIntyre, James H. “Brute fact parsimony.” *Philosophical Studies*, published online 4 February 2026, §§2.2 and 3.1–3.4. [DOI and open article](https://doi.org/10.1007/s11098-026-02487-0).
+
+**P27.** Minyoung Huh, Brian Cheung, Tongzhou Wang and Phillip Isola. *The Platonic Representation Hypothesis*. arXiv:2405.07987v1 (13 May 2024), §2 preliminaries and §6. [Inspected preprint](https://arxiv.org/html/2405.07987v1). The cited scope is the kernel definition, convergence hypothesis and stated limitations, not a new experiment or a claim of universal convergence.
+
+**P28.** W. Sun and colleagues. *Learning produces an orthogonalized state machine in the hippocampus*. *Nature* (2025), [doi:10.1038/s41586-024-08548-w](https://www.nature.com/articles/s41586-024-08548-w). The abstract and published model-comparison account support the limited empirical attribution in §8.10; no complete experimental replication or fresh data analysis is claimed.
+
+**P29.** Matteo Mossio, Cristian Saborido and Alvaro Moreno. “An Organizational Account of Biological Functions.” *British Journal for the Philosophy of Science* 60(4) (2009): 813–841, especially §§4–6. [Primary article](https://www.ias-research.net/wp-content/uploads/2019/02/Mossio_25592036.pdf). [DOI](https://doi.org/10.1093/bjps/axp036).
+
+**P30.** Artemy Kolchinsky and David H. Wolpert. “Semantic information, autonomous agency and non-equilibrium statistical physics.” *Interface Focus* 8 (2018): 20180041, §§1.2, 4 and 5. [Author-hosted primary article](https://artemyk.github.io/assets/pdf/papers/Kolchinsky_Wolpert_2018_Semantic%20information,%20autonomous%20agency%20and%20non-equilibrium%20statistical%20physics.pdf). [DOI](https://doi.org/10.1098/rsfs.2018.0041).
+
+**P31.** John R. Searle. “Intentionality and its place in nature.” *Synthese* 61 (1984): 3–16, opening distinctions and biological-realization argument. [Primary article](https://www.newdualism.org/papers/J.Searle/Searle-Synthese-1984.pdf).
+
+### Public research arguments
+
+The following subject descriptions identify the public Orthemology arguments used here. The Git object identities fix their exact editions within the [public source edition](https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6). They are authentication references for inherited material; the arguments necessary to read this work have been incorporated above. Source reading, independent review, adoption, and a document's physical disposition remain distinct.
+
+**S1.** Orthemology public research. Orthability and the ground of intelligibility. Exact Git object: `a50426d69412b49f056650067d6ddf55fdc194f8`.
+
+**S2.** Orthemology public research. Dynamic orthability, learning, and corrective trajectories. Exact Git object: `36c37281d3be418a6ea5af270d132cf23615339f`.
+
+**S3.** Orthemology public research. Intelligibility: argument structure, objections, and the qualified authority boundary. Exact Git objects: `4507c6f9ed32d4ef4eaa4639b2a8f8dfbd53c597`; `59f5c859171b76d1ece63267bb95cc911a5526c8`; `1fa365090f3bcb8ae0133d7b999205781abcde1a`.
+
+**S4.** Orthemology public research. Radical correction and token-contained authority; accompanying historical qualification. Exact Git objects: `b0d93e21baaa29ccbdeb356805e525bca7170a79`; `c032efd2236060906b2d2dfc15b52f336aeeac87`.
+
+**S5.** Orthemology public research. Norm fixing, function, and truth linkage. Exact Git object: `ddca52efdef3b2fdd5b24edca6578aea65f176df`.
+
+**S6.** Orthemology public research. Source-relative functioning, accuracy, and undefeated warrant. Exact Git object: `cb3a334595b25ac2d2819cb17f9ed7e5582ab082`.
+
+**S7.** Orthemology public research. Target relabeling and epistemic proper function. Exact Git object: `7d3f715eabc83463e9217840ea643f95855701d0`.
+
+**S8.** Orthemology public research. Proper-function teleology and wise direction. Exact Git object: `a70c2e88835f37d61335b8e758bca4bceacb7bf8`.
+
+**S9.** Orthemology public research. Truth-calibrated radical correction and proper function. Exact Git object: `ade83c87ae4a19cb943d8229e045c8648cb64dd5`.
+
+**S10.** Orthemology public research. Interventions for discriminating proper-function accounts. Exact Git object: `ff8171f16fb6c7575bca36406d72b2e72af45470`.
+
+**S11.** Orthemology public research. Intrinsic normative reasons, due right, and the indifferent agent. Exact Git object: `f0dc49c85901ebf71ec37f0805017cfa2b1203a0`.
+
+**S12.** Orthemology public research. Wise determination through an actually achieved response. Exact Git object: `9b256b53dac3f3109a17e895336432f0708d2316`.
+
+**S13.** Orthemology public research. Original practical authority, owed response, and permission. Exact Git object: `0032fc71a5c332b93d368dd38d274d530c0319f3`.
+
+**S14.** Orthemology public research. Scoped selection and a source-owned conditional claim. Exact Git object: `2ac242f70c51864830620692bb320c28018e8d51`.
+
+**S15.** Orthemology public research. Informed election and the scope of a response-selection title. Exact Git object: `8e69ee1dfb3c78208d83dc3acb46890e8a01ad59`.
+
+**S16.** Orthemology public research. Owned undertakings, open action, and later specification. Exact Git object: `b323fca66a16a1da2109bae9f71374be8e219138`.
+
+**S17.** Orthemology public research. Objective normativity and wise perfection: the full-book comparison. Exact Git object: `d3c8f9f6c495e1b5ba6af46018347cc9dc36776a`.
+
+**S18.** Orthemology public research. Relational naturalism: the Railton comparison. Exact Git object: `0d4a5bea9b9984305ff992ca52d58818b5622865`.
+
+**S19.** Orthemology public research. James on moral reality and encompassing moral order: source correction. Exact Git object: `95d427d3cfadd992044f807bc5fbc76414c7b2df`.
+
+**S20.** Orthemology public research. Categorical reasons and the revised agency argument. Exact Git object: `96e98e4208950feb3bb83ccbe13db8d7c8584cd7`.
+
+**S21.** Orthemology public research. Independent comparison of agency robustness and its proposed necessary motives. Exact Git object: `8b0606f07b52672953c17193a17ce6879266e579`.
+
+**S22.** Orthemology public research. Printed controls and speaker boundaries in the normative-reasons argument. Exact Git object: `848b40140d730b216b36d888f3300016ad3faa36`.
+
+**R1.** Orthemology. [Recognition, Warrant and Restoration](../epistemology/recognition-warrant-and-restoration.md), especially §3. The current exposition remains a separate work; this chapter develops the normative and explanatory questions beyond its treatment of actual epistemic exercise.
+
+**S23.** Orthemology public research. Source-relative premises and matched architecture comparison, revised edition. Exact Git object: `ee6e0bbf1db1cab0b25e75057e05060f5105324a`; source-authority dossier: `aec80bdcca9c20441d1471a226957505e37c43d7`; exact architecture and authority assignments: `2b5cafefc2e514c9e55bc81ef171287212f4b848`. The premise-relative argument, source distinctions, stronger alternatives and bounded comparison are used. The original translation and scholarly source snapshots, locator checks, historical comparison receipts and earlier dispositions retain their separate evidence identities; no fresh primary-source verification is claimed.
+
+**S24.** Orthemology public research. Source-conditioned rival filtering and preservation of premise scope, revised edition. Exact Git object: `9586d802af9e9e7b53095cffb6cf73c2c31357be`; finite predicate assignments: `5d8672c214186160f1eb69b24cd5eb43f545eb17`; exact source-attribution note: `778f9b940e45fa714be9429ba26cf1b190a17d8f`. The finite separator, source-local co-predication and language restriction are treated here and in the existing incidence work. Source authentication, referent identification, translated-primary limits, the full-portfolio versus fixed-background counts, and original execution evidence remain distinct.
+
+**S25.** Orthemology public research. Authority reconciliation and nonselection, fourth edition. Exact Git object: `c8b6aa2f1f51f5495ec84ece343afa3b17875f6b`. Exact finite comparison assignments: `6f3abf83b965468fe2b983d6bf5cf0d83e263159`. This is a corrected application and authority reconciliation of the earlier family, not an independent theorem origin.
+
+**S26.** Orthemology public research. Authority-indexed anchor covers and guarded context migration, revised edition. Exact Git object: `7ef763b6658e5675679bdcd81742a0c49aec1edc`. The exact model assignments, initial failed identification criterion, and historical repair retain separate evidence identities.
+
+**S27.** Orthemology public research. Registry-relative architecture separation and the personal–impersonal residual, revised edition. Exact Git object: `8fef2f536a4c571f86fd231e19a9923c9c6d287d`; typed anchor assignments: `9d4365ce30e5d4ba08f622ba925429ef58d83431`. The finite factorization, conditional residual, and type ceilings are used; their general proof is supplied by Proposition 5A. No independent operationalization, evidence-cost theorem, or exhaustive ontology is claimed. Historical checks retain their separate evidence identities.
+
+**S28.** Orthemology public research. Source, formal model, and world: a guarded account of wise agency, revised edition. Exact Git object: `2953270dc2a123fe5776c92666a7037fcfdf3be3`; concrete neutral kernel: `ffc8b62232dfc42ce07ea1aa43d8d458f5a4e8d3`; source/world assignments and controls: `1f81a89d311d51b6aa77c24c7c0b2f371e80af43`; source-authority note: `45ba6a9c1673df83c13e647152d04b488d43c2e1`. The concrete experiment, finite-policy specialization, guarded positive argument, and scoped controls are used. The general controller-transfer credit belongs to the existing collective-inquiry treatment. Historical executions remain distinct from the present semantic arguments and finite checks; no unavailable earlier kernel or original private source input is reconstructed by this exposition.
+
+**S29.** Orthemology public research. Derivational unification and carrier packaging. Exact Git object: `5b8730ceb698c2a15d8165f23aba851e47f7516f`. The profile-isomorphism argument, product consequence, substantive-unification conditions and bounded application are used. Original executable witnesses and the inherited comparison dossier retain their separate evidence roles. References P23–P26 support the limited literature attributions made here; no original execution or dossier reconstruction is claimed.
+
+**S30.** Orthemology public research. *Isomorphism-natural semantics and interpretation rigidity*, revised public proposal. [Public source edition](https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6). Exact Git object: `757b0914dcbe7ac1319690c639916cc837913ea3`. The selector proof, semantic distinctions and controls are incorporated in §8.10, with the fixed-family direction of signature refinement corrected. Its secondary El-Tobgui attribution remains inherited at that scope, not a newly inspected medieval primary source.
+
+**S31.** Orthemology public research. *Semantic gauge, literal reference and constitutive interpretation*, revised public proposal. [Public source edition](https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6). Exact Git object: `fb0dd5524c9ef2ab6c9c968cf06eedf9cd3e1002`. The content-action obstruction, anchor condition and philosophical and experimental controls are incorporated in §8.10; the distinction between singleton orbits and identifying evidence fibres is explicit. The commuting-action consequence is a composition of these two source treatments, not an assertion of general mathematical novelty or owner adoption.
+
+
+**S32.** Orthemology public research. *Norm provenance, correction vectors and truth-connected function*. Exact Git object `e07ad6ae52dae67a8b2a341fe5e2c9377a1c9713`, with public intake correction `98781176fe14912cb0ee6d1c541793e4bb906aab` and proposal-status note `c2817d65685bac1984ab631ff0966b406c9afe31`, in the [public source edition](https://github.com/theislampill/orthemology/commit/a7ff0e33d1a299db640041c46b1af81ca70851f6). The vector and its countermodels are source-relative assessment proposals. Sections 7.2–7.3 supply the complete necessary mathematical arguments and retain the source, function, bearer, recipient and execution distinctions. No new execution of the absent historical checker or complete formal certificate is claimed.
+
+
+**S33.** Orthemology public research. *What the new repair theorems contribute to the source/intentionality frontier*. [Exact public source edition](https://github.com/theislampill/orthemology/blob/b4d58482ae00f138782276ee5c4034c48bb2df19/docs/provenance/v5-research-continuations/notes/21f9e48328bfbf843b5f0371168f84c51768dec6260b3798fca4a461900aa006.md). Exact Git object `b5f6e9140796030880f6dbc723514bfb393d23c2`. Section 7.4 incorporates its compatibility, causal-access, endogenous-function, modal-hosting and bearer-identity arguments, preserving the distinct bridge choices and negative findings. The mathematical antecedents are proved in Common Repair and Information and Inquiry; this synthesis establishes no new kernel result, empirical implementation or source adoption.
+
+[receipt-ay-admission]: https://api.github.com/repos/theislampill/orthemology/git/blobs/acf299b81e37f65de03944fdece7669ce667c102
+[receipt-ay-cold-audit]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7000620d60e408d2194e9b0d1ab76a2fa935502d
+[receipt-ay-rereview]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cda0a5b71e47e47dc36f7fc0d0dc0722e9db232c
+[receipt-ay-repair]: https://api.github.com/repos/theislampill/orthemology/git/blobs/733c6f7d15d743b8a0ef97b34f49a7e9c8929958
+[receipt-ay-rereview-data]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ecb3015703868e3f6f0434d2bd491f6a7e11f7fb
+[receipt-ay-primary]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0ababe2db6bf8a468478005deaf7a086154cb8ce
+
+[receipt-am-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ed861d9f2ed2fa9e1b086057f4136c215bc22230
+[receipt-am-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9567355230585c3fb0a8912e1cbf000a7c656412
+[receipt-am-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c03a48823961a950485e35014f6f29905fb19370
+[receipt-am-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/16f4936b911d3407a6d4d182ef6b08fdfafade14
+[receipt-am-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/db3e1a7391650de23e1d8d1d61efca76de0712d7
+[receipt-am-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d2548e727c55bdd9fba8f50084d372a3835f15cb
+[receipt-am-07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0b4c992a62bd3e31263095d0b18716691648c535
+[receipt-am-08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/29efe437b51879a2f6a7296c726fb3484f381c2f
+[receipt-am-09]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e5350d962ffa56341e2b6bb8de74faeb54e8e3ca
+[receipt-as-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0161445aba6dc018548d6e8bc2ba6b13737bcdb1
+[receipt-as-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/33c91a1264144aa6f018bcc97c0d946d6ef97f58
+[receipt-as-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c53eec30ea0808462eb974f7d2eebf1d2c1677f8
+[receipt-as-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/39cd83ec6d7cab8b521ef5322bad90814f57381a
+[receipt-as-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/aedae2be1cbddf2b3b0c042f90d2ed730cbd326c
+[receipt-as-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1b115bd902b5f3af7166d665f1427c397af2c032
+
+[receipt-a-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8dad996b1c43adf7a12c46f3f6e89e1511798747
+[receipt-a-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/451059405fe24c18c13da6b46e42d0be58e02df0
+[receipt-a-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6f7dedc560ce30acb15373b83d744577b8f48539
+[receipt-a-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8899c06d62a2446676c3f5dc2a8bc3c2eba821d8
+[receipt-a-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/db9e2b2db6a77d08d9f1b4f8a16035f707c6a811
+[receipt-a-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ab05f2d96bec75f022d55215e0a5192c6319fe2e
+[receipt-f-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8ea69383f42fc56c5c6d815ca2bf494e7b6d9414
+[receipt-f-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fe12d77eae433cdf79ffbf57208574386d0c2e3b
+[receipt-f-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d1aed147c647920c4d6b2e4c956bbe2af14f6bfc
+[receipt-f-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8e175937bb6b34a8ad8be7a97caa4631c5f4e81e
+[receipt-f-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6f82775e93e10dfbf4671fe75d31f15bdb1f9b2b
+[receipt-f-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d6a5e1534e5b34fb614fc797bf9700570e2ba2a2
+[receipt-f-07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c93568833e350f438c38f16d4cf8f00b7ec85dad
+[receipt-f-08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4b71d6f746f67c79b45366b975aed7a175a9accc
+[receipt-f-09]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6e9c374974b598b5abf82800f0eb089a323b21b4
+[receipt-f-10]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a64f690bbc44e567f2341dcab78a2d058a9d5194
+[receipt-k-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a426b295e20cac6f791eefe1e4205064043c1964
+[receipt-k-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/274f9e52b47bcec2545f4e6a1ac820794313e69f
+[receipt-k-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0fd0d3e1e7b651e165f1379fd209c815ea980c35
+[receipt-k-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c3caa083b6ed842198b818ca4b47c6aa1c46dd64
+[receipt-k-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1bff10cb9275365a285af7bfc2ee8a206055780e
+[receipt-k-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f9cc2780c998a41855b0ed089a159c1f5fb6cbc8
+[receipt-k-07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9545e307159ca2e663afcca1afbad7c827a1c323
+[receipt-k-08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c4e44df5cd90158335862f516f1f048a3941f4fb
+[receipt-p-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7099b609c24e3262d696ba88b3a37f9818e25761
+[receipt-p-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/805c8d0dfd1d64ee60011effb24cf846ec0892ad
+[receipt-p-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d918a6e0322ca8e21653e350e0584442b83fb477
+[receipt-p-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c6209be1157069f26b67bec966d4c631d011d978
+[receipt-p-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9a6c7526477cf14ae3b7398504c216229c141a05
+[receipt-t-01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2274cf96c107af4bc6f2858309fe1fecc099ccd2
+[receipt-t-02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/976cf3536efb9c27081869a3ebdaa18b87b8d306
+[receipt-t-03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/fd56558cb6f5db9c95a81750f9a0a41fb378d0ab
+[receipt-t-04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/54775c9355b36d76235f8597c252b835fb00a417
+[receipt-t-05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2840799767c943a648a5db7b5cfd0fb6fbfc037e
+[receipt-t-06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/8b760180acd214dd64c288a53be6698486429013
+[receipt-t-07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b682b63c646b327aac81f1143a74ad6471c21fd9
+[receipt-t-08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3df4f7511f31306711f7c7bf6635993a2925cf46
+[receipt-t-09]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3826697750a447bf089980763f4949c4402e33dd
+[receipt-t-10]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a4edbebf1abdfcfb4fe2623cfe13c20ad7c9084b
+[receipt-t-11]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7ae1a4e459206c1bccec5c3c711ebc2478b5dea2
+[receipt-t-12]: https://api.github.com/repos/theislampill/orthemology/git/blobs/400b2abbc9ba271af694c1aa89c9faf2d9b05150
+[receipt-t-13]: https://api.github.com/repos/theislampill/orthemology/git/blobs/73ce19dccc31f0b4eaa43b691c840acf4828e138
+
+
+### Public receipt studies for the preceding analyses
+
+The following public records preserve the critical audits, repairs, declared limits and historical numerical reports cited above. Their PASS and FAIL labels describe those records; they are not new executions or external review of this exposition. Mathematical ancestry and translated-primary versus secondary-source roles remain as stated in the analyses.
+
+The common source directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each listed filename together with that directory gives its original source path; the immutable Git blob identifies the exact received body.
+
+<a id="r132s-ref-aa"></a>
+
+**[R359-AA] Causal score guidance and intervention controls.**
+
+- **AA01 — admission and authority limits.** `PMR-007_DEEP_AA_ADMISSION_OVERLAY.yaml`. Git blob `b041da53cd042ad9fc2ac69d37ae513277ad66f1`.
+- **AA02 — critical audit and required corrections.** `PMR-007_DEEP_AA_V1_COLD_AUDIT.md`. Git blob `8646c538019368258a245e9e8faa38dba2a3bf18`.
+- **AA03 — custody and scope audit.** `PMR-007_DEEP_AA_V2_CUSTODY_AND_SCOPE_AUDIT.md`. Git blob `b427f0015fdc3356d73922f86f4722ffe86f0665`.
+- **AA04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AA_V3_CUSTODY_AND_SCOPE_REPAIR_LOG.md`. Git blob `1f6047f550826aa42b3bb5c54af8df73b21a8328`.
+- **AA05 — distinct procedural review; not external review.** `PMR-007_DEEP_AA_V3_DISTINCT_FRESH_REREVIEW.md`. Git blob `02c43e9d0736918d0f158116d5e36ed9876a6189`.
+- **AA06 — literal reported results and controls.** `pmr007_deep_aa_causal_guidance_primary_check_v3_results.json`. Git blob `bec9af32c2bf4b21b38f0c639fd712d15c393ce7`.
+- **AA07 — literal reported results and controls.** `pmr007_deep_aa_distinct_intervention_reduct_rereview_v3_results.json`. Git blob `0c3771f0266eb355cad66ec174b27227a2b8518a`.
+
+[R359-AA]: #r132s-ref-aa
+
+<a id="r132s-ref-ab"></a>
+
+**[R359-AB] Profile-aware and profile-blind admissible policies.**
+
+- **AB01 — admission and authority limits.** `PMR-007_DEEP_AB_ADMISSION_OVERLAY.yaml`. Git blob `3d1b12f99f88f6c5dd53c5b297dfc6ac72eb2816`.
+- **AB02 — critical audit and required corrections.** `PMR-007_DEEP_AB_V1_COLD_AUDIT.md`. Git blob `b98171fd63bb58e61ba388d4d46a345c3314669b`.
+- **AB03 — distinct procedural review; not external review.** `PMR-007_DEEP_AB_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `1c36f4ce534336c9bab3bb83782167baf9e3a2ef`.
+- **AB04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AB_V2_REPAIR_LOG.md`. Git blob `ff8a4152510dc8437c5abfeac19870ab44143aa2`.
+- **AB05 — literal reported results and controls.** `pmr007_deep_ab_distinct_all_selector_constraint_rereview_v2_results.json`. Git blob `d774e987b55234aeea1599646a8a320a07391527`.
+- **AB06 — literal reported results and controls.** `pmr007_deep_ab_fittingness_policy_primary_check_v2_results.json`. Git blob `1d503cb0440d734c23a0feb01e5b0471406d4df5`.
+
+[R359-AB]: #r132s-ref-ab
+
+<a id="r132s-ref-ac"></a>
+
+**[R359-AC] Equivariant selection and the specification argument.**
+
+- **AC01 — admission and authority limits.** `PMR-007_DEEP_AC_ADMISSION_OVERLAY.yaml`. Git blob `60f20d65e4c8fd581e354784032f14db7deb49f4`.
+- **AC02 — critical audit and required corrections.** `PMR-007_DEEP_AC_V1_COLD_AUDIT.md`. Git blob `b3d73c1bd8ab0e47388ea8c028ff3c3c48f7082b`.
+- **AC03 — distinct procedural review; not external review.** `PMR-007_DEEP_AC_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `4d9af82bbc16e89c14ecf175c8578e20a35344d9`.
+- **AC04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AC_V2_REPAIR_LOG.md`. Git blob `570bdfbf8974f94d1f0589e734e8f67b7f6ea67a`.
+- **AC05 — literal reported results and controls.** `pmr007_deep_ac_distinct_orbit_stabilizer_rereview_v2_results.json`. Git blob `39fe90bd41ecb924082f85145e373992274f8b84`.
+- **AC06 — literal reported results and controls.** `pmr007_deep_ac_specification_resource_primary_check_v2_results.json`. Git blob `834b6b5d7843fac1f2d2720797dcad07749f46d3`.
+
+[R359-AC]: #r132s-ref-ac
+
+<a id="r132s-ref-ad"></a>
+
+**[R359-AD] Registered reason mediation and nuisance invariance.**
+
+- **AD01 — admission and authority limits.** `PMR-007_DEEP_AD_ADMISSION_OVERLAY.yaml`. Git blob `7da92696408120bb22acc6559bf13a86bd189451`.
+- **AD02 — critical audit and required corrections.** `PMR-007_DEEP_AD_V1_COLD_AUDIT.md`. Git blob `514ce2eae00fc96476c0089aa86068480823df09`.
+- **AD03 — distinct procedural review; not external review.** `PMR-007_DEEP_AD_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `c71ae5b52c50be9931b85375545a7d73a5590b74`.
+- **AD04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AD_V2_REPAIR_LOG.md`. Git blob `305087c5c81bb841172d640bcf0bc126f1826b85`.
+- **AD05 — literal reported results and controls.** `pmr007_deep_ad_distinct_partition_scm_rereview_v2_results.json`. Git blob `eb961d634edaf21076046f9e439a60eb118039df`.
+- **AD06 — literal reported results and controls.** `pmr007_deep_ad_reason_semantic_mediation_primary_check_v2_results.json`. Git blob `b74b749047b3e96ea296fff01346b5790d8a3767`.
+
+[R359-AD]: #r132s-ref-ad
+
+<a id="r132s-ref-af"></a>
+
+**[R359-AF] Finite reduct determination and the Beth frontier.**
+
+- **AF01 — admission and authority limits.** `PMR-007_DEEP_AF_ADMISSION_OVERLAY.yaml`. Git blob `2be22b47345b36e28a9068c0ac9ec428286e953b`.
+- **AF02 — critical audit and required corrections.** `PMR-007_DEEP_AF_V1_COLD_AUDIT.md`. Git blob `e592ab62f993ccadc59bc1a04c84b4ae799950ba`.
+- **AF03 — distinct procedural review; not external review.** `PMR-007_DEEP_AF_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `05a009775883c1f0358f679cdda072c7797415e9`.
+- **AF04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AF_V2_REPAIR_LOG.md`. Git blob `1ba2d9439902ff24e45f1c314b9625614b18b4ec`.
+- **AF05 — literal reported results and controls.** `pmr007_deep_af_distinct_relational_isomorphism_rereview_v2_results.json`. Git blob `0d8280b91c6e17511efae748211ed8b44dff717b`.
+- **AF06 — literal reported results and controls.** `pmr007_deep_af_neutral_reduct_primary_check_v2_results.json`. Git blob `c085201d6f425c7a4eb1c3b66eeba8ec26d01574`.
+
+[R359-AF]: #r132s-ref-af
+
+<a id="r132s-ref-ag"></a>
+
+**[R359-AG] A coupled neutral comparison model.**
+
+- **AG01 — admission and authority limits.** `PMR-007_DEEP_AG_ADMISSION_OVERLAY.yaml`. Git blob `5a6dcc9ff18d30b7b67351f40e815d5b372deb2d`.
+- **AG02 — critical audit and required corrections.** `PMR-007_DEEP_AG_V1_COLD_AUDIT.md`. Git blob `579cd68d86e4d06c95a02e26a97ca5eb0638ee79`.
+- **AG03 — distinct procedural review; not external review.** `PMR-007_DEEP_AG_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `b843ea2f67deb05151c3e7cdb5bf94f8c3409ea0`.
+- **AG04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AG_V2_REPAIR_LOG.md`. Git blob `4d2353e4caa573889996794c7209f4e7cc45dd06`.
+- **AG05 — literal reported results and controls.** `pmr007_deep_ag_distinct_constraint_search_rereview_v2_results.json`. Git blob `a6ea8eb06bf4ba3517b747f50f71394cd4f869a2`.
+- **AG06 — literal reported results and controls.** `pmr007_deep_ag_strengthened_r5_primary_check_v2_results.json`. Git blob `45bbf78784a4a370835b09279c69b7922c234ee5`.
+
+- **AG07 — explicit finite witness and independently registered admissibility table.** Source edition: Git blob `145f24ca3f98704c2c444cd38d2aae6d5fa71da8`.
+
+[R359-AG]: #r132s-ref-ag
+
+<a id="r132s-ref-al"></a>
+
+**[R359-AL] Completion-sensitive architecture comparison.**
+
+- **AL01 — critical audit and required corrections.** `PMR-007_DEEP_AL_V1_COLD_AUDIT.md`. Git blob `49d58e48d0357376f3ff0e82b5ed5642146ea586`.
+- **AL02 — distinct procedural review; not external review.** `PMR-007_DEEP_AL_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `083a66be284bcb2fc75d5f754b1bd41bda4ec667`.
+- **AL03 — repair account, retaining earlier defects.** `PMR-007_DEEP_AL_V2_REPAIR_LOG.md`. Git blob `b9568e1ed681d4b65ba4eeef8528943d9f6d16b8`.
+- **AL04 — literal reported results and controls.** `pmr007_deep_al_architecture_audit_primary_check_v2_results.json`. Git blob `99a8dadbc6a39ce9cf8c9a7c11a16f827c4e5038`.
+- **AL05 — literal reported results and controls.** `pmr007_deep_al_sympy_robust_champion_rereview_v1_results.json`. Git blob `b67ab0e72f0fd870cda38a1b4d48f56827c08d63`.
+
+[R359-AL]: #r132s-ref-al
+
+<a id="r132s-ref-an"></a>
+
+**[R359-AN] Likelihood discrimination, priors and coding policy.**
+
+- **AN01 — critical audit and required corrections.** `PMR-007_DEEP_AN_V1_COLD_AUDIT.md`. Git blob `fe9619b1f89c409de63c18d107d5b8c637ebf78f`.
+- **AN02 — distinct procedural review; not external review.** `PMR-007_DEEP_AN_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `2b3e56bbcf814cb0d9025c907242c102cb4ab44d`.
+- **AN03 — repair account, retaining earlier defects.** `PMR-007_DEEP_AN_V2_REPAIR_LOG.md`. Git blob `5e3a555dd5b71a5264c041c96eec001eae72f9d0`.
+- **AN04 — literal reported results and controls.** `pmr007_deep_an_abductive_discrimination_primary_check_v1_results.json`. Git blob `5b3a746306b9fc3401e423f0c19ac8e3eafaad90`.
+- **AN05 — literal reported results and controls.** `pmr007_deep_an_distinct_countvector_tv_rereview_results.json`. Git blob `d46f9913da4db1c79a4e97185aebfea4ba8344a5`.
+
+[R359-AN]: #r132s-ref-an
+
+<a id="r132s-ref-ao"></a>
+
+**[R359-AO] Likelihood-ratio sufficient representations.**
+
+- **AO01 — critical audit and required corrections.** `PMR-007_DEEP_AO_V1_COLD_AUDIT.md`. Git blob `9e582f55fd74dbd89c39d26a1423749289bc0a1d`.
+- **AO02 — distinct procedural review; not external review.** `PMR-007_DEEP_AO_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `c1ace191b81da3591c5e49bb3d99895192da03b2`.
+- **AO03 — repair account, retaining earlier defects.** `PMR-007_DEEP_AO_V2_REPAIR_LOG.md`. Git blob `27e18fc4a81d45d2a9bc9dc3d1fc9271b83c206c`.
+- **AO04 — literal reported results and controls.** `pmr007_deep_ao_distinct_channel_sufficiency_rereview_results.json`. Git blob `6c8247d7dfa3ac7c5bde0c2a40551da54192eed5`.
+- **AO05 — literal reported results and controls.** `pmr007_deep_ao_representation_sufficiency_primary_check_v1_results.json`. Git blob `f87f4fbb616c3c392d8150a6d8b7ed41b1a9cdce`.
+- **AO06 — literal reported results and controls.** `pmr007_deep_ao_representation_sufficiency_primary_check_v2_results.json`. Git blob `b92bf410d631df9889369cff5b44b247254594f4`.
+
+[R359-AO]: #r132s-ref-ao
+
+<a id="r132s-ref-aq"></a>
+
+**[R359-AQ] Source restriction, experiment and prior as distinct routes.**
+
+- **AQ01 — admission and authority limits.** `PMR-007_DEEP_AQ_ADMISSION_OVERLAY.yaml`. Git blob `bb272c2735e7b3ca33c8e3a5e94c6e2da101eb27`.
+- **AQ02 — critical audit and required corrections.** `PMR-007_DEEP_AQ_V1_COLD_AUDIT.md`. Git blob `d305fac036a075da775e8d077445fed234e1df8d`.
+- **AQ03 — distinct procedural review; not external review.** `PMR-007_DEEP_AQ_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `72db8779a4ad42a3f3a856d14d69dc014aaad166`.
+- **AQ04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AQ_V2_REPAIR_LOG.md`. Git blob `d2cc6755cbf1ec41e4157691af9f493c28478256`.
+- **AQ05 — literal reported results and controls.** `pmr007_deep_aq_distinct_stochastic_source_rereview_v2_results.json`. Git blob `f9ee0ecf8c81420da462180100fccc15ece41ed2`.
+- **AQ06 — literal reported results and controls.** `pmr007_deep_aq_primary_check_v1_results.json`. Git blob `4d18214cc15db8a0b19910acd7f69113fd4d0b08`.
+
+[R359-AQ]: #r132s-ref-aq
+
+<a id="r132s-ref-at"></a>
+
+**[R359-AT] Weighted traces and adaptive indistinguishability.**
+
+- **AT01 — admission and authority limits.** `PMR-007_DEEP_AT_ADMISSION_OVERLAY.yaml`. Git blob `647e67283292a306bfd1cc960f55e7645d23cd18`.
+- **AT02 — critical audit and required corrections.** `PMR-007_DEEP_AT_V1_COLD_AUDIT.md`. Git blob `9e50d479906aecfde581fa145356f37600cd7c72`.
+- **AT03 — distinct procedural review; not external review.** `PMR-007_DEEP_AT_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `1f5fd49b5d44ae1541a05138da3bb2121f034b3e`.
+- **AT04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AT_V2_REPAIR_LOG.md`. Git blob `d9e398a4bc735d855e715dc61ac8074ab5deaccf`.
+- **AT05 — literal reported results and controls.** `pmr007_deep_at_distinct_reachable_space_rereview_v2_results.json`. Git blob `32580f6a92dc3c1f375b640311129927d6f7ffb9`.
+- **AT06 — literal reported results and controls.** `pmr007_deep_at_trace_equivalence_primary_check_v1_results.json`. Git blob `d446882b7bea95e67ed95e9f3720ddd05c41dc86`.
+- **AT07 — literal reported results and controls.** `pmr007_deep_at_trace_equivalence_primary_check_v2_results.json`. Git blob `f9531c55afba5d45e2bd6f4c3836522cbdcc2c6a`.
+
+[R359-AT]: #r132s-ref-at
+
+<a id="r132s-ref-av"></a>
+
+**[R359-AV] The finite interval of shared-vocabulary interpolants.**
+
+- **AV01 — admission and authority limits.** `PMR-007_DEEP_AV_ADMISSION_OVERLAY.yaml`. Git blob `ecde8d1ac50a0959f8fc125c40249247e1c042f2`.
+- **AV02 — mathematical ancestry or source-scope note.** `PMR-007_DEEP_AV_CRAIG_BETH_SOURCE_NEUTRAL_BRIDGE_NOTE.md`. Git blob `4069e77e260899fe8afe21f0f45a188167877626`.
+- **AV03 — critical audit and required corrections.** `PMR-007_DEEP_AV_V1_COLD_AUDIT.md`. Git blob `6fb088b2de88314a039133a2186dd8e0bd501210`.
+- **AV04 — distinct procedural review; not external review.** `PMR-007_DEEP_AV_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `b4068bba2fbf345d770cc79db51e2957536a0ae9`.
+- **AV05 — repair account, retaining earlier defects.** `PMR-007_DEEP_AV_V2_REPAIR_LOG.md`. Git blob `0d80b19c0cfe58ed106b4cef81717b197a708236`.
+- **AV06 — literal reported results and controls.** `pmr007_deep_av_distinct_set_projection_rereview_v2_results.json`. Git blob `e2ebdd7933c2206d2eb601bd16d1635dea9cd9df`.
+- **AV07 — literal reported results and controls.** `pmr007_deep_av_neutral_bridge_primary_check_v1_results.json`. Git blob `9620ff406f6fb49e964fc463c1dc45ffd659bbc3`.
+- **AV08 — literal reported results and controls.** `pmr007_deep_av_neutral_bridge_primary_check_v2_results.json`. Git blob `49c2e270fa846ff17ad138f15121fcbf78a022ab`.
+
+[R359-AV]: #r132s-ref-av
+
+<a id="r132s-ref-ax"></a>
+
+**[R359-AX] Joint source reliability and the limits of multiplicity.**
+
+- **AX01 — admission and authority limits.** `PMR-007_DEEP_AX_ADMISSION_OVERLAY.yaml`. Git blob `ec1d6f36e8732838b75e5e13f1dc9ee4d13eba36`.
+- **AX02 — mathematical ancestry or source-scope note.** `PMR-007_DEEP_AX_BAYES_SOURCE_WORLD_AND_TAWATUR_SCOPE_NOTE.md`. Git blob `2bc886280f0535f78de4df14b8fab8689e9302ac`.
+- **AX03 — critical audit and required corrections.** `PMR-007_DEEP_AX_V1_COLD_AUDIT.md`. Git blob `88a1f1b446a786ea3326749adeb645400cc0506b`.
+- **AX04 — distinct procedural review; not external review.** `PMR-007_DEEP_AX_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `34378de2c63ae7a9d11ad4904df21bdd934b008b`.
+- **AX05 — repair account, retaining earlier defects.** `PMR-007_DEEP_AX_V2_REPAIR_LOG.md`. Git blob `9a45be875b073883dd6373aa2331f321786d8164`.
+- **AX06 — literal reported results and controls.** `pmr007_deep_ax_distinct_joint_source_channel_rereview_v2_results.json`. Git blob `4f300e80b322415f6be18a08b5eef506b7903c7c`.
+- **AX07 — literal reported results and controls.** `pmr007_deep_ax_source_likelihood_primary_check_v1_results.json`. Git blob `9a0ae20ef9f792a3ef0957d43af180e6032dea3d`.
+
+[R359-AX]: #r132s-ref-ax
+
+<a id="r132s-ref-az"></a>
+
+**[R359-AZ] Crossed form-content interventions.**
+
+- **AZ01 — admission and authority limits.** `PMR-007_DEEP_AZ_ADMISSION_OVERLAY.yaml`. Git blob `c49af723cd201395b573d2c0485572f0f6872d6f`.
+- **AZ02 — critical audit and required corrections.** `PMR-007_DEEP_AZ_V1_COLD_AUDIT.md`. Git blob `5db04bdd8b46955c81d4e1af03b05f64e6bccf87`.
+- **AZ03 — distinct procedural review; not external review.** `PMR-007_DEEP_AZ_V2_DISTINCT_FRESH_REREVIEW.md`. Git blob `cf7b3dd29a374f6a431dd092274ce590b10bfdc3`.
+- **AZ04 — repair account, retaining earlier defects.** `PMR-007_DEEP_AZ_V2_REPAIR_LOG.md`. Git blob `ce3e91a65ba323e1c2920b81a7dbb38df625126d`.
+- **AZ05 — literal reported results and controls.** `pmr007_deep_az_crossed_semantic_primary_check_v1_results.json`. Git blob `8d50aa3be36e5fc0767b7ce5a8f267ac039a5449`.
+- **AZ06 — literal reported results and controls.** `pmr007_deep_az_distinct_three_by_three_rereview_v2_results.json`. Git blob `823a1af053dc8091e49bd366a5f8f61c8c979699`.
+
+[R359-AZ]: #r132s-ref-az
+
+
+### Sources for the added finite comparisons
+
+These exact public records support the preceding arguments, correction history and historical numerical reports. Their recorded PASS, repair and admission labels retain their original scope. They do not report new execution or external review of this exposition. Source acceptance, translated-primary access, custody, formal entailment and world application remain separate evidence levels.
+
+The common original directory is `docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-deep-a-bk/VALIDATION_RECEIPTS/`. Each filename below completes that path; the immutable Git-blob link identifies its exact body.
+
+<a id="r359-bz-ref-x"></a>
+
+**Local anti-self-authorization and function interpretation.** [R359BZ-X]
+
+- **X01 — scoped admission statement.** [PMR-007_DEEP_X_ADMISSION_OVERLAY.yaml][BZ-X01]. Git blob `3419f01230e20643f7b24b4a36af599cb784766a`.
+- **X02 — cold audit.** [PMR-007_DEEP_X_V1_COLD_AUDIT.md][BZ-X02]. Git blob `7feee3f1cbbfb36a66eb677338cd231dfacc844d`.
+- **X03 — distinct authority review.** [PMR-007_DEEP_X_V2_DISTINCT_FRESH_REREVIEW.md][BZ-X03]. Git blob `3fd093153999e5041fb9c47dd98a5c5c8414776f`.
+- **X04 — repair account.** [PMR-007_DEEP_X_V2_REPAIR_LOG.md][BZ-X04]. Git blob `2f53c34c70907e538be63df078d8ce75dd6dba12`.
+
+[R359BZ-X]: #r359-bz-ref-x
+
+<a id="r359-bz-ref-d"></a>
+
+**Fixed sources, equivariance and articulability.** [R359BZ-D]
+
+- **D01 — scoped admission statement.** [PMR-007_DEEP_D_ADMISSION_OVERLAY.yaml][BZ-D01]. Git blob `9a3f93546415833d95db9cbfa14391b2059c14f1`.
+- **D02 — distinct procedural review.** [PMR-007_DEEP_D_DISTINCT_FRESH_REREVIEW.md][BZ-D02]. Git blob `55f39a37cfa9edc1ba5d0aa8e8778889dd724b10`.
+- **D03 — structured review result.** [PMR-007_DEEP_D_DISTINCT_REREVIEW_RESULTS.json][BZ-D03]. Git blob `831e025b3bfeb033947af1cf911802e15010471e`.
+- **D04 — cold audit.** [PMR-007_DEEP_D_V1_COLD_AUDIT.md][BZ-D04]. Git blob `c370f2b4f877f668dfd4bba58b32cf9af444a7d4`.
+- **D05 — repair account.** [PMR-007_DEEP_D_V2_REPAIR_LOG.md][BZ-D05]. Git blob `1ec687261009c43804e20a0cfaefcf0f645df36a`.
+- **D06 — primary result record.** [pmr007_deep_d_equivariance_check_results.json][BZ-D06]. Git blob `0013d75fe9b896f3525f983ebc0117a857192e2f`.
+- **D07 — primary result record.** [pmr007_deep_d_equivariance_check_v2_results.json][BZ-D07]. Git blob `e7e295f2a2b05a3aeb539c5ff85fe3add3e1baf0`.
+
+[R359BZ-D]: #r359-bz-ref-d
+
+<a id="r359-bz-ref-q"></a>
+
+**Finite content transport through bijective encodings.** [R359BZ-Q]
+
+- **Q01 — structured matrix/loss review.** [PMR-007_DEEP_Q_DISTINCT_MATRIX_AND_LOSS_REREVIEW_RESULTS.json][BZ-Q01]. Git blob `65b0db09c541d36197f68287605d17818db4577a`.
+- **Q02 — cold audit.** [PMR-007_DEEP_Q_V1_COLD_AUDIT.md][BZ-Q02]. Git blob `6221a359c56c620ff3f111bea1558326c846de23`.
+- **Q03 — distinct procedural review.** [PMR-007_DEEP_Q_V2_DISTINCT_FRESH_REREVIEW.md][BZ-Q03]. Git blob `ab1dfff7ff5be6d92ecfdb428c1af0fedd067d7b`.
+- **Q04 — repair account.** [PMR-007_DEEP_Q_V2_REPAIR_LOG.md][BZ-Q04]. Git blob `ae3b463a8cdf06ff780da2b71aae966d6dda8f0c`.
+- **Q05 — primary result record.** [pmr007_deep_q_articulability_groupoid_primary_check_v2_results.json][BZ-Q05]. Git blob `81951cafc301236ce989cb03d4b7ba6ad02dc8a1`.
+
+[R359BZ-Q]: #r359-bz-ref-q
+
+<a id="r359-bz-ref-y"></a>
+
+**Truth-linked function and actual evidence automorphisms.** [R359BZ-Y]
+
+- **Y01 — scoped admission statement.** [PMR-007_DEEP_Y_ADMISSION_OVERLAY.yaml][BZ-Y01]. Git blob `35a81f8e107f8295b94693b40fcac900d6302df1`.
+- **Y02 — cold audit.** [PMR-007_DEEP_Y_V1_COLD_AUDIT.md][BZ-Y02]. Git blob `f628dfaf18dc71274d6fb9c2c2ceadbdd3fafb53`.
+- **Y03 — distinct group review.** [PMR-007_DEEP_Y_V2_DISTINCT_FRESH_REREVIEW.md][BZ-Y03]. Git blob `9ed4ca8382d88969d6111c8892a211b15e394523`.
+- **Y04 — repair account.** [PMR-007_DEEP_Y_V2_REPAIR_LOG.md][BZ-Y04]. Git blob `f71d96703229ab6f9e499f49454f910ea6afba51`.
+- **Y05 — primary result record.** [pmr007_deep_y_semantic_anchor_primary_check_v1_results.json][BZ-Y05]. Git blob `3868ceffd53a20a83520c6fef2850d248bebd221`.
+
+[R359BZ-Y]: #r359-bz-ref-y
+
+<a id="r359-bz-ref-n"></a>
+
+**Cycle exactness, ordinal rank and inconsistent case counts.** [R359BZ-N]
+
+- **N01 — metadata repair account.** [PMR-007_DEEP_N_ADMISSION_METADATA_REPAIR_LOG.md][BZ-N01]. Git blob `d776eca7d62ddeb6ee035e96ca445c478e1d5c7f`.
+- **N02 — scoped admission statement.** [PMR-007_DEEP_N_ADMISSION_OVERLAY.yaml][BZ-N02]. Git blob `4ceff9a6f092876749d2226710882a6ff95048b6`.
+- **N03 — structured holonomy review.** [PMR-007_DEEP_N_SPANNING_TREE_HOLONOMY_REREVIEW_RESULTS.json][BZ-N03]. Git blob `03ac0049a3093d8325061ba081ddeb6ffc6b2ca6`.
+- **N04 — cold audit.** [PMR-007_DEEP_N_V1_COLD_AUDIT.md][BZ-N04]. Git blob `cea30d2044a8860b65367df944764ce3c4676f49`.
+- **N05 — distinct procedural review.** [PMR-007_DEEP_N_V2_DISTINCT_FRESH_REREVIEW.md][BZ-N05]. Git blob `6e32579d8333393e86a34efb8f8fc95afe9587dc`.
+- **N06 — repair account.** [PMR-007_DEEP_N_V2_REPAIR_LOG.md][BZ-N06]. Git blob `64a10687764322be6f0f42c4ae45cd18ffdc591d`.
+
+[R359BZ-N]: #r359-bz-ref-n
+
+<a id="r359-bz-ref-b"></a>
+
+**Coupled profiles and marginal inventories.** [R359BZ-B]
+
+- **B01 — scoped admission statement.** [PMR-007_DEEP_B_ADMISSION_OVERLAY.yaml][BZ-B01]. Git blob `f916250f96c81a229d48308df6073495bef4c9f1`.
+- **B02 — distinct procedural review.** [PMR-007_DEEP_B_DISTINCT_FRESH_REREVIEW.md][BZ-B02]. Git blob `25cf183cfb031b2e890482df02ee09ef79422691`.
+- **B03 — structured review result.** [PMR-007_DEEP_B_DISTINCT_REREVIEW_RESULTS.json][BZ-B03]. Git blob `70861220f73095a7ebe62d8b8bba27622fec1f32`.
+- **B04 — no-repair disposition.** [PMR-007_DEEP_B_NO_REPAIR_REQUIRED.md][BZ-B04]. Git blob `28843b6bb42820e866e285350fb591e03fe3cff9`.
+- **B05 — cold audit.** [PMR-007_DEEP_B_V1_COLD_AUDIT.md][BZ-B05]. Git blob `50f97327b12649b3c2fccf8c66859130ac846333`.
+- **B06 — primary result record.** [pmr007_deep_b_unification_check_results.json][BZ-B06]. Git blob `a95d96f65da21e9f2fc202c691bc5652f6645ba3`.
+
+[R359BZ-B]: #r359-bz-ref-b
+
+<a id="r359-bz-ref-o"></a>
+
+**Multi-output coupling and formal target expansions.** [R359BZ-O]
+
+- **O01 — cold audit.** [PMR-007_DEEP_O_V1_COLD_AUDIT.md][BZ-O01]. Git blob `9709afb3901a60e6e51e91bc6601a7b2fb551e9e`.
+- **O02 — distinct relational review.** [PMR-007_DEEP_O_V2_DISTINCT_FRESH_REREVIEW.md][BZ-O02]. Git blob `4a1abd14cc60eab16dcf3c4ee54f133b72145a48`.
+- **O03 — structured relational review.** [PMR-007_DEEP_O_V2_DISTINCT_RELATIONAL_REREVIEW_RESULTS.json][BZ-O03]. Git blob `7fd64adf78e05a002124fd1ea50965b58d6ffe1d`.
+- **O04 — repair account.** [PMR-007_DEEP_O_V2_REPAIR_LOG.md][BZ-O04]. Git blob `60a350ff33618dda0979599e337636f0d7f1408c`.
+- **O05 — primary result record.** [pmr007_deep_o_formal_coupling_primary_check_v2_results.json][BZ-O05]. Git blob `504532454be729f29a5f105c7e22c696aeeb3a63`.
+
+[R359BZ-O]: #r359-bz-ref-o
+
+<a id="r359-bz-ref-m"></a>
+
+**Complete boundary tables and hidden interpretations.** [R359BZ-M]
+
+- **M01 — scoped admission statement.** [PMR-007_DEEP_M_ADMISSION_OVERLAY.yaml][BZ-M01]. Git blob `ebd1fa582999c8459c0621500b1d31d739a6371c`.
+- **M02 — structured transducer review.** [PMR-007_DEEP_M_DISTINCT_TRANSDUCER_REDUCT_REREVIEW_RESULTS.json][BZ-M02]. Git blob `7d86434d17b476075321e21f3e89778e919217c6`.
+- **M03 — cold audit.** [PMR-007_DEEP_M_V1_COLD_AUDIT.md][BZ-M03]. Git blob `7017f4f7c1bd489c4ff942a64b171404ac470c83`.
+- **M04 — distinct procedural review.** [PMR-007_DEEP_M_V2_DISTINCT_FRESH_REREVIEW.md][BZ-M04]. Git blob `62245fb71482feaf070955f50c1dba579b8adf7c`.
+- **M05 — repair account.** [PMR-007_DEEP_M_V2_REPAIR_LOG.md][BZ-M05]. Git blob `ba85d496f0ceba971cde81e487424fc923b9e979`.
+
+[R359BZ-M]: #r359-bz-ref-m
+
+<a id="r359-bz-ref-h"></a>
+
+**Likelihood parity and coding-sensitive preference.** [R359BZ-H]
+
+- **H01 — admission-count audit.** [PMR-007_DEEP_H_ADMISSION_COUNT_AUDIT.md][BZ-H01]. Git blob `66cf9f46daa19c4017333b7c96c1fb5b63b92a94`.
+- **H02 — metadata repair account.** [PMR-007_DEEP_H_ADMISSION_METADATA_REPAIR_LOG.md][BZ-H02]. Git blob `19731032cf5b76310eb03a2d1c32d0cee6a5dc0c`.
+- **H03 — scoped admission statement.** [PMR-007_DEEP_H_ADMISSION_OVERLAY_V2.yaml][BZ-H03]. Git blob `0404e84fb9b49ee983ac49a86c1ed30ee3ba67b3`.
+- **H04 — distinct procedural review.** [PMR-007_DEEP_H_DISTINCT_FRESH_REREVIEW.md][BZ-H04]. Git blob `c1248a540b798e5bd4dc9b8c13547492b759c89c`.
+- **H05 — structured review result.** [PMR-007_DEEP_H_DISTINCT_REREVIEW_RESULTS.json][BZ-H05]. Git blob `2972535271f12fa42e8dfe02b39869e838e9e361`.
+- **H06 — no-repair disposition.** [PMR-007_DEEP_H_NO_REPAIR_REQUIRED.md][BZ-H06]. Git blob `b27d7ca97c18295b1594c5e1017e8b97eee90902`.
+- **H07 — cold audit.** [PMR-007_DEEP_H_V1_COLD_AUDIT.md][BZ-H07]. Git blob `34fddde9bd21b522771ca1443dd4d1cada69cbef`.
+- **H08 — primary result record.** [pmr007_deep_h_abductive_parity_check_results.json][BZ-H08]. Git blob `cbedbc37c6aeb78f474870148833d4eb76aedf0a`.
+
+[R359BZ-H]: #r359-bz-ref-h
+
+<a id="r359-bz-ref-e"></a>
+
+**Source-role compatibility and custody corrections.** [R359BZ-E]
+
+- **E01 — scoped admission statement.** [PMR-007_DEEP_E_ADMISSION_OVERLAY.yaml][BZ-E01]. Git blob `90833b87172b3f25ee9819ec256356d1965f82c1`.
+- **E02 — distinct procedural review.** [PMR-007_DEEP_E_DISTINCT_FRESH_REREVIEW.md][BZ-E02]. Git blob `2ad5ae8fb73606376428acf331bdcfe109f63c92`.
+- **E03 — structured review result.** [PMR-007_DEEP_E_DISTINCT_REREVIEW_RESULTS.json][BZ-E03]. Git blob `dc158f93f8d5a713ff36dcc6b1d53d4948e7b587`.
+- **E04 — cold audit.** [PMR-007_DEEP_E_V1_COLD_AUDIT.md][BZ-E04]. Git blob `be7e954c74b2348850fdeace70c460dc07ed081d`.
+- **E05 — repair account.** [PMR-007_DEEP_E_V2_REPAIR_LOG.md][BZ-E05]. Git blob `e35e9705dca6e6f30f331ef6f9a41e14f99590a6`.
+- **E06 — source-custody result.** [pmr007_deep_e_source_custody_check_v2_results.json][BZ-E06]. Git blob `09eaed269aa364709cea90be8b8860f995677bdb`.
+- **E07 — primary result record.** [pmr007_deep_e_track_architecture_check_results.json][BZ-E07]. Git blob `854e776f3133e5fec351c3298f9b052d6b80ac44`.
+- **E08 — primary result record.** [pmr007_deep_e_track_architecture_check_v2_results.json][BZ-E08]. Git blob `c28c4efef192f15e2da12afdbde6f278b79f6593`.
+
+[R359BZ-E]: #r359-bz-ref-e
+
+<a id="r359-bz-ref-s"></a>
+
+**Minimal source-condition portfolios.** [R359BZ-S]
+
+- **S01 — structured source-portfolio review.** [PMR-007_DEEP_S_DISTINCT_SOURCE_NONMIGRATION_REREVIEW_RESULTS.json][BZ-S01]. Git blob `37c919f24393868afcb828ddc2c41644bc2ccdf3`.
+- **S02 — cold audit.** [PMR-007_DEEP_S_V1_COLD_AUDIT.md][BZ-S02]. Git blob `63d224cd65d8ed43b32b6f26e5ac01bdd2545030`.
+- **S03 — distinct procedural review.** [PMR-007_DEEP_S_V2_DISTINCT_FRESH_REREVIEW.md][BZ-S03]. Git blob `25410aac3ed81d1a982ecddc2bed007284f39e33`.
+- **S04 — repair account.** [PMR-007_DEEP_S_V2_REPAIR_LOG.md][BZ-S04]. Git blob `d3a93a2c61b7504d9c440ef3f3aa3efb749def43`.
+
+[R359BZ-S]: #r359-bz-ref-s
+
+<a id="r359-bz-ref-u"></a>
+
+**Endpoint and learning-trajectory model comparisons.** [R359BZ-U]
+
+- **U01 — cold audit.** [PMR-007_DEEP_U_V1_COLD_AUDIT.md][BZ-U01]. Git blob `9444e3c85ae903c6522beb7cd0f4d493088e5e02`.
+- **U02 — repaired cold audit.** [PMR-007_DEEP_U_V2_COLD_AUDIT.md][BZ-U02]. Git blob `656ac517c65ad1b77878011207747eb2d726826a`.
+- **U03 — distinct procedural review.** [PMR-007_DEEP_U_V2_DISTINCT_FRESH_REREVIEW.md][BZ-U03]. Git blob `e823ae79f6ec3beb95ebdf08fef978f46eded62e`.
+- **U04 — structured trace/mechanism review.** [PMR-007_DEEP_U_V2_DISTINCT_TRACE_MECHANISM_REREVIEW_RESULTS.json][BZ-U04]. Git blob `d6df4c4ad3faec6c5c3e5b4d25b026a8995e1e97`.
+- **U05 — repair account.** [PMR-007_DEEP_U_V2_REPAIR_LOG.md][BZ-U05]. Git blob `a044f0728d89030f9b2de5ad8305ad559bf99794`.
+
+[R359BZ-U]: #r359-bz-ref-u
+
+[BZ-B01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f916250f96c81a229d48308df6073495bef4c9f1
+[BZ-B02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/25cf183cfb031b2e890482df02ee09ef79422691
+[BZ-B03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/70861220f73095a7ebe62d8b8bba27622fec1f32
+[BZ-B04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/28843b6bb42820e866e285350fb591e03fe3cff9
+[BZ-B05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/50f97327b12649b3c2fccf8c66859130ac846333
+[BZ-B06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a95d96f65da21e9f2fc202c691bc5652f6645ba3
+[BZ-D01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9a3f93546415833d95db9cbfa14391b2059c14f1
+[BZ-D02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/55f39a37cfa9edc1ba5d0aa8e8778889dd724b10
+[BZ-D03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/831e025b3bfeb033947af1cf911802e15010471e
+[BZ-D04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c370f2b4f877f668dfd4bba58b32cf9af444a7d4
+[BZ-D05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/1ec687261009c43804e20a0cfaefcf0f645df36a
+[BZ-D06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0013d75fe9b896f3525f983ebc0117a857192e2f
+[BZ-D07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e7e295f2a2b05a3aeb539c5ff85fe3add3e1baf0
+[BZ-E01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/90833b87172b3f25ee9819ec256356d1965f82c1
+[BZ-E02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2ad5ae8fb73606376428acf331bdcfe109f63c92
+[BZ-E03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/dc158f93f8d5a713ff36dcc6b1d53d4948e7b587
+[BZ-E04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/be7e954c74b2348850fdeace70c460dc07ed081d
+[BZ-E05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e35e9705dca6e6f30f331ef6f9a41e14f99590a6
+[BZ-E06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/09eaed269aa364709cea90be8b8860f995677bdb
+[BZ-E07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/854e776f3133e5fec351c3298f9b052d6b80ac44
+[BZ-E08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c28c4efef192f15e2da12afdbde6f278b79f6593
+[BZ-H01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/66cf9f46daa19c4017333b7c96c1fb5b63b92a94
+[BZ-H02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/19731032cf5b76310eb03a2d1c32d0cee6a5dc0c
+[BZ-H03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/0404e84fb9b49ee983ac49a86c1ed30ee3ba67b3
+[BZ-H04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/c1248a540b798e5bd4dc9b8c13547492b759c89c
+[BZ-H05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2972535271f12fa42e8dfe02b39869e838e9e361
+[BZ-H06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/b27d7ca97c18295b1594c5e1017e8b97eee90902
+[BZ-H07]: https://api.github.com/repos/theislampill/orthemology/git/blobs/34fddde9bd21b522771ca1443dd4d1cada69cbef
+[BZ-H08]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cbedbc37c6aeb78f474870148833d4eb76aedf0a
+[BZ-M01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ebd1fa582999c8459c0621500b1d31d739a6371c
+[BZ-M02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7d86434d17b476075321e21f3e89778e919217c6
+[BZ-M03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7017f4f7c1bd489c4ff942a64b171404ac470c83
+[BZ-M04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/62245fb71482feaf070955f50c1dba579b8adf7c
+[BZ-M05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ba85d496f0ceba971cde81e487424fc923b9e979
+[BZ-N01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d776eca7d62ddeb6ee035e96ca445c478e1d5c7f
+[BZ-N02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4ceff9a6f092876749d2226710882a6ff95048b6
+[BZ-N03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/03ac0049a3093d8325061ba081ddeb6ffc6b2ca6
+[BZ-N04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/cea30d2044a8860b65367df944764ce3c4676f49
+[BZ-N05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6e32579d8333393e86a34efb8f8fc95afe9587dc
+[BZ-N06]: https://api.github.com/repos/theislampill/orthemology/git/blobs/64a10687764322be6f0f42c4ae45cd18ffdc591d
+[BZ-O01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9709afb3901a60e6e51e91bc6601a7b2fb551e9e
+[BZ-O02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/4a1abd14cc60eab16dcf3c4ee54f133b72145a48
+[BZ-O03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7fd64adf78e05a002124fd1ea50965b58d6ffe1d
+[BZ-O04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/60a350ff33618dda0979599e337636f0d7f1408c
+[BZ-O05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/504532454be729f29a5f105c7e22c696aeeb3a63
+[BZ-Q01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/65b0db09c541d36197f68287605d17818db4577a
+[BZ-Q02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/6221a359c56c620ff3f111bea1558326c846de23
+[BZ-Q03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ab1dfff7ff5be6d92ecfdb428c1af0fedd067d7b
+[BZ-Q04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/ae3b463a8cdf06ff780da2b71aae966d6dda8f0c
+[BZ-Q05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/81951cafc301236ce989cb03d4b7ba6ad02dc8a1
+[BZ-S01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/37c919f24393868afcb828ddc2c41644bc2ccdf3
+[BZ-S02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/63d224cd65d8ed43b32b6f26e5ac01bdd2545030
+[BZ-S03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/25410aac3ed81d1a982ecddc2bed007284f39e33
+[BZ-S04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d3a93a2c61b7504d9c440ef3f3aa3efb749def43
+[BZ-U01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9444e3c85ae903c6522beb7cd0f4d493088e5e02
+[BZ-U02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/656ac517c65ad1b77878011207747eb2d726826a
+[BZ-U03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/e823ae79f6ec3beb95ebdf08fef978f46eded62e
+[BZ-U04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/d6df4c4ad3faec6c5c3e5b4d25b026a8995e1e97
+[BZ-U05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/a044f0728d89030f9b2de5ad8305ad559bf99794
+[BZ-X01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3419f01230e20643f7b24b4a36af599cb784766a
+[BZ-X02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/7feee3f1cbbfb36a66eb677338cd231dfacc844d
+[BZ-X03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3fd093153999e5041fb9c47dd98a5c5c8414776f
+[BZ-X04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/2f53c34c70907e538be63df078d8ce75dd6dba12
+[BZ-Y01]: https://api.github.com/repos/theislampill/orthemology/git/blobs/35a81f8e107f8295b94693b40fcac900d6302df1
+[BZ-Y02]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f628dfaf18dc71274d6fb9c2c2ceadbdd3fafb53
+[BZ-Y03]: https://api.github.com/repos/theislampill/orthemology/git/blobs/9ed4ca8382d88969d6111c8892a211b15e394523
+[BZ-Y04]: https://api.github.com/repos/theislampill/orthemology/git/blobs/f71d96703229ab6f9e499f49454f910ea6afba51
+[BZ-Y05]: https://api.github.com/repos/theislampill/orthemology/git/blobs/3868ceffd53a20a83520c6fef2850d248bebd221
+[R359BZ-B; R359BZ-O]: #r359-bz-ref-b
+[R359BZ-E; R359BZ-S]: #r359-bz-ref-e
+
 ---
 
 ## Archival Provenance
 
 Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+
+<!-- Restored Reference Definitions -->
+[COMMON-CHALLENGE]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/challenger-a-common-intervention/source-files/BOUNDED_CHALLENGER_A_COMMON_INTERVENTION_PACKET.md
+[COMMON-REVIEW]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/challenger-a-common-intervention/INDEPENDENT_REVIEW_FINDINGS.md
+[specialist-a-resource]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/docs/project-closure/ar8r-v11/post-merge-proposals/six-lane-v14-intake/specialist-a/source-files/rounds/SPA-R3_RESOURCE_QUOTIENT.md

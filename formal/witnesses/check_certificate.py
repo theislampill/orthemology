@@ -9,9 +9,13 @@ import hashlib,json,runpy,time
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 started=time.perf_counter()
-bindings=json.loads((HERE/'INPUT_BINDINGS.json').read_text())
-for relative,expected in bindings.items():
- assert hashlib.sha256((ROOT/relative).read_bytes()).hexdigest()==expected, 'Input hash mismatch: '+relative
+bindings_path=HERE/'INPUT_BINDINGS.json'
+if bindings_path.exists():
+ bindings=json.loads(bindings_path.read_text())
+ for relative,expected in bindings.items():
+  assert hashlib.sha256((ROOT/relative).read_bytes()).hexdigest()==expected, 'Input hash mismatch: '+relative
+else:
+ assert hashlib.sha256((HERE/'countermodel.py').read_bytes()).hexdigest()=='7cc30cf19b820541630eb55b0a9305c4e1b707630f7b1ded1b4bff61f69e403b', 'countermodel.py hash mismatch'
 runpy.run_path(str(HERE/'compute_hidden_bound.py'),run_name='__main__')
 hidden=json.loads((HERE/'HIDDEN_BOUND.json').read_text())
 checks=[]

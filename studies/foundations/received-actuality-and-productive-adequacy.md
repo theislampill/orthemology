@@ -790,3 +790,39 @@ Direct rational recognition remains an alternative warrant route: independently 
 ## Archival Provenance
 
 Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+
+<!-- Restored Reference Definitions -->
+[ameri-cosmology-context]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/ameri-causal-foundations-20261009/cosmology-context/CONTEXT-NOTES.md
+[ameri-scriptural-context]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP20/ameri-causal-foundations-20261009/scriptural-context/contextual-notes.md
+[b23]: https://www.philosophie.ch/billon-2023
+[causal-background]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP20/ameri-causal-foundations-20261009/REPORT.md
+[causal-context]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP20/ameri-causal-foundations-20261009/CONTEXT_RECONCILIATION.md
+[causal-review]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP20/ameri-causal-foundations-20261009/review/INDEPENDENT_FOCUSED_REVIEW.md
+[d09]: https://www.shamik.net/papers/dasgupta%20individuals.pdf
+[d14]: https://mail.shamik.net/papers/dasgupta%20on%20the%20plurality%20of%20grounds.pdf
+[d16]: https://www.philosophersannual.org/36articles/dasgupta-metaphysical.pdf
+[dar-kind-and-individual]: https://www.islamweb.net/ar/library/content/413/694/تعليق-ابن-تيمية
+[dar-qualification-quotation]: https://www.islamweb.net/ar/library/content/413/692/كلام-ابن-تومرت
+[dar-qualification-reply]: https://www.islamweb.net/ar/library/content/413/693/تعليق-ابن-تيمية
+[minhaj-time]: https://www.islamweb.net/ar/library/content/108/40/الزمان-المطلق-مقدار-الحركة-المطلقة
+[productive-scope-fixture]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP04/t20-next-frontier-20261008/productive-sufficiency-scope/inherited/BridgeControls.lean
+[productive-scope-proof]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP04/t20-next-frontier-20261008/productive-sufficiency-scope/ScopeTest.lean
+[productive-scope-report]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP04/t20-next-frontier-20261008/productive-sufficiency-scope/REPORT.md
+[productive-scope-review]: https://github.com/theislampill/orthemology/blob/c47eeb419ea3cdcfbbc0191ded6ddd7223b353ce/research/t20-live-20261009/checkpoints/CP04/t20-next-frontier-20261008/productive-sufficiency-scope/review/REVIEW.md
+[R18-G273]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP08/t20-next-frontier-20261008/qualitative-tensor-transport/RESULT.md
+[R18-G300]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP13/t20-next-frontier-20261008/modal-grounding-source/MAPPING_TEST.md
+[R18-G302]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP13/t20-next-frontier-20261008/modal-grounding-source/REPORT.md
+[R250-227]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/41e7b7c620913edd5aff0ba04be3638ac721e4bc8e67479cdf9c038f2975bac9/GroundExtensionControls.lean
+[s1]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/DEFECT_COMPUTABILITY.md
+[s10]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP04/t20-next-frontier-20261008/productive-sufficiency-scope/inherited/OriginalBearerBridge.lean
+[s2]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/94a47f2ed5926fcef2e178544640eb7f713af3d33b49dd55d0a45445c8769320/MINIMAL_ADDENDUM.md
+[s3]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/2f9f3b008b1afeac4ef9e3786835e811c95a9ad84d96c30c90dcda93f7b50b53/MATHEMATICAL_CONTROLS.md
+[s4]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-live-20261009/checkpoints/CP16/productive-totality-source-return/REPORT.md
+[s5]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/d222fa7f50135c5c9fb33f8ecd21e4d369598731f5b142db881e86d6a37abb32/REPORT.md
+[s6]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/fbb04ca7160a92a6da7656998696d09d39f56e86c7e4dce199e22e613fa19059/REVIEW.md
+[s7]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/sources/82264692d5edcdf7bcbad8a1e9fd9e5c11833d082b8e808b72fc74ae287dcc4a/REPORT.md
+[s8]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/research/t20-v6-20261012/research-v6/foundations/CURRENT_FOUNDATIONAL_CLAIMS.json
+[temporal-companion]: https://github.com/theislampill/orthemology/blob/7b385e4116b052a0132dd740d07b918d3103f648/experiments/orthemology-v5-successors/source-store/10903b3260522cec902c7213a1b93a2c3280922126994c76f95755baadc2a91e/FULL_READER_TEXT_v5.md
+[temporal-kimpton-nye]: https://kclpure.kcl.ac.uk/ws/files/118521154/Can_Hardcore_Actualism_Validate_S5_Accepted_ms_PPR.pdf
+[temporal-report]: https://github.com/theislampill/orthemology/blob/7b385e4116b052a0132dd740d07b918d3103f648/experiments/orthemology-v5-successors/source-store/a59f7555e3f32f6869c55c28013a7dc94ee14a744494cf9e4a34eccf9770de78/SIXTEENTH_REPORT.md
+[temporal-werner]: https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/article/potentialism-and-s5/772A658E5CD05549DF0D6BC1852E58BF/share/524c38aa70b49ac562945b7acf962dc756cd4089

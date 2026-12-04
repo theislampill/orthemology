@@ -382,7 +382,7 @@ Two further SequentialBinomialTails bodies fail at different interfaces despite 
 
 #### A shared feedback controller with literal score targets
 
-The preceding estimator assumes that the required observations can be acquired through licensed actions. A concrete two-standard experiment connects that information contract to an actual sequence of repairs [43–44]. It specializes the common-history controller in [Collective Inquiry, §7.11](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/mathematics/collective-inquiry-and-strategic-coordination.md#711-controlled-observations-and-eventual-correctness) to the same quadratic score used above. The standard, action target and observation law have explicit, separate roles.
+The preceding estimator assumes that the required observations can be acquired through licensed actions. A concrete two-standard experiment connects that information contract to an actual sequence of repairs [43–44]. It specializes the common-history controller in [Collective Inquiry, §7.11](temporal-learning-and-hidden-standards.md#711-controlled-observations-and-eventual-correctness) to the same quadratic score used above. The standard, action target and observation law have explicit, separate roles.
 
 Fix one disturbance $`0\lt{}\epsilon\leq1/4`$ for the **entire run**, and let the two possible standards be
 

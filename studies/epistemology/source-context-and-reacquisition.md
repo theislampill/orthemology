@@ -793,6 +793,61 @@ The same historical guide reports exact-candidate PDF validation blocked locally
 
 These distinctions give a finite evidential conclusion. A completely read short guide can establish what that guide says, how it qualifies its claims and which dependencies it identifies. It can point to an already incorporated proof or preserve a historical failure, review scope or recovery limit. It cannot supply the missing contents of a linked result, primary witness, formal module or execution log. Where an ordinary argument is reconstructed under explicit hypotheses, that argument must be readable in its own right; where a result remains only reported, that limitation must remain visible. Reading, transformation, source identity, proof, execution and independent review consequently retain separate roles throughout this work.
 
+
+## References, Incorporated Editions, and Review Authority (PR #40)
+
+The first seven references are the complete public prose bodies consolidated here. Their links fix the original baseline edition; their existing historical boundaries are retained. References [8]–[9] are public historical reviews used as evidence, not newly executed reviews.
+
+**[1]** *Open-context continuation and source-ordered reacquisition.* Public article, 3 October 2026. [Exact source][source-article]. Git blob: `884dd60b9bcd61deb87054824fc17dafec41e421`. 22,309 bytes.
+
+**[2]** *Exact finite open-fragment algebra.* [Exact source][source-algebra]. Git blob: `10bc898d729e10188afb28d2688415030895c4a6`. 4,428 bytes.
+
+**[3]** *Observation and interpretation contract.* [Exact source][source-oracle]. Git blob: `7b785d845980593fa5fb0775ee1bee747b219761`. 11,935 bytes. Includes the correction from independent-target wording to the complete-response all-positive-star premise and the separate adequate-window requirement.
+
+**[4]** *Realisability, costs and input-size account.* [Exact source][source-resources]. Git blob: `db2aa4ed6097ffd0091639f56338df2da73ad832`. 10,311 bytes.
+
+**[5]** *Prior-art disposition for the restricted context continuation result.* [Exact source][source-antecedents]. Git blob: `de72a6c21c9790ad28cd2e9cb596ea8d95cf98ca`. 10,738 bytes. A bounded reported source screen, with its own primary-reading and edition limits.
+
+**[6]** *Bounded release for a source attribution task.* [Exact source][source-release]. Git blob: `906ba6664e79342415285c27386960ecc8fdc467`. 18,258 bytes. Constructed operational and conditional care application.
+
+**[7]** *Premises and adversarial controls for the bounded release case.* [Exact source][source-premises]. Git blob: `8cd0fc11e387abea5bce96b37310dfd27e15ec6e`. 8,423 bytes.
+
+**[8]** *Independent bounded checker review.* [Exact public review][review-checker]. Historical ordinary-proof and finite-checker disposition; source interpretation and authentication remain separately bounded.
+
+**[9]** *Independent joined bounded-release application review.* 3 October 2026. [Exact public review][review-release]. Historical acceptance at the narrow conditional application scope, with no canonical-change or publication authority.
+
+[recognition-retention]: recognition-warrant-and-restoration.md#75-what-a-bounded-retention-account-must-establish
+[information-selection]: ../mathematics/certificate-selection-and-completion-costs.md#94-selecting-a-valid-certificate-rather-than-recovering-a-state
+[normativity-cover]: ../foundations/interventions-intrinsic-reasons-and-rivals.md#84-identification-under-independently-eligible-evidence
+[normativity-relations]: ../foundations/interventions-intrinsic-reasons-and-rivals.md#105-relations-and-valid-agreements-can-specify-duties
+
+[source-article]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/221a50045570edb56a62012eff862df258f9af0ae51d74d116ff224e5c5498e7/ARTICLE.md
+[source-algebra]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b824c43b4f4fad672bb96e930241787b8d07d36a69d49f20ea9d85d2d51b43d2/EXACT_EFFECT_ALGEBRA.md
+[source-oracle]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a282ebf891d26ca2e55fc93bdb73fa3159f60a6388545b930076c17fd73c7571/ORACLE_AND_FORCE_PRECISIONS.md
+[source-resources]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6e3c5aee5d3c339d8a58a4087ea78ded5b75c616dc18ffa697732d44c16ccae6/REALISABILITY_AND_RESOURCE_ACCOUNT.md
+[source-antecedents]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/66e0a9c2856b28ea2c701dba5c88350b4de6c513ff0922232863b17e2744f69d/PRIOR_ART_DISPOSITION.md
+[source-release]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a25c4464f85c4b9a8f920b2e208e35164cf821ef69f352d341b4c86046b434a4/BOUNDED_RELEASE_DECISION.md
+[source-premises]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/68d885c2cec1f9551dc9899bac224c17ddb3ebd0f9e2858b7989fea19c12c9dc/PREMISE_AND_ALTERNATIVE_LEDGER.md
+[review-checker]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/1dff5f73b342b3685837468887215898a1754786cf22127497587c99c3622fb5/INDEPENDENT_REVIEW_v1.md
+[review-release]: https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/61deeb33635687c7206fe0b70bf0160d4ed42ad72200f42ef7214bcc2ecb839c/INDEPENDENT_REVIEW_v1.md
+
+[pitcher]: https://fpl.cs.depaul.edu/cpitcher/research/2005-planx-xml-stream-vpe.pdf
+[streaming]: https://madhu.cs.illinois.edu/www07.pdf
+[nested-query]: https://madhu.cs.illinois.edu/vpquery.pdf
+[maier]: https://semprag.org/index.php/sp/article/view/sp.7.7
+[priced]: https://www.cs.princeton.edu/courses/archive/spr04/cos598B/bib/CharikarFGKRS.pdf
+[priced-doi]: https://doi.org/10.1006/jcss.2002.1828
+[pricing]: https://homes.cs.washington.edu/~magda/papers/koutris-jacm15.pdf
+[pricing-doi]: https://doi.org/10.1145/2770870
+
+
+
+[attributed-report]: https://github.com/theislampill/orthemology/blob/7b385e4116b052a0132dd740d07b918d3103f648/experiments/orthemology-v5-successors/source-store/a59f7555e3f32f6869c55c28013a7dc94ee14a744494cf9e4a34eccf9770de78/SIXTEENTH_REPORT.md
+[attributed-qurtubi]: https://quran.ksu.edu.sa/tafseer/qortobi/sura48-aya9.html
+[attributed-atiyya]: https://quranpedia.net/surah/1/48/book/350
+[attributed-ashur]: https://tafsir.app/ibn-aashoor/48/9
+[attributed-zamakhshari]: https://tafsir.app/kashaf/48/9
+
 ---
 
 ## Archival Provenance

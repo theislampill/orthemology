@@ -574,7 +574,7 @@ continuous-space discussion requires the explicit measurable,
 standard Borel and common-continuation hypotheses stated in the
 broader obstruction. The geometry-to-control composition requires
 the same issued output, target and sample contract as the
-[binary-repair treatment](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/studies/mathematics/information-and-inquiry.md#97-unknown-standards-the-information-needed-for-persistent-repair).
+[binary-repair treatment](persistent-repair-under-unknown-standards.md#97-unknown-standards-the-information-needed-for-persistent-repair).
 
 The second reading identifies the greatest-kernel lemma needed by
 the support-elimination argument. The contracting monotone deletion
@@ -648,3 +648,10 @@ those distinctions without executing the historical controls.
 ## Archival Provenance
 
 Raw tranche packets, dated review logs, and hash-addressed source bundles underlying this consolidated study are preserved permanently in Git history at commit [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6). See [docs/ARCHIVE-PROVENANCE.md](../../docs/ARCHIVE-PROVENANCE.md) for retrieval instructions.
+
+<!-- Restored Reference Definitions -->
+[empirical-pescetelli]: https://journals.sagepub.com/doi/10.1177/26339137251372605
+[r11]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/experiments/orthemology-v5-successors/source-store/34393b10d6a7447b0d802cb2aa65f6ec93d3f20446d0de97a9c4e292e59081f2/Orthemology_Fifteenth_Mathematical_Compendium_v1_20261005.md#what-final-answers-can-identify-about-collective-evidence-use
+[r12]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/93ce02f68f9c20543e8790a4180bd6f5c72520b101456b5b8f50c69f24a92f16/RESULT.md
+[r5]: https://github.com/theislampill/orthemology/blob/44734e836f9d74905cfdab745ef7d1d6abe30a38/research/t20-v6-20261012/sources/c67c2fa0a538875a2bbbc0df51ad7877a6a701d11cb1567af4f250ff7c2724ad/research.md
+[signed-report]: https://github.com/theislampill/orthemology/blob/7b385e4116b052a0132dd740d07b918d3103f648/experiments/orthemology-v5-successors/source-store/a59f7555e3f32f6869c55c28013a7dc94ee14a744494cf9e4a34eccf9770de78/SIXTEENTH_REPORT.md

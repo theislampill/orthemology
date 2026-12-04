@@ -2,12 +2,16 @@
 """Verify reader-facing Markdown integrity:
 1. 0 broken relative file links across all reader-facing Markdown files.
 2. 0 broken internal #anchor links across curated studies/.
-3. Every curated studies/ Markdown file is <= 350 KB (clean GitHub rendering)."""
+3. Every curated studies/ Markdown file is <= 350 KB (clean GitHub rendering).
+4. 0 broken pinned baseline (a7ff0e33) GitHub URLs across all reader-facing Markdown files.
+5. 0 unresolved CommonMark [text][label] reference-link labels across curated studies/."""
 import os
 import re
+import subprocess
 import sys
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+BASE_SHA = "a7ff0e33d1a299db640041c46b1af81ca70851f6"
 TARGETS = [
     "README.md",
     "docs/ARCHIVE-PROVENANCE.md",
@@ -21,8 +25,12 @@ TARGETS = [
 MAX_CURATED_BYTES = 350_000
 
 INLINE_LINK_RE = re.compile(r'\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
-REFDEF_RE = re.compile(r"^\[[^\]]+\]:\s*(\S+)", re.MULTILINE)
+REFDEF_RE = re.compile(r"(?m)^\[([^\]]+)\]:\s*(\S+)")
+REFUSE_RE = re.compile(r"\[[^\]\n]+\]\[([^\]\n]+)\]")
 HEADING_RE = re.compile(r"(?m)^#{1,6}\s+(.+)$")
+PINNED_URL_RE = re.compile(
+    r"https://github\.com/theislampill/orthemology/(blob|tree)/a7ff0e33[0-9a-f]*/([^\s\)\]>\"'#]+)"
+)
 
 
 def slugify(heading: str) -> str:
@@ -45,9 +53,21 @@ def iter_md_files():
 
 
 def main() -> int:
+    # Load baseline paths for pinned a7ff0e33 URL verification
+    base_paths = set(
+        subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", BASE_SHA],
+            cwd=REPO_ROOT,
+            text=True,
+            encoding="utf-8",
+        ).splitlines()
+    )
+
     broken_files = []
     broken_anchors = []
     oversized = []
+    broken_pinned = []
+    unresolved_refs = []
     checked = 0
 
     for fpath in iter_md_files():
@@ -61,10 +81,12 @@ def main() -> int:
         text_nc = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
         text_nc = re.sub(r"\$\$.*?\$\$", "", text_nc, flags=re.DOTALL)
         text_nc = re.sub(r"\$[^$\n]+\$", "", text_nc)
+        text_nc = re.sub(r"`[^`\n]+`", "", text_nc)
         fdir = os.path.dirname(fpath)
         slugs = {slugify(h) for h in HEADING_RE.findall(text_nc)} | set(re.findall(r'id="([^"]+)"', text_nc))
 
-        targets = INLINE_LINK_RE.findall(text_nc) + REFDEF_RE.findall(text_nc)
+        refdefs = {m.group(1).strip().lower(): m.group(2) for m in REFDEF_RE.finditer(text_nc)}
+        targets = INLINE_LINK_RE.findall(text_nc) + list(refdefs.values())
         for target in targets:
             if target.startswith(("http://", "https://", "mailto:")):
                 continue
@@ -78,6 +100,23 @@ def main() -> int:
             resolved = os.path.normpath(os.path.join(fdir, path_part))
             if not os.path.exists(resolved):
                 broken_files.append((rel_file, target))
+
+        # Check pinned a7ff0e33 GitHub URLs
+        for m in PINNED_URL_RE.finditer(text):
+            kind, target = m.group(1), m.group(2).replace("%20", " ")
+            if kind == "blob":
+                ok_pin = target in base_paths
+            else:
+                ok_pin = any(bp.startswith(target.rstrip("/") + "/") for bp in base_paths)
+            if not ok_pin:
+                broken_pinned.append((rel_file, f"{kind}/{target}"))
+
+        # Check CommonMark reference-link labels in studies/
+        if rel_file.startswith("studies/"):
+            for m in REFUSE_RE.finditer(text_nc):
+                lbl = m.group(1).strip().lower()
+                if lbl and lbl not in refdefs:
+                    unresolved_refs.append((rel_file, m.group(1)))
 
     ok = True
     if broken_files:
@@ -95,11 +134,24 @@ def main() -> int:
         print(f"FAIL: {len(oversized)} curated studies/ file(s) exceed {MAX_CURATED_BYTES//1000} KB:")
         for rf, kb in oversized:
             print(f"  {rf} ({kb} KB)")
+    if broken_pinned:
+        ok = False
+        print(f"FAIL: {len(broken_pinned)} broken pinned a7ff0e33 GitHub URL(s):")
+        for rf, t in broken_pinned[:30]:
+            print(f"  {rf} -> {t}")
+    if unresolved_refs:
+        ok = False
+        print(f"FAIL: {len(unresolved_refs)} unresolved [text][ref] reference link(s) in studies/:")
+        for rf, t in unresolved_refs[:30]:
+            print(f"  {rf} -> [{t}]")
 
     if not ok:
         return 1
 
-    print(f"OK: 0 broken links, 0 broken #anchors, and 0 oversized (>350 KB) files across {checked} Markdown files.")
+    print(
+        f"OK: 0 broken links, 0 broken #anchors, 0 oversized (>350 KB) files, "
+        f"0 broken pinned a7ff0e33 URLs, and 0 unresolved reference links across {checked} Markdown files."
+    )
     return 0
 
 

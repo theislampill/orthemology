@@ -235,4 +235,5 @@ for m in [1,2,3]:
     good2=all(min(cs[x] for x in C)%2==0 for C in comps if C<=R2 and all(adj2[x]<=C for x in C))
     assert good==good2;monitor_cases+=1
 r={'status':'PASS_FRESH_PARITY_CONTROLS','generated_target_systems':300,**stats,'monitor_AS_classification_cases':monitor_cases,'cobuchi_2_1_regressions':cobuchi_regressions,'wrong_0_1_encoding_rejected':True,'odd_layer_cascade':layer_cascade,'new_matching_rival_cascade':match_cascade,'forced_even_odd_cycle_wins':True,'finite_odd_visit_cost_claim_rejected':True,'unfair_operation_control_loses':True,'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'scope':'Finite exact component/pruning and policy controls, not a proof of the infinite all-history theorem.'}
+(BASE/'evidence').mkdir(parents=True, exist_ok=True)
 (BASE/'evidence/PARITY_CONTROLS.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps(r,indent=2))

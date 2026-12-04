@@ -1,6 +1,6 @@
 # Restoration-Programme Governance, Specification Warrant, and Deferrals
 
-> **Status:** Consolidated public-safe governance and boundary record from Restoration-Programme V11. Exact raw reconciliation YAML ledgers and sanitized PMR-007 proposal snapshots are preserved in Git history at [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/restoration-v11).
+> **Status:** Consolidated public-safe governance and boundary record from Restoration-Programme V11. Exact raw reconciliation YAML ledgers and sanitized PMR-007 proposal snapshots are preserved in Git history at [`a7ff0e33d1a2`](https://github.com/theislampill/orthemology/tree/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/project-closure/ar8r-v11).
 
 [Studies Index](../README.md) · [Restoration-Programme Index](README.md)
 

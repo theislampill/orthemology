@@ -6,7 +6,9 @@ import random
 import unittest
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parents[1] / 'certificate_checker.py'
+PATH = Path(__file__).resolve().parent / 'certificate_checker.py'
+if not PATH.exists():
+    PATH = Path(__file__).resolve().parents[1] / 'certificate_checker.py'
 SPEC = importlib.util.spec_from_file_location('certificate_checker', PATH)
 if PATH.exists():
     C = importlib.util.module_from_spec(SPEC)
