@@ -1,0 +1,36 @@
+record,track,population_or_scope,initial_base,initial_heldouts,separate_corrections,paired_observations,historical_disposition,current_disposition,qualification_limit
+A06,A06,Original twelve avenues at exact candidate,,,,,Earlier current-candidate blockers retained historically,PASS,Original required scope; no whole-order or manuscript-wide review credit
+A07,A07,Historical 15-base-plus-2-held-out evidence carried to candidate with a separate changed-source addendum,,,,,Historical source-case PASS preserved,PASS,Original source-case standard; no new full-session score; stricter initial 2/2 held-out condition remains NOT_MET
+QUALIFIED-MATHEMATICS,A07,mathematics,14/15,1/2,2/2,4/4,Initial stricter 2/2 held-out condition NOT_MET,SOURCE_CASE_PASS_PRESERVED,No retrospective initial-score change
+CORRECTION-MATHEMATICS-1,A07,mathematics,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+CORRECTION-MATHEMATICS-2,A07,mathematics,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+QUALIFIED-APPLICATIONS,A07,applications,13/15,1/2,3/3,5/5,Initial stricter 2/2 held-out condition NOT_MET,SOURCE_CASE_PASS_PRESERVED,No retrospective initial-score change
+CORRECTION-APPLICATIONS-1,A07,applications,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+CORRECTION-APPLICATIONS-2,A07,applications,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+CORRECTION-APPLICATIONS-3,A07,applications,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+QUALIFIED-PHILOSOPHY,A07,philosophy,15/15,1/2,1/1,4/4,Initial stricter 2/2 held-out condition NOT_MET,SOURCE_CASE_PASS_PRESERVED,No retrospective initial-score change
+CORRECTION-PHILOSOPHY-1,A07,philosophy,,,1/1,,Initial miss preserved,CORRECTION_AND_RETEST_PASS_PRESERVED,Private item mapping withheld; original answer unchanged
+EXPOSED-MATHEMATICS,Historical,mathematics,15/15,2/2,,,Exposed first cohort,EXCLUDED_FROM_COLD_CREDIT,Original results retained; first philosophy personal retest NOT_RUN remains
+EXPOSED-PHILOSOPHY,Historical,philosophy,14/15,2/2,,,Exposed first cohort,EXCLUDED_FROM_COLD_CREDIT,Original results retained; first philosophy personal retest NOT_RUN remains
+EXPOSED-APPLICATIONS,Historical,applications,15/15,2/2,,,Exposed first cohort,EXCLUDED_FROM_COLD_CREDIT,Original results retained; first philosophy personal retest NOT_RUN remains
+S1,A06,32e626ea-66e7-4285-b772-40d4488364f3,,,,,Original unkeyed reply preserved,SUPPLEMENTAL_EVIDENCE_ADMITTED_AT_DEMONSTRATED_SCOPE,No 15+2 administration; prompt-cue and actual-delivery limits retained
+S2,A06,ede8d1dc-b013-4898-9469-0acd745a1c63,,,,,Original unkeyed reply preserved,SUPPLEMENTAL_EVIDENCE_ADMITTED_AT_DEMONSTRATED_SCOPE,No 15+2 administration; prompt-cue and actual-delivery limits retained
+S3,A06,c109edac-4926-4e14-96b9-b6445246342e,,,,,Original unkeyed reply preserved,SUPPLEMENTAL_EVIDENCE_ADMITTED_AT_DEMONSTRATED_SCOPE,No 15+2 administration; prompt-cue and actual-delivery limits retained
+P1,A06/A07,Prior actual-response disposition,,,,,NOT_ADJUDICATED,BOUNDED_PASS_PRESERVED,No new full-session score; exact private case mapping withheld
+P2,A06/A07,Prior actual-response disposition,,,,,NOT_ADJUDICATED,BOUNDED_PASS_PRESERVED,No new full-session score; exact private case mapping withheld
+P3,A06/A07,Prior actual-response disposition,,,,,NOT_ADJUDICATED,BOUNDED_PASS_PRESERVED,No new full-session score; exact private case mapping withheld
+C1,A07 and relevant A06 status scope,Changed source-version dependency,,,,,Current-source response outstanding,PASS_AT_CURRENT_BOUND_SOURCE_SCOPE,Separate addendum; frozen question and all historical scores unchanged
+M1,A06,One bounded mathematical explanation,,,,,Original supplemental explanation limitation,PASS_AT_CURRENT_BOUND_SOURCE_SCOPE,Separate completion; no A07 item or full-session score
+A06-AV01,A06,Orthability to necessary being,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV02,A06,Source and attribute ascent,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV03,A06,Objective norm-fixing,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV04,A06,Unknown-structure restoration,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV05,A06,Provenance-resilient restoration,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV06,A06,Warranted collective diagnosis,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV07,A06,"Copying, synchronisation and identity",,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV08,A06,Specification and semantic fidelity,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV09,A06,Type-theoretic completion,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV10,A06,Measure and computability,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV11,A06,Occurrence-sensitive language,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+A06-AV12,A06,Empirical and specialist validation,,,,,Original denominator preserved,COVERED,Qualified carry and demonstrated current reading; exact case mapping protected
+OUTSTANDING,A06/A07,Mandatory gaps at assessed candidate,,,,,Earlier blockers preserved in historical record,NONE,Other acceptance rows and whole-order integration remain outside this verdict
