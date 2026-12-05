@@ -1,6 +1,8 @@
-# Terminology program — readiness report (R2, 2026-07-20)
+# Terminology program — readiness report (R2 historical record; SUPERSEDED)
 
-**Overall status: READY TO RUN, NOT RUN.** No utility experiment of any kind has been executed; no human data collected; no model-scored result is treated as evidence of term utility; no term is adopted, and none is retired. Only deterministic packet validation and synthetic parser/rubric smoke tests have run (they validate the *instruments*, not the *terms*).
+> **Supersession Notice (`HIGH-11`):** This R2 (2026-07-20) report for `pilot0/` v1 is **HISTORICAL AND SUPERSEDED**. `pilot0/` v1 is closed history (`TERM-P0-V1`, `ADJUDICATED` as immutable superseded history, not run). The current active candidate is `terminology/pilot0-v2/` (`TERM-P0-V2`), whose canonical readiness state is **`READY_FOR_HUMAN_MATCHING_REVIEW`** (matching [STATUS.md](../STATUS.md) and [experiments/experiment-status.yaml](../experiments/experiment-status.yaml)), **not** `READY TO RUN`.
+
+**Historical R2 statement (retained for audit provenance only):** Overall status at R2 was `READY TO RUN, NOT RUN`. No utility experiment of any kind has been executed; no human data collected; no model-scored result is treated as evidence of term utility; no term is adopted, and none is retired. Only deterministic packet validation and synthetic parser/rubric smoke tests have run (they validate the *instruments*, not the *terms*).
 
 ## Inventory
 

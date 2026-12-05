@@ -1,6 +1,6 @@
 # Orthemology layer map
 
-**R7B, Phase H.** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE. The
+**R7B, Phase H.** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). The
 project spans six layers. This map keeps the deeper thesis visible while
 preserving the **firewall**: each layer states its own claim type and evidence
 status, so no layer's warrant leaks upward. Machine-readable mirror:

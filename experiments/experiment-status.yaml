@@ -8,29 +8,63 @@ schema: orthemology-experiment-status-v1
 readiness_vocabulary: [DRAFT, SPEC_COMPLETE, DETERMINISTICALLY_VALIDATED, READY_FOR_HUMAN_MATCHING_REVIEW, READY_TO_RUN, RUN_IN_PROGRESS, RUN_COMPLETE_UNADJUDICATED, ADJUDICATED]
 registration_vocabulary: [NOT_REGISTERED, PREREGISTRATION_READY, LOCALLY_PROTOCOL_FROZEN, EXTERNALLY_PREREGISTERED]
 packets:
-# --- Current benchmark packets (R7, Decision 0020/0022) ---
+# --- Current benchmark packets (Dual-Review Corrective Convergence: CRIT-04/CRIT-05/HIGH-11) ---
+- packet_id: FCSP-3
+  path: experiments/false-closure-selective-prediction-v3/
+  purpose: false-closure / selective-prediction benchmark v3 (manuscript 13.1) — repaired analyzer (falsy-zero, tie-averaged AURC, abstention-gaming guard, Phipson-Smyth p-values); supersedes defective frozen FCSP-2
+  supersedes: FCSP-2
+  readiness_state: DETERMINISTICALLY_VALIDATED
+  registration_state: PREREGISTRATION_READY
+  freeze_hash: 4a8729198d5654c68bc66f434447baec96678fe4ac3802ef3cb5cd6a6e6f6a1e
+  methods_gate: passed (scripts/validate_experiment_methods.py; adversarial CRIT-04/CRIT-05 unit tests)
+  required_remaining_gates: [item-bank de-cloning and active six-framework composite baseline (HIGH-11), owner execution authorization and spend, external preregistration (owner/external act)]
+  run_exists: false
+  licensed: nothing — no result, no adoption, no empirical claim
+- packet_id: ER-3
+  path: experiments/episode-reification-v3/
+  purpose: episode-reification incremental-value test v3 (manuscript 13.2) — repaired analyzer (falsy-zero, None FP on non-legit cases, strict bool E5 + remedy_category, wired deviation gate, Phipson-Smyth p-values); supersedes defective frozen ER-2
+  supersedes: ER-2
+  readiness_state: DETERMINISTICALLY_VALIDATED
+  registration_state: PREREGISTRATION_READY
+  freeze_hash: cb7dfa6027a0baef34f19df1a97b6704038e2ece5158c177847b50b02a3cdfa6
+  methods_gate: passed (scripts/validate_experiment_methods.py; adversarial CRIT-04/CRIT-05 unit tests)
+  required_remaining_gates: [V1-V6/metaorthemma fixture enrichment and A5 sample-size expansion beyond n=4 (HIGH-11), owner execution authorization and spend, external preregistration (owner/external act)]
+  run_exists: false
+  licensed: nothing — no result, no adoption, no empirical claim
+# --- Historical R7 packet versions (Dual-Review CRIT-04/CRIT-05/HIGH-11: revoked READY_TO_RUN, preserved byte-frozen) ---
 - packet_id: FCSP-2
   path: experiments/false-closure-selective-prediction-v2/
-  purpose: false-closure / selective-prediction benchmark v2 (manuscript 13.1) — machinery incremental value against a matched baseline; supersedes FCSP-1
+  purpose: false-closure / selective-prediction benchmark v2 (R7) — HISTORICAL; READY_TO_RUN revoked due to CRIT-04 falsy-zero bug, CRIT-05 abstention-gaming & tie-order AURC swing, and HIGH-11 template cloning; superseded by FCSP-3
+  historical: true
   supersedes: FCSP-1
-  readiness_state: READY_TO_RUN
+  superseded_by: FCSP-3
+  correction_note: >-
+    Dual-review adversarial audit reproduced CRIT-04 ((p or 1) falsy-zero bug breaking both win and harm),
+    CRIT-05 (abstention-gaming exploit and 0.50 AURC tie-order swing), and HIGH-11 (cloned templates / weak baseline).
+    READY_TO_RUN revoked to DETERMINISTICALLY_VALIDATED; directory and freeze hash preserved byte-for-byte.
+  readiness_state: DETERMINISTICALLY_VALIDATED
   registration_state: PREREGISTRATION_READY
   freeze_hash: 18b6a302dc673ba869e9e63c509129d1b80e5edc5e20f6a9d7edb6e2533601cc
-  methods_gate: passed (Decision 0022; scripts/validate_experiment_methods.py)
-  required_remaining_gates: [owner execution authorization and spend, external preregistration (owner/external act)]
+  required_remaining_gates: [superseded — do not run; see FCSP-3]
   run_exists: false
-  licensed: nothing — no result, no adoption, no empirical claim
+  licensed: nothing
 - packet_id: ER-2
   path: experiments/episode-reification-v2/
-  purpose: episode-reification incremental-value test v2 (manuscript 13.2) — explicit episode/verdict record vs matched ordinary audit record; supersedes ER-1
+  purpose: episode-reification incremental-value test v2 (R7) — HISTORICAL; READY_TO_RUN revoked due to CRIT-04 falsy-zero bug, CRIT-05 5x FP dilution / E5 bool(None) & wrong field / unwired deviation gate, and HIGH-11 n_A5=4 power floor; superseded by ER-3
+  historical: true
   supersedes: ER-1
-  readiness_state: READY_TO_RUN
+  superseded_by: ER-3
+  correction_note: >-
+    Dual-review adversarial audit reproduced CRIT-04 ((p or 1) falsy-zero bug), CRIT-05 (5x FP dilution,
+    E5 bool(None)==False silent pass and defect_category vs remedy_category mismatch, unwired deviation gate),
+    and HIGH-11 (missing V1-V6/metaorthemma structures and n_A5=4 minimum permutation p=0.125).
+    READY_TO_RUN revoked to DETERMINISTICALLY_VALIDATED; directory and freeze hash preserved byte-for-byte.
+  readiness_state: DETERMINISTICALLY_VALIDATED
   registration_state: PREREGISTRATION_READY
   freeze_hash: 7c1336eea26c4696b70fc1978e3c5e90c5cf5ff2b3eea9b60ccf635022ab9726
-  methods_gate: passed (Decision 0022; scripts/validate_experiment_methods.py)
-  required_remaining_gates: [owner execution authorization and spend, external preregistration (owner/external act)]
+  required_remaining_gates: [superseded — do not run; see ER-3]
   run_exists: false
-  licensed: nothing — no result, no adoption, no empirical claim
+  licensed: nothing
 # --- Historical R6 packet versions (Decision 0020: methods-unready, preserved byte-frozen) ---
 - packet_id: FCSP-1
   path: experiments/false-closure-selective-prediction/

@@ -1,9 +1,12 @@
+# Archival provenance: docs/project-closure/ar8r-v11/programs/* paths resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6; milestone_architecture.owner resolves to live successor docs/registries/meniscus-milestones.yaml (live consolidated scholarly chapters live in studies/restoration/).
 schema: restoration-programme-three-track-a-to-n-architecture-v11
 authority: CURRENT_PUBLIC_OWNER
-earlier_map_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+earlier_map_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
 source_era_rule: Earlier recovered maps are evidence only; this overlay controls current status.
 milestone_architecture:
-  owner: Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
+  owner: docs/registries/meniscus-milestones.yaml
+  historical_owner_at_a7ff0e33: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
+  archival_commit: a7ff0e33d1a299db640041c46b1af81ca70851f6
   related_milestones: [M1, M4, M5, M8, M10, M11, M12, M13]
   related_meniscus_candidates: [MEN-1, MEN-2, MEN-3, MEN-7, MEN-8]
   effect: POINTER_ONLY_NO_CANDIDATE_OR_TRACK_PROMOTION
@@ -14,7 +17,7 @@ candidate_defaults: &candidate_defaults
   what_it_does_not_establish: A complete Necessary-Being chain, an M/T substitution by Track N, divine personality, Wisdom, or natural-theology Speech.
   forbidden_promotions: [EXACT_HISTORICAL_RECOVERY, OWNER_ADOPTION, INTEGRATED_CHAMPION, MENISCUS_REACHED, NATURAL_CLOSURE]
 dependency_policy:
-  exact_evidence_owner: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+  exact_evidence_owner: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
   strict_candidate_graph: ACYCLIC
   strictness_classes: [STRICT_DEPENDENCY, NON_STRICT_ARCHITECTURE_CROSSWALK, NOT_APPLICABLE]
   current_effect: Dependency evidence is recorded without adopting a candidate, proof edge, champion, meniscus, or closure claim.
@@ -24,7 +27,7 @@ candidates:
     title: Modal-bootstrapping quadrilemma
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: track-t-authority-and-bridge-status.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/track-t-authority-and-bridge-status.md
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_ADOPTION_NOT_ESTABLISHED
     proof_status: HISTORICAL_HUMAN_PROOF_AND_EXECUTABLE_SCOPE_CHECK__CURRENT_INDEPENDENT_REVIEW_OPEN
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -37,12 +40,12 @@ candidates:
         relation: Explicit absence of another-candidate dependency.
         edge_type: EXPLICIT_NONE
         strictness: NOT_APPLICABLE
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: NO_CANDIDATE_DEPENDENCY_RECORDED
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -58,7 +61,7 @@ candidates:
     title: Brute-order completeness and parity control
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: track-t-authority-and-bridge-status.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/track-t-authority-and-bridge-status.md
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_RIVAL_CONTROL_ONLY
     proof_status: HISTORICAL_ARGUMENT_AND_COUNTERMODEL_CLASSIFICATION__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -71,12 +74,12 @@ candidates:
         relation: Scoped underived-order starting point.
         edge_type: REQUIRES_SCOPED_STARTING_POINT
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -92,7 +95,7 @@ candidates:
     title: Powers and dispositional-essentialist completion test
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: Restoration-Programme-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml
+    current_public_owner: docs/project-closure/ar8r-v11/programs/AR8R-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_RIVAL_SURVIVES
     proof_status: HISTORICAL_FINITE_COUNTERMODELS_AND_ARGUMENT__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -105,7 +108,7 @@ candidates:
         relation: Total-explanandum framing.
         edge_type: REQUIRES_TOTAL_EXPLANANDUM_FRAMING
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
@@ -114,12 +117,12 @@ candidates:
         relation: Total-explanandum framing.
         edge_type: REQUIRES_TOTAL_EXPLANANDUM_FRAMING
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -135,7 +138,7 @@ candidates:
     title: Modal structure / concrete actuality two-factor no-go
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: track-t-authority-and-bridge-status.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/track-t-authority-and-bridge-status.md
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_SCOPE_NOT_PROMOTED
     proof_status: HISTORICAL_CONDITIONAL_MODEL_EXTENSION_ARGUMENT__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -148,12 +151,12 @@ candidates:
         relation: Explanatory-completeness framing.
         edge_type: REQUIRES_EXPLANATORY_COMPLETENESS_FRAMING
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -169,7 +172,7 @@ candidates:
     title: Recursive objective corrigibility partition
     track: T/N
     source_class: RECOVERED_CONTEXT
-    current_public_owner: proper-function-and-candidate-e.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
     truth_status: HISTORICAL_REPAIRED_COMPONENT__CURRENT_DEFERRED_INSUFFICIENT_AUDIT
     proof_status: DEFERRED_INSUFFICIENT_AUDIT
     source_status: EXACT_DEFERRED_SOURCE_PRESENT__CURRENT_AUDIT_INSUFFICIENT
@@ -183,12 +186,12 @@ candidates:
         relation: Horn discipline.
         edge_type: REQUIRES_HORN_DISCIPLINE
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: DEFERRED_CANDIDATE_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__CURRENT_AUDIT_INSUFFICIENT
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: CORRECT_REPAIRED_COMPONENT
@@ -204,7 +207,7 @@ candidates:
     title: Anchor-relative identifiability
     track: M/T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: tensor-and-bitter-lesson.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
     truth_status: HISTORICAL_PROVED_RESULT__CURRENT_CANDIDATE_ADOPTION_NOT_INFERRED
     proof_status: HISTORICAL_STANDARD_GROUP_ACTION_PROOF__CURRENT_EXTERNAL_REVIEW_OPTIONAL
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -217,12 +220,12 @@ candidates:
         relation: Explicit absence of another-candidate dependency.
         edge_type: EXPLICIT_NONE
         strictness: NOT_APPLICABLE
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: NO_CANDIDATE_DEPENDENCY_RECORDED
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: PROVED
@@ -238,7 +241,7 @@ candidates:
     title: Derivational-unification parity filter
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: candidate-g-derivational-unification.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
     truth_status: HISTORICAL_SCOPED_RESULT__CURRENT_DEFERRED_INSUFFICIENT_AUDIT
     proof_status: DEFERRED_INSUFFICIENT_AUDIT
     source_status: EXACT_DEFERRED_SOURCE_PRESENT__CURRENT_AUDIT_INSUFFICIENT
@@ -252,12 +255,12 @@ candidates:
         relation: Rival and explanatory stopping-point control.
         edge_type: REQUIRES_RIVAL_CONTROL
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: DEFERRED_CANDIDATE_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__CURRENT_AUDIT_INSUFFICIENT
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -273,7 +276,7 @@ candidates:
     title: Anchor origin plus symmetry interaction
     track: M/T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: tensor-and-bitter-lesson.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
     truth_status: HISTORICAL_PROVED_RESULT__CURRENT_CANDIDATE_ADOPTION_NOT_INFERRED
     proof_status: HISTORICAL_STABILIZER_MONOTONICITY__CURRENT_REDUCED_SCOPE
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -286,7 +289,7 @@ candidates:
         relation: Origin-side horn and asymmetry discipline.
         edge_type: REQUIRES_ORIGIN_CONTROL
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
@@ -295,12 +298,12 @@ candidates:
         relation: Anchor-relative identifiability spine.
         edge_type: REQUIRES_IDENTIFIABILITY_SPINE
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: PROVED
@@ -316,7 +319,7 @@ candidates:
     title: Truth-linked correction requires separating access
     track: M
     source_class: RECOVERED_CONTEXT
-    current_public_owner: prh-higher-order-and-causal-restoration.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/prh-higher-order-and-causal-restoration.md
     truth_status: HISTORICAL_PROVED_RESULT__CURRENT_CANDIDATE_ADOPTION_NOT_INFERRED
     proof_status: HISTORICAL_OBSERVATIONAL_INVARIANCE__CURRENT_MATHEMATICAL_SYNTHESIS_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -329,12 +332,12 @@ candidates:
         relation: Explicit absence of another-candidate dependency.
         edge_type: EXPLICIT_NONE
         strictness: NOT_APPLICABLE
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: NO_CANDIDATE_DEPENDENCY_RECORDED
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: PROVED
@@ -350,7 +353,7 @@ candidates:
     title: Authority / implementation dual burden
     track: T/N
     source_class: RECOVERED_CONTEXT
-    current_public_owner: agentic-communication.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/agentic-communication.md
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_SCOPE_NOT_PROMOTED
     proof_status: HISTORICAL_TWO_AXIS_COUNTERMODELS__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -363,7 +366,7 @@ candidates:
         relation: Objective-corrigibility partition precursor.
         edge_type: REQUIRES_CORRIGIBILITY_PARTITION
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_DEPENDENCY_RECORDED__NOT_ADOPTED_AS_CURRENT_PROOF_EDGE
@@ -372,12 +375,12 @@ candidates:
         relation: Mutual architecture relation among authority, responsiveness, and execution roles.
         edge_type: ROLE_DECOMPOSITION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -393,7 +396,7 @@ candidates:
     title: Effective-codification boundary
     track: M
     source_class: RECOVERED_CONTEXT
-    current_public_owner: language-translation-and-version-custody.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/language-translation-and-version-custody.md
     truth_status: HISTORICAL_ESTABLISHED_LOGICAL_BOUNDARY__CURRENT_CANDIDATE_ADOPTION_NOT_INFERRED
     proof_status: HISTORICAL_STANDARD_INCOMPLETENESS_OR_UNDECIDABILITY_APPLICATION__CURRENT_REDUCED_SCOPE
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -406,12 +409,12 @@ candidates:
         relation: Explicit absence of another-candidate dependency.
         edge_type: EXPLICIT_NONE
         strictness: NOT_APPLICABLE
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: NO_CANDIDATE_DEPENDENCY_RECORDED
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: REDUCED_TO_ESTABLISHED_LOGICAL_BOUNDARY
@@ -427,7 +430,7 @@ candidates:
     title: Reason-responsive actualization
     track: T
     source_class: RECOVERED_CONTEXT
-    current_public_owner: Restoration-Programme_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/AR8R_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.md
     truth_status: SCOPED_HISTORICAL_RESULT_RECORDED__CURRENT_SCOPE_NOT_PROMOTED
     proof_status: HISTORICAL_COUNTERFACTUAL_FUNCTIONAL_CRITERION__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -440,7 +443,7 @@ candidates:
         relation: Mutual architecture relation between authority and reason-responsive actualization.
         edge_type: AUTHORITY_ACTUALIZATION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -449,12 +452,12 @@ candidates:
         relation: Mutual architecture relation between responsiveness and modular role decomposition.
         edge_type: RESPONSIVENESS_DECOMPOSITION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: SCOPED_POSITIVE_RESULT
@@ -470,7 +473,7 @@ candidates:
     title: Knowledge / ranking / responsiveness / execution decomposition
     track: T/N
     source_class: RECOVERED_CONTEXT
-    current_public_owner: candidate-n-r5-track-t-and-source-ascent.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
     truth_status: HISTORICAL_CONDITIONAL_RESULT_RECORDED__CURRENT_SCOPE_NOT_PROMOTED
     proof_status: HISTORICAL_FINITE_ALL_BUT_ONE_WITNESSES_AND_COLD_AUDIT__CURRENT_SCOPE_ONLY
     source_status: HISTORICAL_NOT_PRIMARY_SOURCE_DEPENDENT__CURRENT_PROVENANCE_EXPLICIT
@@ -483,7 +486,7 @@ candidates:
         relation: Mutual architecture relation between authority and modular role decomposition.
         edge_type: AUTHORITY_DECOMPOSITION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -492,12 +495,12 @@ candidates:
         relation: Mutual architecture relation between reason responsiveness and modular role decomposition.
         edge_type: RESPONSIVENESS_DECOMPOSITION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: EVIDENCE_ONLY_NO_AUTOMATIC_CURRENT_ADOPTION
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: PROVED_CONDITIONALLY
@@ -513,7 +516,7 @@ candidates:
     title: Taymiyyan evaluation / disclosure / command / lordship / actualization / Speech architecture
     track: N
     source_class: LATER_PROGRAM
-    current_public_owner: candidate-n-authority-status.md
+    current_public_owner: docs/project-closure/ar8r-v11/programs/candidate-n-authority-status.md
     truth_status: SCHOOL_INTERNAL_REOPENED_NOT_NEUTRAL_PROOF
     proof_status: STRONGER_SIGNIFICANCE_NOT_ESTABLISHED
     source_status: EXTERNAL_SOURCE_SPECIALIST_CONFIRMATION_REQUIRED
@@ -527,7 +530,7 @@ candidates:
         relation: Selected objective-corrigibility distinction.
         edge_type: SELECTED_DISTINCTION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: SCHOOL_INTERNAL_CROSSWALK_NO_NEUTRAL_ENTAILMENT
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -536,7 +539,7 @@ candidates:
         relation: Selected authority and implementation distinction.
         edge_type: SELECTED_DISTINCTION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: SCHOOL_INTERNAL_CROSSWALK_NO_NEUTRAL_ENTAILMENT
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -545,7 +548,7 @@ candidates:
         relation: Selected reason-responsive actualization distinction.
         edge_type: SELECTED_DISTINCTION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: SCHOOL_INTERNAL_CROSSWALK_NO_NEUTRAL_ENTAILMENT
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -554,7 +557,7 @@ candidates:
         relation: Selected knowledge, ranking, responsiveness, and execution distinction.
         edge_type: SELECTED_DISTINCTION_CROSSWALK
         strictness: NON_STRICT_ARCHITECTURE_CROSSWALK
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: SCHOOL_INTERNAL_CROSSWALK_NO_NEUTRAL_ENTAILMENT
         current_status: HISTORICAL_RELATION_RECORDED__CURRENT_CROSSWALK_ONLY
@@ -563,12 +566,12 @@ candidates:
         relation: Primary texts and school premises required for source-controlled Track N claims.
         edge_type: SOURCE_AUTHORITY_REQUIREMENT
         strictness: STRICT_DEPENDENCY
-        source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+        source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
         source_class: EXACT_RECOVERED_PREDECESSOR_MAP
         adoption_boundary: REQUIREMENT_RECORDED_NO_CLAIM_OF_SATISFACTION
         current_status: EXTERNAL_SOURCE_SPECIALIST_CONFIRMATION_REQUIRED
     historical_evidence:
-      source_locator: deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
+      source_locator: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/exact/integration/A_TO_N_COMPREHENSIVE_INTEGRATION_MAP.yaml
       source_class: EXACT_RECOVERED_PREDECESSOR_MAP
       authority: AR7_REOPENED_FOR_INDEPENDENT_MENISCUS_AUDIT
       truth_status: PROVISIONAL_INTERNAL_ARCHITECTURE

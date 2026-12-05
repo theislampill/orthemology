@@ -3,16 +3,16 @@
 This additive registry continues the same v5 programme through the **final sixth
 return**, after preserving the first five tranches and sixth checkpoint 3 in
 their own integration commit. PR28 remains the historical consolidation base.
-The [source and review index](../provenance/v5-research-continuations/README.md)
+The [source and review index](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/README.md)
 links actual arguments, formal sources and scoped reviews. Seventh is an agenda,
 not completed research.
 
 The 42 original families and 26 sixth-final groups are navigation, not an
 authoritative theorem catalogue. The
-[registry](../../experiments/orthemology-v5-continuations/registry.json) records
+[registry](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/registry.json) records
 source/review identities, claim limits, mathematical form, implementation reach
 and isolated suites. The
-[successor overlay](../provenance/v5-research-continuations/SIXTH_FINAL_OVERLAY.json)
+[successor overlay](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/SIXTH_FINAL_OVERLAY.json)
 binds the completed predecessor commit/tree and preserves every prior statement
 and evidence status. Its current selectors apply only to their stated scopes.
 
@@ -25,7 +25,7 @@ There is no combined import root. Original notices and statements remain in the
 source bytes, including historically accurate comments about earlier uncompiled
 states. Current results live in the overlay rather than rewriting those comments.
 
-[SOURCE_MAP](../provenance/v5-research-continuations/SOURCE_MAP.json) distinguishes
+[SOURCE_MAP](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/SOURCE_MAP.json) distinguishes
 exact projections, reviewed prose derivations and items retained only in private
 custody. Archive member selectors are not checkout paths or download promises.
 Prose derivations add an inherited-evidence notice, reduce original navigation to
@@ -33,7 +33,7 @@ text and remove private local locators; their original and derived hashes and
 diff digests are recorded. No raw archives, primary-text collection, attached
 polyphony PDF, compiled objects, private captures or execution logs are included.
 
-[RESULT_STATUS](../provenance/v5-research-continuations/RESULT_STATUS.json) keeps
+[RESULT_STATUS](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/RESULT_STATUS.json) keeps
 source custody, inherited review, fresh checking, repository-candidate disposition
 and external warrants separate. A source-integrity pass proves consistency of
 the declared records. A kernel-component receipt concerns its exact source closure
@@ -41,7 +41,7 @@ and declaration readbacks. Neither establishes empirical validation, normative
 warrant, external human peer review, novelty or merged adoption. Ordinary proofs
 and conditional arguments cannot receive whole-family kernel status.
 
-[EVIDENCE_BINDINGS](../provenance/v5-research-continuations/EVIDENCE_BINDINGS.json)
+[EVIDENCE_BINDINGS](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/EVIDENCE_BINDINGS.json)
 binds each scoped statement to its exact source and retained review identities,
 and each credited suite to the declaration targets owned by those sources.
 Cross-archive sources remain valid when their exact bytes match. These are
@@ -113,7 +113,7 @@ establish raw-output parity, defect preservation or physical-time bounds.
 
 Rational-reference candidate 3, integer-budget candidate v3 and nonconvexity
 candidate v2 retain their exact identities and predecessor failures in the
-[supersession ledger](../provenance/v5-research-continuations/SUPERSESSION.json).
+[supersession ledger](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/SUPERSESSION.json).
 An uncapped mathematical rule is separate from guarded adapters. An exact budget
 certificate is conditional on semantic inputs, not a certificate of winningness
 or physical model truth. Infinite expected errors do not imply almost-sure
@@ -185,7 +185,7 @@ Completeness, apoautosis and polyphony connections remain proposals. A renamed
 winning-region predicate is not a new Gödel-level result; a structured research
 continuation is not an empirical demonstration of autonomous apoautosis.
 
-The [obligation crosswalk](../provenance/v5-research-continuations/OBLIGATION_CROSSWALK.json)
+The [obligation crosswalk](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/OBLIGATION_CROSSWALK.json)
 preserves U01–U14, CV-R/CV-C/CV-O and the exact qualified criticism IDs. In
 particular, a different finite fixed-point theorem does not close U08's general
 Kakutani obligations. T354, Candidate E/G, PMR007, Ten Advances and Connes-specific
@@ -194,7 +194,7 @@ terminology/verdict ownership, multi-actor and application branches remain intac
 
 ## Reproduction and subsequent checkpoints
 
-See the [replay interface](../../experiments/orthemology-v5-continuations/README.md).
+See the [replay interface](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-continuations/README.md).
 It requires Python 3.11.9, the repository dependency lock, official Linux Lean
 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`, with each suite's
 package revisions. Custom objects are compiled into an absent external directory;

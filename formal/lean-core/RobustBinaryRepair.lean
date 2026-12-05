@@ -23,7 +23,7 @@ lemma excessOne_expand (a e q : ℝ) :
 theorem robustGood_iff_endpoints (l u e eta q : ℝ)
     (hlu : l ≤ u) (he0 : 0 ≤ e) (he1 : e ≤ 1) :
     RobustGood l u e eta q ↔
-      0 ≤ q ∧ q ≤ 1 ∧ excessZero u e q ≤ eta ∧ excessOne l e q ≤ eta := by
+      0 ≤ q ∧ q ≤ 1 ∧ excessZero l e q ≤ eta ∧ excessOne u e q ≤ eta := by
   constructor
   · rintro ⟨hq0,hq1,h⟩
     exact ⟨hq0,hq1,(h l le_rfl hlu).1,(h u hlu le_rfl).2⟩

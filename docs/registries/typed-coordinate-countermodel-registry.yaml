@@ -1,3 +1,4 @@
+# Archival provenance: docs/project-closure/ar8r-v11/programs/* paths resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6. Live consolidated successor: studies/restoration/README.md. Custody-unavailable expanded owners (Restoration-Programme_TAC_TACHIKOMA_SAC_CONTINUITY_V1.{md,yaml} / AR8R_TAC_TACHIKOMA_SAC_CONTINUITY_V1.{md,yaml}) are PRESERVED_RECOVERY_SOURCE_NOT_REPUBLISHED_HERE and are not present in the public repository or at a7ff0e33d1a299db640041c46b1af81ca70851f6.
 schema: restoration-programme-tac-sac-typed-coordinate-and-countermodel-registry-v11
 source_class: NEW_V11
 registry_status: BOUNDED_ANALYTIC_COMPARATOR
@@ -22,12 +23,15 @@ historical_firewall:
   registry_rule: Finite witnesses show only that the stated implication is not forced by the declared NEW_V11 coordinates.
   metaphysical_adequacy: NOT_CLAIMED
 source_status:
-  public_program_owner: tac-sac-identity-and-independence.md
-  compatibility_index: full-program-reentry-v2-source/Restoration-Programme_TAC_TACHIKOMA_STATUS_V1.md
+  public_program_owner: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
+  compatibility_index: docs/project-closure/ar8r-v11/programs/full-program-reentry-v2-source/AR8R_TAC_TACHIKOMA_STATUS_V1.md
   expanded_owner_names:
     - Restoration-Programme_TAC_TACHIKOMA_SAC_CONTINUITY_V1.md
     - Restoration-Programme_TAC_TACHIKOMA_SAC_CONTINUITY_V1.yaml
   expanded_owner_custody: PRESERVED_RECOVERY_SOURCE_NOT_REPUBLISHED_HERE
+  expanded_owner_disposition: CUSTODY_UNAVAILABLE_IN_PUBLIC_REPO_AND_A7FF0E33
+  archival_commit: a7ff0e33d1a299db640041c46b1af81ca70851f6
+  live_consolidated_successor: studies/restoration/README.md
 coordinate_contract:
   closed_world: true
   reference_rule: Every coordinate reference in this file must resolve to one coordinate_registry id.
@@ -446,7 +450,7 @@ countermodels:
     coordinates_varied: {numerical_identity: 'a and b occupy different identity classes'}
     failed_implication: same registered type -> numerical identity
     failure_reason: Distinct identity classes carry the same registered-type label.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM02
     compared_coordinates: [state_profile, numerical_identity, copy_relation]
     objects_or_carriers: {objects: [source, copy], carriers: {source: c_1, copy: c_2}}
@@ -455,7 +459,7 @@ countermodels:
     coordinates_varied: {numerical_identity: source and copy are distinct}
     failed_implication: copied state -> numerical identity
     failure_reason: The copy relation preserves the selected state vector without merging entity identity classes.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM03
     compared_coordinates: [function_profile, numerical_identity]
     objects_or_carriers: {objects: [f_agent, g_agent], carriers: {f_agent: c_f, g_agent: c_g}}
@@ -464,7 +468,7 @@ countermodels:
     coordinates_varied: {numerical_identity: f_agent and g_agent are distinct}
     failed_implication: same finite function -> numerical identity
     failure_reason: Extensionally equal finite functions are realized by two declared entities.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM04
     compared_coordinates: [output_value, episode_occurrence]
     objects_or_carriers: {objects: [e_1, e_2], carriers: {e_1: c, e_2: c}}
@@ -473,7 +477,7 @@ countermodels:
     coordinates_varied: {episode_occurrence: episode_1 differs from episode_2}
     failed_implication: same output -> same episode occurrence
     failure_reason: Separate event tokens emit the same output symbol.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM05
     compared_coordinates: [carrier, episode_occurrence]
     objects_or_carriers: {objects: [e_1, e_2], carriers: {e_1: carrier_c, e_2: carrier_c}}
@@ -482,7 +486,7 @@ countermodels:
     coordinates_varied: {episode_occurrence: morning_run differs from evening_run}
     failed_implication: same carrier -> same episode occurrence
     failure_reason: One bearer hosts two temporally distinct event tokens.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM06
     compared_coordinates: [episode_occurrence, carrier]
     objects_or_carriers: {objects: [distributed_episode], carriers: [c_1, c_2]}
@@ -491,7 +495,7 @@ countermodels:
     coordinates_varied: {carrier: 'carrier set is [c_1, c_2] rather than one carrier'}
     failed_implication: one episode occurrence -> one carrier
     failure_reason: The declared realization relation permits one event token to have two carriers.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM07
     compared_coordinates: [carrier, state_profile]
     objects_or_carriers: {objects: [c_at_t0, c_at_t1], carriers: {c_at_t0: c, c_at_t1: c}}
@@ -500,7 +504,7 @@ countermodels:
     coordinates_varied: {state_profile: idle at t0 and active at t1}
     failed_implication: same carrier -> same state
     failure_reason: Carrier equality across times does not freeze its state coordinate.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM08
     compared_coordinates: [lineage_root, numerical_identity]
     objects_or_carriers: {objects: [child_1, child_2, root], carriers: {child_1: c_1, child_2: c_2, root: c_r}}
@@ -509,7 +513,7 @@ countermodels:
     coordinates_varied: {numerical_identity: child_1 differs from child_2}
     failed_implication: shared lineage root -> numerical identity
     failure_reason: Siblings in a finite lineage tree share a root while remaining distinct nodes.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM09
     compared_coordinates: [coherent_lineage_transport, numerical_identity]
     objects_or_carriers: {objects: [a_w0, a_w1], carriers: {a_w0: c_0, a_w1: c_1}}
@@ -518,7 +522,7 @@ countermodels:
     coordinates_varied: {numerical_identity: a_w0 and a_w1 are different identity-class members}
     failed_implication: coherent lineage transport -> numerical identity
     failure_reason: A coherent counterpart section relates distinct fibre elements without an identity bridge.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM10
     compared_coordinates: [copy_relation, provenance_root]
     objects_or_carriers: {objects: [source, copy_1, copy_2], carriers: {source: c_s, copy_1: c_1, copy_2: c_2}}
@@ -527,7 +531,7 @@ countermodels:
     coordinates_varied: {provenance_root: no root other than root_r exists}
     failed_implication: pure copying -> new provenance root
     failure_reason: Adding copies increases nodes but leaves the acquisition-root map constant.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM11
     compared_coordinates: [copy_count, evidential_independence, provenance_root]
     objects_or_carriers: {objects: [report_1, report_2, report_3], carriers: {report_1: c_1, report_2: c_2, report_3: c_3}}
@@ -536,7 +540,7 @@ countermodels:
     coordinates_varied: {evidential_independence: dependent despite three carriers}
     failed_implication: more copies or carriers -> evidential independence
     failure_reason: All three reports descend from one declared acquisition root.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM12
     compared_coordinates: [path_label, evidential_independence, provenance_root]
     objects_or_carriers: {objects: [report_a, report_b], carriers: {report_a: c_a, report_b: c_b}}
@@ -545,7 +549,7 @@ countermodels:
     coordinates_varied: {evidential_independence: dependent because roots coincide}
     failed_implication: different labels or paths -> evidential independence
     failure_reason: Display-path inequality does not alter the shared provenance root.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM13
     compared_coordinates: [visible_profile, lineage_root, evidential_independence]
     objects_or_carriers: {objects: [x_1, x_2, y_1, y_2], carriers: {x_1: c_1, x_2: c_2, y_1: c_3, y_2: c_4}}
@@ -554,7 +558,7 @@ countermodels:
     coordinates_varied: {lineage_root: x pair shares a root while y pair does not, evidential_independence: x pair dependent and y pair independent}
     failed_implication: same visible profile -> same lineage or independence status
     failure_reason: Two pairs share the same visible profile while differing in root structure and independence.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM14
     compared_coordinates: [independent_convergence, numerical_identity]
     objects_or_carriers: {objects: [producer_a, producer_b], carriers: {producer_a: c_a, producer_b: c_b}}
@@ -563,7 +567,7 @@ countermodels:
     coordinates_varied: {numerical_identity: producer_a differs from producer_b}
     failed_implication: independent convergence -> numerical identity
     failure_reason: Independently rooted producers can converge on one output while remaining distinct.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM15
     compared_coordinates: [receipt, proposition_truth, warrant, applicability, adoption]
     objects_or_carriers: {objects: [message_m, proposition_p, recipient_a], carriers: {message_m: channel_c, recipient_a: actor_a}}
@@ -572,7 +576,7 @@ countermodels:
     coordinates_varied: {proposition_truth: false, warrant: unwarranted, applicability: inapplicable, adoption: not_adopted}
     failed_implication: receipt -> truth, warrant, applicability, or adoption
     failure_reason: Delivery is present while every stronger claim-status coordinate is false.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM16
     compared_coordinates: [agreement, understanding, authorization]
     objects_or_carriers: {objects: [actor_a, plan_p], carriers: {actor_a: account_a}}
@@ -581,7 +585,7 @@ countermodels:
     coordinates_varied: {authorization: actor_a lacks permission to execute plan_p}
     failed_implication: agreement and understanding -> authorization
     failure_reason: Assent and comprehension are both true while the permission relation is empty.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM17
     compared_coordinates: [authorization, proposition_truth, warrant]
     objects_or_carriers: {objects: [actor_a, claim_p, publish_action], carriers: {actor_a: account_a}}
@@ -590,7 +594,7 @@ countermodels:
     coordinates_varied: {proposition_truth: false, warrant: unwarranted}
     failed_implication: authorization -> truth or warrant
     failure_reason: Permission to perform an action does not constrain the claim valuation or evidence relation.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM18
     compared_coordinates: [adoption, execution, writeback]
     objects_or_carriers: {objects: [owner_o, proposal_q, action_e], carriers: {owner_o: account_o}}
@@ -599,7 +603,7 @@ countermodels:
     coordinates_varied: {execution: no action event exists, writeback: durable state is unchanged}
     failed_implication: adoption -> execution or writeback
     failure_reason: The adoption relation can hold before any execution event or durable mutation.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM19
     compared_coordinates: [receipt, private_acknowledgment, common_knowledge]
     objects_or_carriers: {objects: [sender_a, recipient_b, observer_c, message_m], carriers: {sender_a: c_a, recipient_b: c_b, observer_c: c_c}}
@@ -608,7 +612,7 @@ countermodels:
     coordinates_varied: {common_knowledge: group accessibility reaches s1 where delivery is false}
     failed_implication: private receipt and acknowledgment -> common knowledge
     failure_reason: Observer uncertainty leaves a group-reachable state in which delivery did not occur.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM20
     compared_coordinates: [shared_vocabulary, shared_schema, full_local_grammar, occurrence_meaning, causal_lineage]
     objects_or_carriers: {objects: [system_a, system_b], carriers: {system_a: c_a, system_b: c_b}}
@@ -617,7 +621,7 @@ countermodels:
     coordinates_varied: {full_local_grammar: local rules differ, occurrence_meaning: financial differs from river, causal_lineage: root_a differs from root_b}
     failed_implication: shared vocabulary and schema -> shared local grammar, meaning, or cause
     failure_reason: Common token and field inventories coexist with different local rules, meanings, and roots.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM21
     compared_coordinates: [grammar_kernel, carrier, full_local_grammar, referent, mentality, agency]
     objects_or_carriers: {objects: [transducer_t, agent_a], carriers: {transducer_t: silicon_c, agent_a: biological_c}}
@@ -626,7 +630,7 @@ countermodels:
     coordinates_varied: {carrier: silicon_c differs from biological_c, full_local_grammar: rule sets differ, referent: none differs from object_r, mentality: nonmental differs from mental, agency: nonagent differs from agent}
     failed_implication: shared grammar kernel -> same carrier, full grammar, reference, mentality, or agency
     failure_reason: Kernel projection equality leaves every listed stronger coordinate free to vary.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM22
     compared_coordinates: [translation_query_preservation, full_semantic_preservation, full_grammatical_preservation]
     objects_or_carriers: {objects: [s_1, s_2, target_t], carriers: {s_1: source_language, s_2: source_language, target_t: target_language}}
@@ -635,7 +639,7 @@ countermodels:
     coordinates_varied: {full_semantic_preservation: gender distinction is lost, full_grammatical_preservation: case distinction is lost}
     failed_implication: one-query translation preservation -> total semantic or grammatical preservation
     failure_reason: The map preserves q while collapsing distinct semantic and grammatical features.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM23
     compared_coordinates: [token_type, occurrence_meaning]
     objects_or_carriers: {objects: [bank_c1, bank_c2], carriers: {bank_c1: sentence_1, bank_c2: sentence_2}}
@@ -644,7 +648,7 @@ countermodels:
     coordinates_varied: {occurrence_meaning: financial_institution differs from river_edge}
     failed_implication: token type -> occurrence meaning
     failure_reason: One lexical type occurs in two contexts with different declared meanings.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM24
     compared_coordinates: [source_provenance, translation_truth]
     objects_or_carriers: {objects: [source_s, translation_t], carriers: {source_s: archive_a, translation_t: document_d}}
@@ -653,7 +657,7 @@ countermodels:
     coordinates_varied: {translation_truth: proposition p is false in the bounded valuation}
     failed_implication: source provenance -> translation truth
     failure_reason: Custody of a source chain does not force the semantic accuracy valuation.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM25
     compared_coordinates: [artifact_bytes, visible_profile, version_eligibility]
     objects_or_carriers: {objects: [artifact_v1, artifact_v2], carriers: {artifact_v1: store_a, artifact_v2: store_b}}
@@ -662,7 +666,7 @@ countermodels:
     coordinates_varied: {version_eligibility: eligible for v1 and ineligible for v2}
     failed_implication: equal bytes and profile -> equal version eligibility
     failure_reason: Version-target guards differ even though the artifact bytes and visible profile agree.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM26
     compared_coordinates: [proof_skeleton, theorem_identity, origin_credit, novelty_credit]
     objects_or_carriers: {objects: [theorem_a, theorem_b], carriers: {theorem_a: file_a, theorem_b: file_b}}
@@ -671,7 +675,7 @@ countermodels:
     coordinates_varied: {theorem_identity: T_A differs from T_B, origin_credit: owner_a differs from owner_b, novelty_credit: 0 differs from 1}
     failed_implication: same proof skeleton -> theorem, origin, or novelty identity
     failure_reason: Typed-rule graph isomorphism erases the identifiers and custody fields that distinguish the records.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM27
     compared_coordinates: [distributed_realization, coordinated_realization, common_bearer, composite_attribution]
     objects_or_carriers: {objects: [will_role, power_role, knowledge_role], carriers: [w_carrier, p_carrier, k_carrier]}
@@ -680,7 +684,7 @@ countermodels:
     coordinates_varied: {common_bearer: empty intersection, composite_attribution: unlicensed}
     failed_implication: distributed coordinated realization -> one bearer or licensed composite attribution
     failure_reason: Three singleton role-carrier sets are coordinated but have empty total intersection.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM28
     compared_coordinates: [reliable_success, proper_function, warrant]
     objects_or_carriers: {objects: [device_d, trial_1, trial_2, trial_3], carriers: {device_d: mechanism_m}}
@@ -689,7 +693,7 @@ countermodels:
     coordinates_varied: {proper_function: unassigned because no design or norm owner is declared, warrant: unwarranted}
     failed_implication: reliable success -> proper function or warrant
     failure_reason: Finite success frequency is present while the norm-owner and evidence-license relations are absent.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM29
     compared_coordinates: [articulability, convergence, mentality, speech_capacity, divine_speech]
     objects_or_carriers: {objects: [transducer_a, transducer_b, sentence_s], carriers: {transducer_a: machine_1, transducer_b: machine_2}}
@@ -698,7 +702,7 @@ countermodels:
     coordinates_varied: {mentality: both nonmental, speech_capacity: unassigned, divine_speech: not_divine_speech}
     failed_implication: articulability and convergence -> mentality, speech capacity, or divine Speech
     failure_reason: Two finite string transducers emit the same sentence under a valuation that withholds every stronger predicate.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM30
     compared_coordinates: [speech_capacity, speech_occurrence, name_authorization, revealed_content]
     objects_or_carriers: {objects: [entity_x, time_t, name_n, content_c], carriers: {entity_x: bearer_x}}
@@ -707,7 +711,7 @@ countermodels:
     coordinates_varied: {speech_occurrence: no event at time_t, name_authorization: name_n unauthorized, revealed_content: content_c not identified as revealed}
     failed_implication: speech capacity -> speech occurrence, authorized Name, or revealed content
     failure_reason: Capacity is true while occurrence, naming authority, and content identification are separately false.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM31
     compared_coordinates: [underived_order, necessary_being, mentality, speech_capacity]
     objects_or_carriers: {objects: [u, e], carriers: {u: bearer_u, e: bearer_e}}
@@ -716,7 +720,7 @@ countermodels:
     coordinates_varied: {necessary_being: u is not_necessary, mentality: u is nonmental, speech_capacity: u lacks_capacity}
     failed_implication: finite underived order -> one Necessary Being, mentality, or Speech
     failure_reason: In the bridge-free finite valuation, order-minimality constrains only the dependence relation.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   - id: CM32
     compared_coordinates: [created_linguistic_expression, grammar_kernel, uncreated_grammar, divine_speech]
     objects_or_carriers: {objects: [inscription_1, inscription_2, grammar_k], carriers: {inscription_1: tablet_1, inscription_2: tablet_2}}
@@ -725,7 +729,7 @@ countermodels:
     coordinates_varied: {uncreated_grammar: grammar_k is not_uncreated, divine_speech: both inscriptions are not_divine_speech}
     failed_implication: created linguistic expression with a shared rule -> one uncreated grammar or divine Speech
     failure_reason: Created expression and kernel-rule realization leave the uncreated-grammar and divine-Speech valuations false.
-    exact_public_locator: tac-sac-identity-and-independence.md
+    exact_public_locator: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
 no_credit_boundary:
   historical_theorem_identity: NONE
   historical_term_reconstruction: BLOCKED_INSUFFICIENT_EVIDENCE

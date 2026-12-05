@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-21 · **Authority:** R7B owner authorization (Opus candidate pass) · **Status:** proposed-candidate · **Reopens nothing:** Decisions 0001–0023 stand. This **extends** Decision 0015's static latent-state boundary with an update/learning architecture. It adds no school-neutral core primitive; it is a bounded application-level extension under `applications/latent-state-orthing/`.
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE.
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main).
 
 ## Problem
 
@@ -111,7 +111,7 @@ Reopens nothing; establishes no empirical or metaphysical claim.
 
 ## R7D dated amendment (2026-07-21, Decision 0033 / Phase I; audit B31–B36, probe P7)
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE.
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main).
 
 R7C named the dynamic relations; R7D **defines** them and closes the silent-transport
 probe:

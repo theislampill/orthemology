@@ -2,6 +2,8 @@
 
 Generated from the exact accepted A4T records. Landing grants no kernel, novelty or adoption credit. Original packet evidence references retain their original scope; see SOURCE_MAP and ORIGINAL_PACKET_CUSTODY.
 
+> **Theorem-Family Stratification & Open Formal Bridge (`HIGH-12`):** Entries in this index span two distinct technical tiers that should not be conflated: (1) **substantive technical theorems** (e.g., arithmetical-hierarchy completeness `CV-C`, minimax/complexity/geometric/probabilistic bounds, and type-theoretic metatheory `V4::T01`–`T24`), and (2) **elementary quotient-factorization, monotonicity, or finite-deletion corollaries** (e.g., `H14` Thm. 4.2 / Cor. 4.3 fibre constancy and `T299` profile factorization). In addition, the formal bridge connecting the core `e`/`V1–V6` schema vocabulary (`theory/orthemic-core-formalization.md`) to the post-R-0002 mathematical and Lean 4 library (`studies/mathematics/`, `formal/post-r0002-*`) remains an **explicitly open formal obligation**, not an established mechanical equivalence.
+
 | Origin-scoped ID | Title | Status / scope |
 |---|---|---|
 | V4::T01 | Almost-sure arbitrary intersections iff positive-atom concentration | Formal source is an abstract Full-predicate lemma, not a measure instance. Prove point-countability, measurability and the measure laws. |
@@ -180,4 +182,4 @@ Generated from the exact accepted A4T records. Landing grants no kernel, novelty
 | ARGUMENT::SCUU-AT | Actual total pack/unpack calls imply forbidden full-section retraction | SCUUAt at the explicit universe levels requires exported total pack/unpack handles and returned-value beta. not_SCUUAt extracts the retraction; mainWitnessAt independently combines positive OWOU and the negative result. Uncompiled. |
 | ARGUMENT::FIXED-K-REVISABLE-GAMMA | Fixed K / revisable context and executable projection | CV-O is a conditional generic construction; complete captured reads, immutable issued records, monotone versions and retained issuer state are hypotheses. Projection is issued-current, not all potential programs. |
 
-Exact records: [reconciliation/THEOREM_LINEAGE.jsonl](reconciliation/THEOREM_LINEAGE.jsonl).
+Exact records: [THEOREM_LINEAGE.jsonl (archival commit `a7ff0e33d1a2`)](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/reconciliation/THEOREM_LINEAGE.jsonl).

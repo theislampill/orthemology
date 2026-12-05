@@ -36,6 +36,7 @@ jobs:
           python formal/witnesses/check_parity.py
           python formal/witnesses/countermodel.py --prefix 15 > /dev/null
           python formal/witnesses/test_guard_countermodels.py
+          python formal/witnesses/check_one_sample_mobius_clock.py
       - name: Core verdict, notation, and semantic-role registries
         run: |
           python scripts/validate_verdict_semantics.py --fixtures tests/verdict-fixtures.json
@@ -79,6 +80,8 @@ jobs:
           python scripts/validate_experiment_methods.py
           python experiments/false-closure-selective-prediction-v2/tests/test_smoke.py
           python experiments/episode-reification-v2/tests/test_smoke.py
+          python experiments/false-closure-selective-prediction-v3/tests/test_smoke.py
+          python experiments/episode-reification-v3/tests/test_smoke.py
           python scripts/freeze_pilot0.py --check
           python scripts/freeze_pilot0.py --packet pilot0-v2 --check
           python scripts/audit_terminology_matching.py

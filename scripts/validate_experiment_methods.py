@@ -41,10 +41,10 @@ FAILS = []
 
 # per-packet method contract: harness, analysis, endpoints-source, smoke
 GATE = {
-    "FCSP-2": {
-        "dir": "experiments/false-closure-selective-prediction-v2",
+    "FCSP-3": {
+        "dir": "experiments/false-closure-selective-prediction-v3",
         "harness": "harness/run_fcsp.py",
-        "analysis": "analysis/analyze_fcsp2.py",
+        "analysis": "analysis/analyze_fcsp3.py",
         "endpoints_yaml": "ENDPOINTS.yaml",
         "declared_endpoints": ["false_closure_rate", "aurc", "missed_residual_rate",
                                "appropriate_abstention_rate", "route_admissibility_accuracy",
@@ -52,10 +52,10 @@ GATE = {
                                "structure_overhead_ratio_on_controls",
                                "false_closure_worst_case_bound"],
     },
-    "ER-2": {
-        "dir": "experiments/episode-reification-v2",
+    "ER-3": {
+        "dir": "experiments/episode-reification-v3",
         "harness": "harness/run_er.py",
-        "analysis": "analysis/analyze_er2.py",
+        "analysis": "analysis/analyze_er3.py",
         "endpoints_yaml": None,
         "declared_endpoints": ["defect_discovery_contrast", "completion_correctness_contrast",
                                "traceability_rate", "e5_robustness_rate", "cost_ratio",
@@ -107,6 +107,25 @@ def main():
               "unit_of_inference" in analysis)
         check("%s: analysis refuses to adjudicate synthetic runs" % pid,
               "SYNTHETIC" in analysis and "no scientific result" in analysis)
+
+        # v3 contract-alignment checks (PR45-R-EX1 / PR45-R-EX2 countermeasure)
+        rules_doc = yaml.safe_load(read(d + "/DECISION-RULES.yaml"))
+        schema_doc = json.loads(read(d + "/RUN-MANIFEST.schema.json"))
+        check("%s: DECISION-RULES.yaml packet_id matches %s" % (pid, pid),
+              rules_doc.get("packet_id") == pid, str(rules_doc.get("packet_id")))
+        check("%s: DECISION-RULES.yaml executed_by references %s" % (pid, g["analysis"]),
+              g["analysis"] in str(rules_doc.get("rules", {}).get("executed_by", "")))
+        check("%s: RUN-MANIFEST.schema.json packet_id const matches %s" % (pid, pid),
+              schema_doc.get("properties", {}).get("packet_id", {}).get("const") == pid)
+        check("%s: RUN-MANIFEST.schema.json declares typed boolean outcome_affecting_deviation" % pid,
+              schema_doc.get("properties", {}).get("outcome_affecting_deviation", {}).get("type") == "boolean")
+        if pid == "FCSP-3":
+            check("FCSP-3: DECISION-RULES.yaml declares max_inappropriate_abstention_rate",
+                  "max_inappropriate_abstention_rate" in rules_doc.get("parameters", {}))
+            ep_doc = yaml.safe_load(read(d + "/ENDPOINTS.yaml"))
+            check("FCSP-3: ENDPOINTS.yaml packet_id matches FCSP-3 and declares inappropriate_abstention_rate_treatment",
+                  ep_doc.get("packet_id") == "FCSP-3"
+                  and "inappropriate_abstention_rate_treatment" in ep_doc.get("secondary_endpoints", {}))
 
         # smoke test is the executable proof of the full chain + decision unit tests
         ok, tail = run_smoke(d)

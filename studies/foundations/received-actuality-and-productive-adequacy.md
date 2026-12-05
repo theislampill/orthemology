@@ -182,7 +182,7 @@ The retained formal interface separates a **target**, a **resource**, and a **be
 | $`A_R(r)`$, $`D_R(r)`$ | Resource r is actual, and resource r is received |
 | $`I(g,r)`$ | Resource r is intrinsic to bearer g |
 | $`V(r,t)`$ | Resource r is relevant to target t |
-| $`D_B(w,g)`$ | g is wholly received at w in the specified existential respect |
+| $`D_B^{\text{wholly}}(w,g)`$ | g is **wholly** received at w in the specified existential respect (contrasted with partial reception $`D_B^{\text{partial}}(w,g)`$, i.e., having at least one received intrinsic resource) |
 
 The interface states three relevant premises:
 
@@ -195,14 +195,18 @@ The interface states three relevant premises:
 &\forall r\,[A_R(r)\Rightarrow
   \exists g\,(E(a,g)\land I(g,r))],\\
 \text{Support transport:}\quad
-&\forall g,r\,[E(a,g)\land I(g,r)\land D_B(a,g)
+&\forall g,r\,[E(a,g)\land I(g,r)\land D_B^{\text{wholly}}(a,g)
   \Rightarrow D_R(r)].
 \end{aligned}
 ```
 
-**Conditional bearer result.** Given a received target t and these premises, there are a resource r and a bearer g such that r is actual, unreceived, and relevant to t; r is intrinsic to g; and g actually exists without whole receipt in the specified respect. [Interface, `original_bearer_of_completion`][s10]
+**Conditional bearer result.** Given a received target t and these premises, there are a resource r and a bearer g such that r is actual, unreceived, and relevant to t; r is intrinsic to g; and g actually exists without **whole** receipt in the specified respect ($`\neg D_B^{\text{wholly}}(a,g)`$). [Interface, `original_bearer_of_completion`][s10]
 
-**Proof.** Completion applied to the actual received target supplies r with $`V(r,t)`$, $`A_R(r)`$, and $`\neg D_R(r)`$. Realisation supplies g with $`E(a,g)`$ and $`I(g,r)`$. Suppose $`D_B(a,g)`$. Support transport would then yield $`D_R(r)`$, contradicting the resource's unreceived status. Hence $`\neg D_B(a,g)`$. The same t, r, and g satisfy the complete witness statement. This is the reasoning implemented by `original_bearer_of_resource` followed by `original_bearer_of_completion`. [Original resource/bearer interface][s10]
+**Proof.** Completion applied to the actual received target supplies r with $`V(r,t)`$, $`A_R(r)`$, and $`\neg D_R(r)`$. Realisation supplies g with $`E(a,g)`$ and $`I(g,r)`$. Suppose $`D_B^{\text{wholly}}(a,g)`$. Support transport would then yield $`D_R(r)`$, contradicting the resource's unreceived status. Hence $`\neg D_B^{\text{wholly}}(a,g)`$. The same t, r, and g satisfy the complete witness statement. This is the reasoning implemented by `original_bearer_of_resource` followed by `original_bearer_of_completion`. [Original resource/bearer interface][s10]
+
+**Critical Hybrid-Bearer Scope Boundary (`D_B^{\text{wholly}}` vs. `D_B^{\text{partial}}`, `CRIT-03` / `PR45-PH-R2`).** Support transport licenses negating only **whole** reception ($`\neg D_B^{\text{wholly}}(a,g)`$), **not** partial reception ($`\neg D_B^{\text{partial}}(a,g)`$). Explicit two-world hybrid-bearer countermodel: let $`W = \{a, w_1\}`$, let composite/hybrid bearer $`g`$ possess one unreceived intrinsic resource $`r`$ ($`\neg D_R(r)`$) and one received intrinsic resource $`r'`$ ($`D_R(r')`$), and suppose $`g`$ exists at $`a`$ but not at $`w_1`$ (because its received component $`r'`$ fails to obtain at $`w_1`$). Then `Completion`, `Realisation`, and `Support transport` (for $`D_B^{\text{wholly}}`$) all hold, and $`\neg D_B^{\text{wholly}}(a,g)`$ holds, yet $`g`$ is partially received ($`D_B^{\text{partial}}(a,g)`$) and contingent ($`\neg N(g)`$). Two distinct branches must therefore be kept separate rather than conflated:
+1. **Same-bearer No-Hybrid branch (retaining $`g`$):** Applying `ContingencyNeed` to the **same actual bearer $`g`$** in §7 requires an independently warranted **No-Hybrid** premise excluding partially received contingent hybrids (so that any contingent actual bearer is wholly received in the specified existential respect, making $`\neg D_B^{\text{wholly}}(a,g)`$ rule out $`\neg N(g)`$).
+2. **Separate Sub-Bearer Extraction interface (distinct witness $`g_0`$):** Extracting an unreceived sub-bearer $`g_0`$ carrying $`r`$ does **not** exclude hybridity or contingency of the original composite bearer $`g`$ and does **not** supply `ContingencyNeed` for $`g`$. Extending the two-world control above with an additional bearer $`g_0`$ carrying $`r`$ intrinsically and existing at both $`a`$ and $`w_1`$ ($`N(g_0)`$ true, $`N(g)`$ false) satisfies `Completion`, `Realisation`, `SupportTransport`, and `Sub-Bearer Extraction` simultaneously while leaving $`g`$ a contingent hybrid (`ContingencyNeed_wholly` fails for $`g`$). Any argument proceeding via extraction must therefore switch to the new witness $`g_0`$ and state $`g_0`$'s own actuality, target-relevance, and necessity/transport premises rather than silently retaining $`g`$.
 
 The proof uses no modal necessity premise. It also does not infer a bearer merely from the truth of a sentence: Realisation concerns the stated actual resource domain. Its support transport is a claim about receipt in the same existential respect, not about mere concomitance. The proof establishes the conditional inference; the argument for applying its premises to actual reality remains philosophical. In the field application, Completion receives its warrant from global productive adequacy, while the concrete-resource and receipt interpretations must be maintained through Realisation and transport. [Productive totality, §5; interface opening and definitions][s4] [Original resource/bearer interface][s10]
 
@@ -495,10 +499,13 @@ N(g)\equiv\forall w\,E(w,g).
 The retained contingency-need premise is
 
 ```math
-\forall g\,[E(a,g)\land\neg N(g)\Rightarrow D_B(a,g)].
+\forall g\,[E(a,g)\land\neg N(g)\Rightarrow D_B^{\text{wholly}}(a,g)]
 ```
+(which is valid for the **same bearer $`g`$** only under the §3 **No-Hybrid** premise excluding partially received contingent hybrids, so that any contingent actual bearer is wholly received in the specified existential respect; as shown by the §3 two-world extension, mere sub-bearer extraction of a separate $`g_0`$ does not exclude hybridity of $`g`$ or validate this same-$`g`$ premise).
 
-**Conditional necessity result.** For the same actual g obtained in section 3, contingency-need and its established nonreceipt yield $`N(g)`$. **Proof:** if $`\neg N(g)`$, actuality and contingency-need give $`D_B(a,g)`$, contradicting $`\neg D_B(a,g)`$. Hence $`N(g)`$. This expresses the inherited necessity step used by the interface's composition theorem. [Interface, `ContingencyNeed` and `abc_same_witness`; productive totality, §5][s10] [Productive totality][s4]
+**Conditional necessity result.** For the same actual $`g`$ obtained in section 3, `ContingencyNeed` (explicitly conditioned on the §3 **No-Hybrid** premise) and its established nonreceipt $`\neg D_B^{\text{wholly}}(a,g)`$ yield $`N(g)`$. **Proof:** if $`\neg N(g)`$, actuality and contingency-need give $`D_B^{\text{wholly}}(a,g)`$, contradicting $`\neg D_B^{\text{wholly}}(a,g)`$. Hence $`N(g)`$. (Proceeding instead via sub-bearer extraction requires stating an independent witness $`g_0`$ and its own relevance/necessity premises.) This expresses the inherited necessity step used by the interface's composition theorem. [Interface, `ContingencyNeed` and `abc_same_witness`; productive totality, §5][s10] [Productive totality][s4]
+
+*(Modal-frame boundary note: in the companion T9 object-level modal route referenced in [transcendental-metaphysics-and-classical-sources.md](transcendental-metaphysics-and-classical-sources.md) §2.1, transferring local nonreceipt across accessible worlds requires explicit accessibility composition / symmetry—an S4-plus-B / S5-style frame assumption—which is a substantive modal premise rather than a theorem of bare modal logic K.)*
 
 The proof does not establish its philosophical premise. Worlds must represent genuine alternatives for the same bearer, and whole receipt must express the intended existential dependence. Arbitrarily chosen histories or a weaker dependence predicate do not receive that interpretation merely from the proof's validity. Conversely, re-proving the conditional implication would not strengthen the already developed philosophical warrant. [Direct anti-brute return, “Application to ContingencyNeed”; affirmative intrinsic-necessity argument, §7][s3] [Affirmative intrinsic-necessity argument][s1]
 
@@ -529,7 +536,7 @@ With present-and-past preservation, the last inequality is strict.
 
 Two sufficient criteria now follow.
 
-**First-time criterion.** Suppose $`T`$ has a least element $`t_0`$, $`g`$ is present at $`t_0`$, coverage holds, and present-and-past preservation holds. Every proposed witness time $`t`$ satisfies $`t_0\leq t`$, so the actual presence at $`t_0`$ excludes it. Hence $`\neg\Diamond\neg E(g)`$, or $`\Box E(g)`$ under modal duality. The conclusion concerns this actual particular. It does not require $`g`$ to survive beyond $`t_0`$; necessary existence somewhere in each complete history is compatible with a finite lifetime in each history.
+**First-time criterion.** Suppose $`T`$ has a least element $`t_0`$, $`g`$ is present at $`t_0`$, coverage holds, and present-and-past preservation holds. Every proposed witness time $`t`$ satisfies $`t_0\leq t`$, so the actual presence at $`t_0`$ excludes it. Hence $`\neg\Diamond\neg E(g)`$, or $`\Box E(g)`$ under modal duality. The conclusion concerns this actual particular. It does not require $`g`$ to survive beyond $`t_0`$; necessary existence somewhere in each complete history is compatible with a finite lifetime in each history. *(Initial-condition scope boundary: on this criterion, any contingent initial entity present at $`t_0`$ would likewise be forced to satisfy $`\Box E(g)`$ unless the coverage premise for $`\neg E(g)`$ fails for contingent initial conditions; thus the criterion's metaphysical force rests entirely on independent warrant for the coverage premise at $`t_0`$, not on temporal order alone.)*
 
 Strict preservation alone leaves a possible witness location at $`t_0`$ unexcluded. It does not prove that a witness there exists, but it does not prove that none can exist. Adding a targeted exclusion of a first-time absence witness is enough to close this boundary; claiming that there is no earlier time is not enough. The proof needs no S5 axiom, reverse-accessibility principle, necessary modal truth bearer, or thesis that all initial entities are one being.
 

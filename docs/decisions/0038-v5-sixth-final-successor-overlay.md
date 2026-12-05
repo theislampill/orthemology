@@ -23,7 +23,7 @@ external partition-Kneser dependency. Its zero-error formal subset is separate.
 ## Ownership and evidence
 
 Use the [current architecture](../architecture/V5-RESEARCH-CONTINUATIONS.md) and
-[source/review index](../provenance/v5-research-continuations/README.md). Preserve
+[source/review index](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/README.md). Preserve
 Track T, R5, U01–U14, CV-R/CV-C/CV-O and exact criticism/obligation owners;
 Candidate E/G, MEN7/MEN8, T354, PMR007, Ten Advances and Connes retain their
 existing burdens. Foundations use substantive premises. Compilation establishes

@@ -1,0 +1,15 @@
+schema: orthemology-experiment-packet-status-v1
+packet_id: FCSP-3
+title: false-closure / selective-prediction benchmark v3 (manuscript 13.1; supersedes defective frozen FCSP-2)
+readiness_state: DETERMINISTICALLY_VALIDATED
+registration_state: PREREGISTRATION_READY
+required_pre_run_human_review: item-bank de-cloning and active six-framework baseline review (HIGH-11)
+readiness_evidence:
+  methods_gate: scripts/validate_experiment_methods.py (repaired analyzer CRIT-04/CRIT-05 + adversarial unit tests)
+  deterministic_validation: tests/test_smoke.py
+  no_run_exists: true
+required_remaining_gates:
+  - replace cloned 8x5 template items and 4-line unguided baseline with non-cloned items and active six-framework composite baseline (HIGH-11)
+  - owner authorization of execution (model spend, run responsibility)
+  - external preregistration (owner/external act; required before any confirmatory run)
+licensed_now: nothing — no result, no adoption, no empirical claim

@@ -7,9 +7,9 @@ describes included sources. It does not mean that every statement has a fresh
 kernel proof, every research avenue is complete, or a candidate calculus has
 become the default operational judgement.
 
-Start with the [source and evidence index](../provenance/v5-successors/README.md),
-then the [result statements and separate statuses](../provenance/v5-successors/RESULT_STATUS.json).
-The [registry](../../experiments/orthemology-v5-successors/registry.json) binds the
+Start with the [source and evidence index](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/README.md),
+then the [result statements and separate statuses](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/RESULT_STATUS.json).
+The [registry](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/registry.json) binds the
 record files and suite descriptors. Group guides point to the actual scientific
 papers, source definitions and exact reviews. Names used for navigation are not
 a new authoritative theorem catalogue.
@@ -20,23 +20,23 @@ a new authoritative theorem catalogue.
 the sibling roots `experiments/orthemology-v5-successors/` and
 `docs/provenance/v5-successors/`. The two old Sixth trees remain byte-identical to
 their accepted base, checked by the complete
-[preservation inventory](../provenance/v5-successors/PRESERVATION.json).
+[preservation inventory](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/PRESERVATION.json).
 Their pending labels describe their historical frontier. In particular,
 `seventh_research: PROSPECTIVE` in the preserved Sixth authored block does not
 describe the current successor layer.
 
-The [original-obligation crosswalk](../provenance/v5-successors/OBLIGATION_CROSSWALK.json)
+The [original-obligation crosswalk](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/OBLIGATION_CROSSWALK.json)
 retains exact original statements and owners. A finite result does not close a
-differently scoped general obligation. The [twelve research avenues](../provenance/v5-successors/TWELVE_AVENUES.json)
+differently scoped general obligation. The [twelve research avenues](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/TWELVE_AVENUES.json)
 remain distinct from the older eighteen-milestone programme. Later corrections
-use [scoped successor relations](../provenance/v5-successors/SUPERSESSION.json);
+use [scoped successor relations](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/SUPERSESSION.json);
 earlier failures, reviews and pending headers are preserved.
 
 ## Reading the evidence
 
 Each result has its own input contract, assumptions, conclusion, limitations,
 source/review associations, declaration targets and applicable original
-obligations. The [evidence bindings](../provenance/v5-successors/EVIDENCE_BINDINGS.json)
+obligations. The [evidence bindings](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/EVIDENCE_BINDINGS.json)
 bind the complete statement and receipts, rather than a title or file basename.
 
 | Field | What it records |
@@ -58,7 +58,7 @@ not create independent scientific evidence.
 
 ## Scientific distinctions
 
-The [calculus map](../provenance/v5-successors/CALCULUS_MAP.json) preserves the
+The [calculus map](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/CALCULUS_MAP.json) preserves the
 following owners and does not adopt a replacement operational judgement:
 
 | Judgement | Scope in this integration |
@@ -91,7 +91,7 @@ source and support contracts. A source-supplied join must bind the complete
 interface. Logical transitions and bad-count costs do not establish wall-clock
 deadlines, unrestricted asynchronous progress or physical deployment.
 
-The [foundational frontier](../provenance/v5-successors/FOUNDATIONAL_FRONTIER.json)
+The [foundational frontier](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/FOUNDATIONAL_FRONTIER.json)
 preserves affirmative local results alongside their premises and residuals:
 P1/P2/N2/N3, essential T0, D1/D2, R5, original-source unity, local norms,
 supported continuation and numerical identity. School-neutral and Athari
@@ -99,7 +99,7 @@ arguments retain their respective roles. Compilation does not establish
 necessary existence, a completed attribute ascent, objective norm authority,
 actual-world causal premises or the defeat of a rival framework.
 
-The [empirical scope record](../provenance/v5-successors/EMPIRICAL_SCOPE.json)
+The [empirical scope record](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/EMPIRICAL_SCOPE.json)
 distinguishes published-study assessment, reanalysis of existing observations,
 a new participant experiment and external human-specialist validation. Matching
 linguistic source bytes does not certify candidate senses or unresolved
@@ -108,13 +108,13 @@ their proposal status.
 
 ## Sources and replay
 
-The [source map](../provenance/v5-successors/SOURCE_MAP.json) preserves every
+The [source map](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/SOURCE_MAP.json) preserves every
 selected original alias and nested archive relationship. Equal public bytes
 can share storage; unequal modules with the same name have isolated suite
 projections and builds. Original archive-member selectors and external source
 locks describe custody or prescribed inputs, not files promised to exist in
-this checkout. The [publication allowlist](../provenance/v5-successors/PUBLIC_PROJECTION.json)
-and [source-use record](../provenance/v5-successors/SOURCE_USE.json) distinguish
+this checkout. The [publication allowlist](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/PUBLIC_PROJECTION.json)
+and [source-use record](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/SOURCE_USE.json) distinguish
 original text from reviewed derivations. Original notices and mathematical
 equations remain part of the source contract.
 
@@ -149,18 +149,18 @@ calls; reading the resulting evidence does not execute the mutation again.
 
 ## Candidate review and remaining work
 
-The [integration verification record](../provenance/v5-successors/INTEGRATION_VERIFICATION.json)
+The [integration verification record](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/INTEGRATION_VERIFICATION.json)
 separates base checks, fresh scientific runs, candidate workflow checks and
-remaining blockers. [Control dispositions](../provenance/v5-successors/CONTROL_DISPOSITIONS.json)
+remaining blockers. [Control dispositions](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/CONTROL_DISPOSITIONS.json)
 retain failed and resource-inconclusive attempts. The
-[internal review disposition](../provenance/v5-successors/INTERNAL_REVIEW_DISPOSITION.json)
+[internal review disposition](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/INTERNAL_REVIEW_DISPOSITION.json)
 states the reviewed boundary and any residual findings.
 
-The committed Seventh–Fifteenth result statements, source identities and scientific receipts remain historically unchanged. The [Sixteenth addition](../../experiments/orthemology-v5-successors/groups/t16-successor/README.md) extends the same registry with its exact supplied sources and inherited assurance. Its renewal/hierarchy written results, unary checker and separate HasC extension, signed common-policy compiler, temporal/source qualifications, occurrence rows and empirical reanalysis retain distinct scopes. The original package drivers remain isolated; fresh Sixteenth scientific execution is not claimed. Three final document-review bodies are referenced but absent, and remain reported only.
+The committed Seventh–Fifteenth result statements, source identities and scientific receipts remain historically unchanged. The [Sixteenth addition](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/groups/t16-successor/README.md) extends the same registry with its exact supplied sources and inherited assurance. Its renewal/hierarchy written results, unary checker and separate HasC extension, signed common-policy compiler, temporal/source qualifications, occurrence rows and empirical reanalysis retain distinct scopes. The original package drivers remain isolated; fresh Sixteenth scientific execution is not claimed. Three final document-review bodies are referenced but absent, and remain reported only.
 
 The owner subsumed separate pre-Sixteenth final validation/review into one campaign on the combined candidate. D16 in the original DAG remains the study-history cell.
 
-The [bounded Twentieth extension](../decisions/0040-v5-through-twentieth-bounded-extension.md) adds the prepared Seventeenth–Nineteenth material, the sealed Twentieth components and the final reading/report addendum without creating a new registry or replay framework. The [current Twentieth guide](../../experiments/orthemology-v5-successors/groups/t20-successor/README.md) distinguishes the frozen scientific selection from final reader sources. Reading and packaging add no result rows. Original research executions and later source-bound receiving integration remain separate evidence classes.
+The [bounded Twentieth extension](../decisions/0040-v5-through-twentieth-bounded-extension.md) adds the prepared Seventeenth–Nineteenth material, the sealed Twentieth components and the final reading/report addendum without creating a new registry or replay framework. The [current Twentieth guide](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/groups/t20-successor/README.md) distinguishes the frozen scientific selection from final reader sources. Reading and packaging add no result rows. Original research executions and later source-bound receiving integration remain separate evidence classes.
 
 The existing assessment owner incorporates the final dated actual-common-source appraisal, while retaining the exact earlier registry snapshot and source bytes. Actual-order provisional acceptance does not close universal SourceMode or erase T19's affirmative historical judgement. Conditional theorem statements retain their full scoped credit independently of premise appraisal.
 

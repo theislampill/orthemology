@@ -5,7 +5,7 @@ Generated from the exact accepted A4T records. Landing grants no kernel, novelty
 | Origin-scoped ID | Title | Status / scope |
 |---|---|---|
 | V4::RV01 | Kernel acceptance is still absent | UNRESOLVED |
-| V4::RV02 | Declared Lean pin is not enforced | REPAIRED |
+| V4::RV02 | Declared Lean pin is not enforced | PARTIALLY_RESOLVED (stdlib pin `formal/lean-toolchain` v4.36.0 added; Mathlib `lakefile.toml`/`lake-manifest.json` & hosted Lean CI remain absent) |
 | V4::RV03 | Axiom coverage is not declaration-specific | PARTIALLY_RESOLVED |
 | V4::RV04 | Census checks vanish under Python optimisation | REPAIRED |
 | V4::RV05 | Missing manifest is not a release-verification failure | REPAIRED |
@@ -89,4 +89,4 @@ Generated from the exact accepted A4T records. Landing grants no kernel, novelty
 | V4::V4-N11 | Equal token bytes in different engines could cross-authorise | REPAIRED |
 | V4::V4-N12 | Legacy isolated mutation copy omitted its new parser dependency | REPAIRED |
 
-Exact records: [reconciliation/CRITICISM_LINEAGE.jsonl](reconciliation/CRITICISM_LINEAGE.jsonl).
+Exact records: [CRITICISM_LINEAGE.jsonl (archival commit `a7ff0e33d1a2`)](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/reconciliation/CRITICISM_LINEAGE.jsonl).

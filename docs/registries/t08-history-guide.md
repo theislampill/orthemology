@@ -10,18 +10,18 @@ One physical suite may support several explicitly bound families. Repeated impor
 
 | Result | Evidence form | Fresh evidence | Physical suite |
 | --- | --- | --- | --- |
-| [T08-COMMON-HISTORY](#t08-common-history) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](../../suites/D05-T08-COMMON-ORIGINAL.json) |
-| [T08-TYPED-HISTORY](#t08-typed-history) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](../../suites/D05-T08-COMMON-ORIGINAL.json) |
-| [T08-LIFECYCLE-V4](#t08-lifecycle-v4) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](../../suites/D05-T08-COMMON-ORIGINAL.json) |
-| [T08-CANCELLATION-V5](#t08-cancellation-v5) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](../../suites/D05-T08-COMMON-ORIGINAL.json) |
-| [T08-MONOTONE-CLOCK-V6](#t08-monotone-clock-v6) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](../../suites/D05-T08-COMMON-ORIGINAL.json) |
-| [T08-ACTUAL-BATCH](#t08-actual-batch) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-BATCH-ORIGINAL](../../suites/D05-T08-BATCH-ORIGINAL.json) |
-| [T08-NATIVE-TWO-BATCH](#t08-native-two-batch) | FORMAL / FINITE_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-BATCH-ORIGINAL](../../suites/D05-T08-BATCH-ORIGINAL.json) |
-| [T08-SHARED-OBSTRUCTION](#t08-shared-obstruction) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-SHARED-ORIGINAL](../../suites/D05-T08-SHARED-ORIGINAL.json) |
-| [T08-SHARED-TYPED](#t08-shared-typed) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-SHARED-ORIGINAL](../../suites/D05-T08-SHARED-ORIGINAL.json) |
-| [T08-PROTECTED-CONTROLLER](#t08-protected-controller) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](../../suites/D05-T08-CONTROLLER-ORIGINAL.json) |
-| [T08-ATTAINED-21ST](#t08-attained-21st) | FORMAL / FINITE_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](../../suites/D05-T08-CONTROLLER-ORIGINAL.json) |
-| [T08-FINITE-BAD-STORE](#t08-finite-bad-store) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](../../suites/D05-T08-CONTROLLER-ORIGINAL.json) |
+| [T08-COMMON-HISTORY](#t08-common-history) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-COMMON-ORIGINAL.json) |
+| [T08-TYPED-HISTORY](#t08-typed-history) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-COMMON-ORIGINAL.json) |
+| [T08-LIFECYCLE-V4](#t08-lifecycle-v4) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-COMMON-ORIGINAL.json) |
+| [T08-CANCELLATION-V5](#t08-cancellation-v5) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-COMMON-ORIGINAL.json) |
+| [T08-MONOTONE-CLOCK-V6](#t08-monotone-clock-v6) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-COMMON-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-COMMON-ORIGINAL.json) |
+| [T08-ACTUAL-BATCH](#t08-actual-batch) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-BATCH-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-BATCH-ORIGINAL.json) |
+| [T08-NATIVE-TWO-BATCH](#t08-native-two-batch) | FORMAL / FINITE_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-BATCH-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-BATCH-ORIGINAL.json) |
+| [T08-SHARED-OBSTRUCTION](#t08-shared-obstruction) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-SHARED-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-SHARED-ORIGINAL.json) |
+| [T08-SHARED-TYPED](#t08-shared-typed) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-SHARED-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-SHARED-ORIGINAL.json) |
+| [T08-PROTECTED-CONTROLLER](#t08-protected-controller) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-CONTROLLER-ORIGINAL.json) |
+| [T08-ATTAINED-21ST](#t08-attained-21st) | FORMAL / FINITE_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-CONTROLLER-ORIGINAL.json) |
+| [T08-FINITE-BAD-STORE](#t08-finite-bad-store) | FORMAL / UNBOUNDED_MODEL | QUALIFIED_DECLARED_SUITE | [D05-T08-CONTROLLER-ORIGINAL](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/suites/D05-T08-CONTROLLER-ORIGINAL.json) |
 
 ## Replay evidence and representation
 
@@ -48,7 +48,7 @@ The protected controller visits 21 prescribed paths. Its 259 logical events and 
 
 A weak forward shared-store simulation permits additional concrete vetoes and preserves genuine receipt/landing data. It supplies neither reverse permission equivalence nor the nonsupplied whole shared-storage/native/runtime join.
 
-The readable report is [the original tranche report projection](../../source-store/0513ed23bbbf835aa3d414a3484d0a54cafc3e8c54c8c207c4516cafc7089353/Orthemology_Eighth_Research_Final_v2_20261003.md). Report conversion retains source prose and equation structure; it is not scientific acceptance, a fresh proof, or Word/TeX visual qualification.
+The readable report is [the original tranche report projection](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0513ed23bbbf835aa3d414a3484d0a54cafc3e8c54c8c207c4516cafc7089353/Orthemology_Eighth_Research_Final_v2_20261003.md). Report conversion retains source prose and equation structure; it is not scientific acceptance, a fresh proof, or Word/TeX visual qualification.
 
 <a id="t08-common-history"></a>
 
@@ -72,12 +72,12 @@ The readable report is [the original tranche report projection](../../source-sto
 
 | Declaration | Exact source |
 | --- | --- |
-| `trace_iff_lift_exists` | [OriginalTranslation.lean](../../source-store/e6c0c3e0b8b1091747fe346005bd150d568bf9a3cee344fc435f52f3192fe678/OriginalTranslation.lean) |
-| `finite_history_safety` | [JoinTrace.lean](../../source-store/98b03f1f0f75c2b0fbefb2c96f2e1c00fc7b2778ac12c36e0976a03d5678748b/JoinTrace.lean) |
+| `trace_iff_lift_exists` | [OriginalTranslation.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e6c0c3e0b8b1091747fe346005bd150d568bf9a3cee344fc435f52f3192fe678/OriginalTranslation.lean) |
+| `finite_history_safety` | [JoinTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/98b03f1f0f75c2b0fbefb2c96f2e1c00fc7b2778ac12c36e0976a03d5678748b/JoinTrace.lean) |
 
-Scientific narrative: [LIFECYCLE_ARGUMENT.md](../../source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [THEOREM_GUIDE.md](../../source-store/c443ac6238304a5d11e751e8ffc22fad80905e16b1459f8695bcaf0fdfc091ea/THEOREM_GUIDE.md).
+Scientific narrative: [LIFECYCLE_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [THEOREM_GUIDE.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c443ac6238304a5d11e751e8ffc22fad80905e16b1459f8695bcaf0fdfc091ea/THEOREM_GUIDE.md).
 
-Original scoped review: [CORE_V1_REVIEW.md](../../source-store/a27cb1d8dd4ca6e8f2f5da7e93ba88ef7a5f62c0f1b9ef84a9758262dbfdae15/CORE_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [CORE_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a27cb1d8dd4ca6e8f2f5da7e93ba88ef7a5f62c0f1b9ef84a9758262dbfdae15/CORE_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -108,13 +108,13 @@ Preserved obligation associations: `U14`. No direct injection of unbounded typed
 
 | Declaration | Exact source |
 | --- | --- |
-| `successful_attempt_exact_effect` | [TypedInstantiation.lean](../../source-store/38d79954d4934e6d5c627efea77aa672a5dc944fa26e6c101715448b496389e1/TypedInstantiation.lean) |
-| `finite_history_custody` | [TypedHistoryProperties.lean](../../source-store/246e8b03c7505328d9363b6a7a2b24af1cfe1ef77f3380bbcd9e033b96b4b138/TypedHistoryProperties.lean) |
-| `fixed_action_excluded_after_continuation` | [TypedHistoryProperties.lean](../../source-store/246e8b03c7505328d9363b6a7a2b24af1cfe1ef77f3380bbcd9e033b96b4b138/TypedHistoryProperties.lean) |
+| `successful_attempt_exact_effect` | [TypedInstantiation.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/38d79954d4934e6d5c627efea77aa672a5dc944fa26e6c101715448b496389e1/TypedInstantiation.lean) |
+| `finite_history_custody` | [TypedHistoryProperties.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/246e8b03c7505328d9363b6a7a2b24af1cfe1ef77f3380bbcd9e033b96b4b138/TypedHistoryProperties.lean) |
+| `fixed_action_excluded_after_continuation` | [TypedHistoryProperties.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/246e8b03c7505328d9363b6a7a2b24af1cfe1ef77f3380bbcd9e033b96b4b138/TypedHistoryProperties.lean) |
 
-Scientific narrative: [LIFECYCLE_ARGUMENT.md](../../source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [THEOREM_GUIDE.md](../../source-store/c443ac6238304a5d11e751e8ffc22fad80905e16b1459f8695bcaf0fdfc091ea/THEOREM_GUIDE.md).
+Scientific narrative: [LIFECYCLE_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [THEOREM_GUIDE.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/c443ac6238304a5d11e751e8ffc22fad80905e16b1459f8695bcaf0fdfc091ea/THEOREM_GUIDE.md).
 
-Original scoped review: [TYPED_V2_REVIEW.md](../../source-store/e799f81c3d3a8f2adf7bb89d1390f67c9ad127ddc1bea53e2663af3a03fa4469/TYPED_V2_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [TYPED_V2_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e799f81c3d3a8f2adf7bb89d1390f67c9ad127ddc1bea53e2663af3a03fa4469/TYPED_V2_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -146,13 +146,13 @@ Preserved obligation associations: `U14`, `V4::RV19`. Malformed raw paths are ou
 
 | Declaration | Exact source |
 | --- | --- |
-| `runtime_trace_refines_history` | [RuntimeTrace.lean](../../source-store/d52b337029651d38ddbad5a63023c7542b5d71f1a7fbadfb50480e09b213ac23/RuntimeTrace.lean) |
-| `reached_runtime_current_admission` | [RuntimeTrace.lean](../../source-store/d52b337029651d38ddbad5a63023c7542b5d71f1a7fbadfb50480e09b213ac23/RuntimeTrace.lean) |
-| `runtime_full_final_plant` | [RuntimeFixture.lean](../../source-store/5ea1d3694f380d473f1aed46213b3248faf7d9b97fdac0408d6b9d5bca917a7e/RuntimeFixture.lean) |
+| `runtime_trace_refines_history` | [RuntimeTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d52b337029651d38ddbad5a63023c7542b5d71f1a7fbadfb50480e09b213ac23/RuntimeTrace.lean) |
+| `reached_runtime_current_admission` | [RuntimeTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d52b337029651d38ddbad5a63023c7542b5d71f1a7fbadfb50480e09b213ac23/RuntimeTrace.lean) |
+| `runtime_full_final_plant` | [RuntimeFixture.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/5ea1d3694f380d473f1aed46213b3248faf7d9b97fdac0408d6b9d5bca917a7e/RuntimeFixture.lean) |
 
-Scientific narrative: [LIFECYCLE_ARGUMENT.md](../../source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [CURRENT_CLAIM_MAP.md](../../source-store/aee02b93ba8dcc1ac27bd6219f3d989ce17051ba8d6c039daa9b3062588fe4dc/CURRENT_CLAIM_MAP.md).
+Scientific narrative: [LIFECYCLE_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/50367da2d04f4e85b5c38f41d20db6e8f9ecb8a0bb245cf50365464e4b062e90/LIFECYCLE_ARGUMENT.md), [CURRENT_CLAIM_MAP.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/aee02b93ba8dcc1ac27bd6219f3d989ce17051ba8d6c039daa9b3062588fe4dc/CURRENT_CLAIM_MAP.md).
 
-Original scoped review: [RUNTIME_V4_REVIEW_CORRECTED_V1.md](../../source-store/6de1ccd720711735bb998dbd26262d2a13533a65696295ea2ac2b08799939052/RUNTIME_V4_REVIEW_CORRECTED_V1.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [RUNTIME_V4_REVIEW_CORRECTED_V1.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6de1ccd720711735bb998dbd26262d2a13533a65696295ea2ac2b08799939052/RUNTIME_V4_REVIEW_CORRECTED_V1.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -183,12 +183,12 @@ Preserved obligation associations: `U04`, `U14`, `V4::RV19`. No arbitrary pre-ba
 
 | Declaration | Exact source |
 | --- | --- |
-| `true_cancel_implies_certificate` | [LifecycleCancellation.lean](../../source-store/716502096735929bc1dad61f21898fd1ee74d50176f60b71738c7b1f59537a23/LifecycleCancellation.lean) |
-| `true_runtime_cancel_blocks_all_continuations` | [RuntimeCancellationTrace.lean](../../source-store/3cf48bc4bcd643d8731360235688fb214b48c664f95d77d851c2a9ceec0d52ba/RuntimeCancellationTrace.lean) |
+| `true_cancel_implies_certificate` | [LifecycleCancellation.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/716502096735929bc1dad61f21898fd1ee74d50176f60b71738c7b1f59537a23/LifecycleCancellation.lean) |
+| `true_runtime_cancel_blocks_all_continuations` | [RuntimeCancellationTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3cf48bc4bcd643d8731360235688fb214b48c664f95d77d851c2a9ceec0d52ba/RuntimeCancellationTrace.lean) |
 
-Scientific narrative: [CANCELLATION_ARGUMENT.md](../../source-store/485083cfa8c0510ca3af177abd23d6e51835bf0c91074797c9d9fc4a0920fc69/CANCELLATION_ARGUMENT.md).
+Scientific narrative: [CANCELLATION_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/485083cfa8c0510ca3af177abd23d6e51835bf0c91074797c9d9fc4a0920fc69/CANCELLATION_ARGUMENT.md).
 
-Original scoped review: [CANCELLATION_V5_REVIEW.md](../../source-store/724ecc632703905871bfd0810d45897ee08b6e4ecda9fac59a9814f5ae1bd720/CANCELLATION_V5_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [CANCELLATION_V5_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/724ecc632703905871bfd0810d45897ee08b6e4ecda9fac59a9814f5ae1bd720/CANCELLATION_V5_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -220,13 +220,13 @@ Preserved obligation associations: `U04`, `U14`, `V4::RV19`. The implication is 
 
 | Declaration | Exact source |
 | --- | --- |
-| `expired_localStep_is_none` | [ReferenceClock.lean](../../source-store/bf32299fcceb48426fd7b88a8bfca4461390e1c85260fb6cc2d7157003cd592f/ReferenceClock.lean) |
-| `expired_envelope_stays_rejected` | [MonotoneReferenceTrace.lean](../../source-store/b78337de857142de64045121783d306d379ca436fdc863c193de83557e611d05/MonotoneReferenceTrace.lean) |
-| `true_cancel_blocks_monotone_reference_continuations` | [MonotoneReferenceTrace.lean](../../source-store/b78337de857142de64045121783d306d379ca436fdc863c193de83557e611d05/MonotoneReferenceTrace.lean) |
+| `expired_localStep_is_none` | [ReferenceClock.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/bf32299fcceb48426fd7b88a8bfca4461390e1c85260fb6cc2d7157003cd592f/ReferenceClock.lean) |
+| `expired_envelope_stays_rejected` | [MonotoneReferenceTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b78337de857142de64045121783d306d379ca436fdc863c193de83557e611d05/MonotoneReferenceTrace.lean) |
+| `true_cancel_blocks_monotone_reference_continuations` | [MonotoneReferenceTrace.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b78337de857142de64045121783d306d379ca436fdc863c193de83557e611d05/MonotoneReferenceTrace.lean) |
 
-Scientific narrative: [REFERENCE_CLOCK_ARGUMENT.md](../../source-store/26ec16efd3983558c87eeeda3029b65f653879600a9cb2bc2022243b77587966/REFERENCE_CLOCK_ARGUMENT.md), [REFERENCE_CLOCK_CLAIM_MAP.md](../../source-store/bce6d90d2b4801643dfceb8846c2084c1acdedbaf9ec971e1f72b480f625c647/REFERENCE_CLOCK_CLAIM_MAP.md).
+Scientific narrative: [REFERENCE_CLOCK_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/26ec16efd3983558c87eeeda3029b65f653879600a9cb2bc2022243b77587966/REFERENCE_CLOCK_ARGUMENT.md), [REFERENCE_CLOCK_CLAIM_MAP.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/bce6d90d2b4801643dfceb8846c2084c1acdedbaf9ec971e1f72b480f625c647/REFERENCE_CLOCK_CLAIM_MAP.md).
 
-Original scoped review: [REFERENCE_CLOCK_V6_REVIEW.md](../../source-store/17187ce22497bf218d70e47f8d98a156a45746b72eeb2635155cce38ca370151/REFERENCE_CLOCK_V6_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [REFERENCE_CLOCK_V6_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/17187ce22497bf218d70e47f8d98a156a45746b72eeb2635155cce38ca370151/REFERENCE_CLOCK_V6_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -258,12 +258,12 @@ Preserved obligation associations: `U04`, `U14`, `V4::RV19`. New reference opera
 
 | Declaration | Exact source |
 | --- | --- |
-| `runBatch_refines_history` | [BatchSafety.lean](../../source-store/5fbdb63a111d1902a1d9a9688f724bb9a8e4b53e75f09352d81610f6791f528c/BatchSafety.lean) |
-| `runBatch_survival_iff` | [BatchSurvival.lean](../../source-store/b15ddfbccd8e4013148a585a4f46f8aeac59d2b6c49b11611d95af0dba68e123/BatchSurvival.lean) |
+| `runBatch_refines_history` | [BatchSafety.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/5fbdb63a111d1902a1d9a9688f724bb9a8e4b53e75f09352d81610f6791f528c/BatchSafety.lean) |
+| `runBatch_survival_iff` | [BatchSurvival.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b15ddfbccd8e4013148a585a4f46f8aeac59d2b6c49b11611d95af0dba68e123/BatchSurvival.lean) |
 
-Scientific narrative: [BATCH_ARGUMENT.md](../../source-store/18c76e8f23d2e55bf1ac6911920b865cb17641141d83b4f408c88083ca111793/BATCH_ARGUMENT.md), [BATCH_SUCCESSOR_ARGUMENT.md](../../source-store/94cee25cff035891f95993a78ed56cdac6ec9dfc8353acfa2e0145dfa899d696/BATCH_SUCCESSOR_ARGUMENT.md), [BATCH_SURVIVAL_ARGUMENT.md](../../source-store/58765f52aba9d4493550d2df6b7cffdfbab1ec82146b4f2a60a8f403bb379bee/BATCH_SURVIVAL_ARGUMENT.md).
+Scientific narrative: [BATCH_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/18c76e8f23d2e55bf1ac6911920b865cb17641141d83b4f408c88083ca111793/BATCH_ARGUMENT.md), [BATCH_SUCCESSOR_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/94cee25cff035891f95993a78ed56cdac6ec9dfc8353acfa2e0145dfa899d696/BATCH_SUCCESSOR_ARGUMENT.md), [BATCH_SURVIVAL_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/58765f52aba9d4493550d2df6b7cffdfbab1ec82146b4f2a60a8f403bb379bee/BATCH_SURVIVAL_ARGUMENT.md).
 
-Original scoped review: [ACTUAL_BATCH_V4_REVIEW.md](../../source-store/75545ad5a0a409bf607ef418138dc8355c3a9ea53f186feff80e823ceb704bd4/ACTUAL_BATCH_V4_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [ACTUAL_BATCH_V4_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/75545ad5a0a409bf607ef418138dc8355c3a9ea53f186feff80e823ceb704bd4/ACTUAL_BATCH_V4_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -295,12 +295,12 @@ Preserved obligation associations: `U04`, `U14`. Proof-side surviving-path predi
 
 | Declaration | Exact source |
 | --- | --- |
-| `native_is_exact_controller_projection` | [BatchControllerProjection.lean](../../source-store/cd50511e1625838e74c095e60ddffcb22808742876cc1b93abb2f0d28bf9cab8/BatchControllerProjection.lean) |
-| `native_full_batch_common_history` | [BatchNative.lean](../../source-store/f59952a5ffbdd90025ca85354e7dd3837085ce620faf9677a1cb80381cdbe7dc/BatchNative.lean) |
+| `native_is_exact_controller_projection` | [BatchControllerProjection.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/cd50511e1625838e74c095e60ddffcb22808742876cc1b93abb2f0d28bf9cab8/BatchControllerProjection.lean) |
+| `native_full_batch_common_history` | [BatchNative.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/f59952a5ffbdd90025ca85354e7dd3837085ce620faf9677a1cb80381cdbe7dc/BatchNative.lean) |
 
-Scientific narrative: [BATCH_SUCCESSOR_ARGUMENT.md](../../source-store/94cee25cff035891f95993a78ed56cdac6ec9dfc8353acfa2e0145dfa899d696/BATCH_SUCCESSOR_ARGUMENT.md), [BATCH_RETRY_ARGUMENT_CORRECTED.md](../../source-store/a093c7ade358a41e7cec9f08053e81f30d6b35c3236d15f9c4da401b7c0e2a84/BATCH_RETRY_ARGUMENT_CORRECTED.md).
+Scientific narrative: [BATCH_SUCCESSOR_ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/94cee25cff035891f95993a78ed56cdac6ec9dfc8353acfa2e0145dfa899d696/BATCH_SUCCESSOR_ARGUMENT.md), [BATCH_RETRY_ARGUMENT_CORRECTED.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a093c7ade358a41e7cec9f08053e81f30d6b35c3236d15f9c4da401b7c0e2a84/BATCH_RETRY_ARGUMENT_CORRECTED.md).
 
-Original scoped review: [ACTUAL_BATCH_V3_REVIEW.md](../../source-store/3671d870e7ee39d73563891c584d5bb3346edb32329b7f1647629c98405aa234/ACTUAL_BATCH_V3_REVIEW.md), [ACTUAL_BATCH_V4_REVIEW.md](../../source-store/75545ad5a0a409bf607ef418138dc8355c3a9ea53f186feff80e823ceb704bd4/ACTUAL_BATCH_V4_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [ACTUAL_BATCH_V3_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/3671d870e7ee39d73563891c584d5bb3346edb32329b7f1647629c98405aa234/ACTUAL_BATCH_V3_REVIEW.md), [ACTUAL_BATCH_V4_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/75545ad5a0a409bf607ef418138dc8355c3a9ea53f186feff80e823ceb704bd4/ACTUAL_BATCH_V4_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -332,12 +332,12 @@ Preserved obligation associations: `U14`, `V4::RV19`. This is the pure source-co
 
 | Declaration | Exact source |
 | --- | --- |
-| `no_reachable_literal_prepare` | [AliasObstruction.lean](../../source-store/7d08dec17db87752eab153a28fbc9f75933a44b0cb57669ed823113f6ca78778/AliasObstruction.lean) |
-| `trace_simulation` | [AliasSimulation.lean](../../source-store/612541253cdbb0e12394aa435fed271435751210936abdc34cf149284360d348/AliasSimulation.lean) |
+| `no_reachable_literal_prepare` | [AliasObstruction.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/7d08dec17db87752eab153a28fbc9f75933a44b0cb57669ed823113f6ca78778/AliasObstruction.lean) |
+| `trace_simulation` | [AliasSimulation.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/612541253cdbb0e12394aa435fed271435751210936abdc34cf149284360d348/AliasSimulation.lean) |
 
-Scientific narrative: [RESULTS.md](../../source-store/0ca71bec66a49f143354ad9107b31068766ff4bdfaaffd5f2143b347048dca44/RESULTS.md).
+Scientific narrative: [RESULTS.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0ca71bec66a49f143354ad9107b31068766ff4bdfaaffd5f2143b347048dca44/RESULTS.md).
 
-Original scoped review: [MODEL_V1_REVIEW.md](../../source-store/b80ee984272f34b9956797f5418242f434aa0d286d13ba075a9924400c97e5a5/MODEL_V1_REVIEW.md), [SIMULATION_V1_REVIEW.md](../../source-store/4d05b715f32722fe75cf0479ff8b77dab048fe2d3818291e706e0c6e5e29bb4a/SIMULATION_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [MODEL_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b80ee984272f34b9956797f5418242f434aa0d286d13ba075a9924400c97e5a5/MODEL_V1_REVIEW.md), [SIMULATION_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/4d05b715f32722fe75cf0479ff8b77dab048fe2d3818291e706e0c6e5e29bb4a/SIMULATION_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -368,13 +368,13 @@ Preserved obligation associations: `U14`. Reverse permission implication fails; 
 
 | Declaration | Exact source |
 | --- | --- |
-| `finite_history_admission` | [AliasTyped.lean](../../source-store/61df10a0ad98bd550237dcaee33e2918c8f1415b9e2296d824fa9e26d124c6d5/AliasTyped.lean) |
-| `compiled_attempt_iff` | [AliasRuntime.lean](../../source-store/52088475e303e247a73746ee1d9936c373010bd973b31378c977dfe19dc1fa74/AliasRuntime.lean) |
-| `cancelled_compiled_attempt_rejected` | [AliasTypedWitness.lean](../../source-store/551eca9b5201b8facfc8d46cdcd9f6d28f77fbad7710761bf9ce6f316b0f0da1/AliasTypedWitness.lean) |
+| `finite_history_admission` | [AliasTyped.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/61df10a0ad98bd550237dcaee33e2918c8f1415b9e2296d824fa9e26d124c6d5/AliasTyped.lean) |
+| `compiled_attempt_iff` | [AliasRuntime.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/52088475e303e247a73746ee1d9936c373010bd973b31378c977dfe19dc1fa74/AliasRuntime.lean) |
+| `cancelled_compiled_attempt_rejected` | [AliasTypedWitness.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/551eca9b5201b8facfc8d46cdcd9f6d28f77fbad7710761bf9ce6f316b0f0da1/AliasTypedWitness.lean) |
 
-Scientific narrative: [RESULTS.md](../../source-store/0ca71bec66a49f143354ad9107b31068766ff4bdfaaffd5f2143b347048dca44/RESULTS.md).
+Scientific narrative: [RESULTS.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/0ca71bec66a49f143354ad9107b31068766ff4bdfaaffd5f2143b347048dca44/RESULTS.md).
 
-Original scoped review: [TYPED_V1_REVIEW.md](../../source-store/a59f02cfc93afbf8655b4345a72d0d2102f3be6f013b8ffbe9a44421ad68f1c4/TYPED_V1_REVIEW.md), [PUBLIC_ACCEPTANCE.md](../../source-store/8d0d5c3934128136fbd69b70b8a0669fe055e5eb005797e25269a69157361657/PUBLIC_ACCEPTANCE.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [TYPED_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/a59f02cfc93afbf8655b4345a72d0d2102f3be6f013b8ffbe9a44421ad68f1c4/TYPED_V1_REVIEW.md), [PUBLIC_ACCEPTANCE.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/8d0d5c3934128136fbd69b70b8a0669fe055e5eb005797e25269a69157361657/PUBLIC_ACCEPTANCE.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -406,12 +406,12 @@ Preserved obligation associations: `U04`, `U14`. One ABC rule installation with 
 
 | Declaration | Exact source |
 | --- | --- |
-| `seven_protected_window_progress` | [WindowProgress.lean](../../source-store/e77ba7d705231040c4abf8f3f4776e9bf09ae9d502502720fd272cb338675e2e/WindowProgress.lean) |
-| `uniform_unknown_world_installation` | [ProgressWitness.lean](../../source-store/50098a95fd5af226f7855dd84ccb2cc5a9bb07dfc57c93e877f07316e4ecf645/ProgressWitness.lean) |
+| `seven_protected_window_progress` | [WindowProgress.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/e77ba7d705231040c4abf8f3f4776e9bf09ae9d502502720fd272cb338675e2e/WindowProgress.lean) |
+| `uniform_unknown_world_installation` | [ProgressWitness.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/50098a95fd5af226f7855dd84ccb2cc5a9bb07dfc57c93e877f07316e4ecf645/ProgressWitness.lean) |
 
-Scientific narrative: [ARGUMENT.md](../../source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](../../source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
+Scientific narrative: [ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
 
-Original scoped review: [CORE_V1_REVIEW.md](../../source-store/38372d1f743fe0c4fa3ef4d214ee776e828b62aeea9b13d6d6769fe0b9f9a1bf/CORE_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [CORE_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/38372d1f743fe0c4fa3ef4d214ee776e828b62aeea9b13d6d6769fe0b9f9a1bf/CORE_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -441,12 +441,12 @@ Preserved obligation associations: `U07`, `U14`. Noncomputable/classical referen
 
 | Declaration | Exact source |
 | --- | --- |
-| `first_twenty_actual_program` | [ControllerWorstCase.lean](../../source-store/6772e1b6852b62b28179e276cd0ab779b810fff0e013d58307b446623c776847/ControllerWorstCase.lean) |
-| `twenty_one_attained` | [ControllerWorstCase.lean](../../source-store/6772e1b6852b62b28179e276cd0ab779b810fff0e013d58307b446623c776847/ControllerWorstCase.lean) |
+| `first_twenty_actual_program` | [ControllerWorstCase.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6772e1b6852b62b28179e276cd0ab779b810fff0e013d58307b446623c776847/ControllerWorstCase.lean) |
+| `twenty_one_attained` | [ControllerWorstCase.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/6772e1b6852b62b28179e276cd0ab779b810fff0e013d58307b446623c776847/ControllerWorstCase.lean) |
 
-Scientific narrative: [ARGUMENT.md](../../source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](../../source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
+Scientific narrative: [ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
 
-Original scoped review: [SHARPNESS_V1_REVIEW.md](../../source-store/35c2fd015a6b1bd5dd4e886f628be990b934151683074f2c19c66077d7072d1d/SHARPNESS_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [SHARPNESS_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/35c2fd015a6b1bd5dd4e886f628be990b934151683074f2c19c66077d7072d1d/SHARPNESS_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 
@@ -478,12 +478,12 @@ Preserved obligation associations: `U07`, `U14`. Fixed-order/world sharpness is 
 
 | Declaration | Exact source |
 | --- | --- |
-| `finite_weave_erasure` | [BadStoreErasure.lean](../../source-store/d24e15ad5a890aca297fd3ef7b8ea6246c97241d9797714720d51bfd0eb44fdd/BadStoreErasure.lean) |
-| `every_woven_installation_has_exact_effect` | [BadStoreErasure.lean](../../source-store/d24e15ad5a890aca297fd3ef7b8ea6246c97241d9797714720d51bfd0eb44fdd/BadStoreErasure.lean) |
+| `finite_weave_erasure` | [BadStoreErasure.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d24e15ad5a890aca297fd3ef7b8ea6246c97241d9797714720d51bfd0eb44fdd/BadStoreErasure.lean) |
+| `every_woven_installation_has_exact_effect` | [BadStoreErasure.lean](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/d24e15ad5a890aca297fd3ef7b8ea6246c97241d9797714720d51bfd0eb44fdd/BadStoreErasure.lean) |
 
-Scientific narrative: [ARGUMENT.md](../../source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](../../source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
+Scientific narrative: [ARGUMENT.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/b10874ca3f4e19c151944b91e2824b661af48d94e51bdd4013b1e8950dcf571d/ARGUMENT.md), [EXECUTION_CLARIFICATION.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/ac522e04a17cd99459c265883df2253716cf0ccd0779b1bd748fd0c0a2783f14/EXECUTION_CLARIFICATION.md).
 
-Original scoped review: [CORRUPTION_V1_REVIEW.md](../../source-store/dc86cb946b650981969da124d5b7b5e902da39c924b174cb4da843d309922e7e/CORRUPTION_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
+Original scoped review: [CORRUPTION_V1_REVIEW.md](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5-successors/source-store/dc86cb946b650981969da124d5b7b5e902da39c924b174cb4da843d309922e7e/CORRUPTION_V1_REVIEW.md). These links identify the original review objects; this guide performs no new independent correctness review.
 
 Recorded evidence: inherited **KERNEL_DECLARED_SUITE**; fresh **QUALIFIED_DECLARED_SUITE**; claim scope **DECLARED_SUITE**; research disposition **CANDIDATE**. The external actual-world, normative, replication, specialist, novelty and terminology-adoption warrants are not established.
 

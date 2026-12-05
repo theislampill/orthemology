@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-21 · **Authority:** R7C owner authorization (Opus candidate pass) · **Status:** proposed-candidate · **Reopens nothing:** Decisions 0001–0025 stand.
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE.
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main).
 
 ## Problem
 

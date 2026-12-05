@@ -45,11 +45,10 @@ A scoped randomized lower bound of order `(m-t+1)(n-t+1)` survives the historica
 
 ## Executable evidence and count reconciliation
 
-An exact V8 result file with SHA-256
+An exact V8 result file with historical payload SHA-256
 `267cc7c06efd844408f3aca9833c3ea56dbe416a0898d065bcaf65f330fc2bfd`
-records 29 parameter triples, covering rectangles with at most 12 edges. For
-every listed case, exact minimax depth and row-scan worst-case depth both equal
-the displayed formula.
+(indexed in the archival public wrapper `docs/project-closure/ar8r-v11/theorems/candidate-1-small-case-results.json` at commit `a7ff0e33d1a2`, Git blob `50eb9769eefbe8d5af4a6bed8f069406d47c8b7f`)
+explicitly records **`29` ordered parameter triples** $(m, n, t)$ covering the bounded grid $1 \le m \le 4$, $1 \le n \le 5$, $mn \le 12$, $1 \le t \le \min(m, n)$ (`5` triples for $m = 1$ with $n = 1\dots 5$, `9` for $m = 2$, `9` for $m = 3$, and `6` for $m = 4$—including the $1\times 1$ case $(1,1,1)$ and both $(m, n, t)$ and $(n, m, t)$ transpose pairs for $m, n \le 4$, while omitting $1\times 6\dots 1\times 12$, $2\times 6$, and $5\times 1, 5\times 2$). By contrast, enumerating distinct **unordered** rectangle shapes with $1 \le m \le n$, $mn \le 12$, $1 \le t \le m$ yields **`28` unordered triples** (`27` strictly multi-edge cases plus $(1,1,1)$). For every listed case in the V8 record, exact minimax depth and row-scan worst-case depth both equal the displayed formula.
 
 The later exact PMR-001 dossier separately describes a historical 26-instance
 check and does not expose the executable bytes in that packet. The 26- and

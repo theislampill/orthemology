@@ -218,7 +218,7 @@ claims:
   source: Qur'an, Uthmani text; registry references/quran-loci.yaml
   source_type: primary scripture
   doi: null
-  locus_exact: all 29 ayat enumerated in references/quran-loci.yaml
+  locus_exact: all 26 entries (31 ayat) enumerated in references/quran-loci.yaml
   status: PRIMARY_TEXT_EXACT
   verification_date: 2026-07-20
   wording_directly_checked: true

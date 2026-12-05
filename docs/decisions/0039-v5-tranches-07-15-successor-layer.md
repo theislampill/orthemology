@@ -81,7 +81,7 @@ Add an authored successor block in `docs/current-state.yaml`. The preserved
 Sixth block, including its prospective Seventh field, remains explicitly
 historical. Current navigation points to the
 [successor guide](../architecture/V5-RESEARCH-SUCCESSORS-07-15.md) and the
-[source/evidence index](../provenance/v5-successors/README.md).
+[source/evidence index](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/README.md).
 
 Keep all existing workflow commands and pinned environments. Add deterministic
 offline successor integrity and rejection tests in normal and optimized Python.

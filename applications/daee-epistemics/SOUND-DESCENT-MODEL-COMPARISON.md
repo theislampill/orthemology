@@ -1,7 +1,6 @@
 # Sound descent: G0 / G1 / G2 model comparison
 
-**Status:** DRAFT — application-level adjudication (Decision 0025). OPUS CANDIDATE
-— REQUIRES FRESH FABLE REVIEW BEFORE MERGE. daee statements pinned to commit
+**Status:** DRAFT — application-level adjudication (Decision 0025). HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). daee statements pinned to commit
 `c86b3c6673147b8802fe222373a165a37d4d24a8`. No empirical or theological claim.
 
 daee uses gradient/field vocabulary, but **its own formalism bounds it**: $\nabla$

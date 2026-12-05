@@ -1,7 +1,6 @@
 # Meta-noetic memetics and dynamic orthing
 
-**Status:** DRAFT — application-level extension (Decision 0025). OPUS CANDIDATE —
-REQUIRES FRESH FABLE REVIEW BEFORE MERGE. daee statements pinned to commit
+**Status:** DRAFT — application-level extension (Decision 0025). HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). daee statements pinned to commit
 `c86b3c6673147b8802fe222373a165a37d4d24a8`. Status layers: **[direct]** daee says
 it; **[crosswalk]** this project's typed reading; **[creed-internal]** a claim the
 daee analysis presupposes. **No empirical or theological claim; asserts no soul

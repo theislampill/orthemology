@@ -75,12 +75,36 @@ def main():
     req(F(43, 140) - F(351, 1000) == -F(307, 7000), "first lower identity")
     req(F(21, 400) - F(37, 500) == -F(43, 2000), "second lower identity")
     req(F(7, 100) - F(1, 25) == F(3, 100), "third upper identity")
-    upper = max(F(1, 35) + F(1, 500), F(7, 200) + F(1, 500), F(3, 100) + F(1, 500))
+    # Pure-Fraction interval-1 certificate over ALL of [0, pi/3] (x = t/2 in [0, pi/3]).
+    # Exact discrepancy D(x) = (1 - (4/5)*sin(x)) - exp(-x) = p(x) + R(x), where
+    # p(x) = (1/5)*x - (1/2)*x^2 + (3/10)*x^3 and the tail pairs for m >= 2 satisfy
+    # -x^(2m)/(2m)! + (1 - (4/5)*(-1)^m)*x^(2m+1)/(2m+1)! <= -x^(2m)/(2m)! * (1 - 9*x/(5*(2m+1))).
+    # Certify [0, X_HI] strictly encloses [0, pi_hi/3] and every tail pair is <= 0 on [0, X_HI],
+    # establishing D(x) <= p(x) < 1/35 across all of [0, pi/3].
+    n_cells = 282
+    step_den = 256
+    x_hi = F(n_cells, step_den)
+    req(x_hi > pi_hi / 3, "interval 1 grid covers [0, pi/3]")
+    req(F(1, 24) > x_hi * F(1, 600), "m=2 alternating tail nonpositive on [0, x_hi]")
+    req(F(9, 25) * x_hi < 1, "all m>=2 paired tails nonpositive on [0, x_hi]")
+    i1_max_cell_hi = F(0)
+    for k in range(n_cells):
+        a = F(k, step_den)
+        b = F(k + 1, step_den)
+        cell_hi = F(1, 5) * b - F(1, 2) * (a**2) + F(3, 10) * (b**3)
+        req(cell_hi < F(1, 35), f"first interval cell {k}")
+        if cell_hi > i1_max_cell_hi:
+            i1_max_cell_hi = cell_hi
+    i1_bound = F(1, 35)
+    upper = max(i1_bound + F(1, 500), F(7, 200) + F(1, 500), F(3, 100) + F(1, 500))
     req(upper == F(37, 1000) < F(307, 7000) < F(23, 500), "uniform margin")
     print(
         json.dumps(
             {
                 "status": "PASS",
+                "first_interval_domain": f"[0, {x_hi}]",
+                "first_interval_cells": n_cells,
+                "first_interval_max_upper": str(i1_max_cell_hi),
                 "second_interval_cells": rows,
                 "positive_bound": str(upper),
                 "absolute_strict_bound": str(F(307, 7000)),

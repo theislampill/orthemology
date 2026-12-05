@@ -126,7 +126,7 @@ $$
 $$
 \{0\} \cup \left\{e > 0 : e_i \ge \eta\|e\|\ \forall i,\ \#\{i : e_i = \eta\|e\|\} \le 1\right\}
 $$
-(nonclosed because two active boundary faces force incompatible commands via the symmetric adverse turning block with eigenvalues $\ell, u$ and entries $h = 2\ell u/(\ell+u) = \rho\cos\alpha$, $d_0 = (u-\ell)\rho/(\ell+u) = \rho\sin\alpha$, $\rho=\sqrt{\ell u}$). At $2\alpha \ge r_n$, only $\{0\}$ wins; at $u = \ell$, every point wins via $q=e$. *Scope limit:* Independently qualified **only** for autonomous locally Lipschitz state feedback (not memory/clock-augmented or discontinuous policies).
+(nonclosed because two active boundary faces force incompatible commands via the symmetric adverse turning block with eigenvalues $\ell, u$ and entries $(1,1)\colon h = 2\ell u/(\ell+u) = \rho\cos\alpha$, off-diagonal $d_0 = (u-\ell)\rho/(\ell+u) = \rho\sin\alpha$, and $(2,2)\colon (\ell^2 + u^2)/(\ell + u)$, where $\rho=\sqrt{\ell u}$). At $2\alpha \ge r_n$, only $\{0\}$ wins; at $u = \ell$, every point wins via $q=e$. *Scope limit:* Independently qualified **only** for autonomous locally Lipschitz state feedback (not memory/clock-augmented or discontinuous policies).
 - **Hybrid Target Recalibration (`ROUND3_HYBRID_RECEIVING`):** At a source-witnessed target recalibration $b^- \mapsto b^+$ with unchanged physical state $x$, the error jumps by $e^+ = x - b^+ = e^- + (b^- - b^+)$. Even a **componentwise decrease** in $|e_i|$ can push $e^+$ outside the nonclosed winning cone above, destroying the restoration guarantee unless the post-jump $e^+$ is re-certified in the successor basin; furthermore, real context change at a new epoch and correction of a mistaken estimate of a fixed world remain epistemically distinct.
 
 ---
