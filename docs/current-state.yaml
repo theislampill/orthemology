@@ -121,11 +121,11 @@ authored:
       draft; comparative positions accurately sourced; not a neutral theological conclusion
     terminology: v2 instrument READY_FOR_HUMAN_MATCHING_REVIEW (Decision 0018), not run; no term adopted
     empirical: designed public experiment packets not run / open; one separately classified historical
-      internal synthetic AR8R pilot is negative at its tested evidential class and supplies no external
-      framework-validation credit
+      internal synthetic Restoration-Programme pilot is negative at its tested evidential class and supplies
+      no external framework-validation credit
     pdfs: reproducibly built and visually inspected draft artifacts
     legal_publication: open on license, identity, peer review, and external submission
-  ar8r_v11_task7:
+  restoration-programme_v11_task7:
     status: RECONCILIATION_EXPANDED_VALIDATION_AND_INDEPENDENT_REVIEW_REQUIRED
     exact_deferred_source_files: 24
     exact_deferred_source_bytes: 84163
@@ -140,7 +140,7 @@ authored:
     integrated_champion: NO_INTEGRATED_CHAMPION
     meniscus: MENISCUS_NOT_REACHED
     natural_closure: NATURAL_CLOSURE_NOT_REACHED
-  ar8r_v11_task7a:
+  restoration-programme_v11_task7a:
     status: OWNER_PROGRAM_CHARTER_RECORDED_VALIDATION_AND_REREVIEW_REQUIRED
     charter_sha256: f4245d44e79e50c9fbef9173ee22e50795a08b02c027059d4abbae2aef15a0c8
     charter_bytes: 76682
@@ -156,9 +156,9 @@ authored:
     meniscus: MENISCUS_NOT_REACHED
     natural_closure: NATURAL_CLOSURE_NOT_REACHED
 derived:
-  source_tree_digest: d4f239f11445dcf2fc0670374696382f9aa786bf9e15c638d5cbc04f47d3e565
+  source_tree_digest: 5595c81e423d6440f135c88469145b6321e97c5e4c703ba20851f9c9fad1960c
   source_tree_digest_policy: docs/project-state-inputs.yaml
-  tracked_files: 16103
+  tracked_files: 1028
   decision_ids:
   - '0001'
   - '0002'
@@ -200,7 +200,8 @@ derived:
   - 0038
   - 0039
   - '0040'
-  decision_count: 40
+  - '0041'
+  decision_count: 41
   schemas:
   - activation-contract-fixtures.schema.json
   - activation-contract.schema.json
@@ -238,19 +239,11 @@ derived:
   validator_scripts:
   - audit_terminology_matching.py
   - derive_reqpath.py
-  - validate_ar8r_codex_corpus_synthesis_v14.py
-  - validate_ar8r_external_challenges.py
-  - validate_ar8r_reconciliation.py
-  - validate_ar8r_recovery.py
-  - validate_ar8r_six_lane_v14_intake.py
   - validate_argument_map.py
   - validate_arxiv_source_package.py
-  - validate_candidate_provenance.py
-  - validate_candidate_state.py
   - validate_claim_reasoning_paths.py
   - validate_claim_sources.py
   - validate_companion_references.py
-  - validate_continuation_successor.py
   - validate_corrective_transition.py
   - validate_cross_document_consistency.py
   - validate_cross_record_semantics.py
@@ -264,8 +257,6 @@ derived:
   - validate_evidence_boundary.py
   - validate_experiment_methods.py
   - validate_experiment_readiness.py
-  - validate_fable_r1_claim_language.py
-  - validate_internal_references.py
   - validate_latent_state_fixtures.py
   - validate_latex_sources.py
   - validate_layer_map.py
@@ -278,17 +269,11 @@ derived:
   - validate_noetic_targets.py
   - validate_notation.py
   - validate_pdf_math.py
-  - validate_pmr007_deep_bk_public_snapshot.py
-  - validate_pmr007_deep_bv_semantic_reissue.py
-  - validate_pmr007_deep_bw_cj_semantic_reissue.py
   - validate_public_readiness.py
   - validate_publication_profile.py
   - validate_quran_loci.py
-  - validate_r7e_llm_witness.py
   - validate_reason_fixtures.py
-  - validate_recursive_mutations.py
   - validate_repo.py
-  - validate_research_continuations.py
   - validate_review_state.py
   - validate_schemas.py
   - validate_semantic_operator_contract.py
@@ -296,12 +281,10 @@ derived:
   - validate_source_status.py
   - validate_sourcing_state.py
   - validate_state_convergence.py
-  - validate_t20_v6_projection.py
   - validate_terminology_etymology.py
   - validate_type_token_semantics.py
-  - validate_v5_successors.py
   - validate_verdict_semantics.py
-  validator_count: 65
+  validator_count: 47
   fixture_counts:
     verdict: 7
     reason: 8

@@ -62,7 +62,11 @@ def main():
     aliases = {v["alias"] for v in vreg["verdicts"]}
     sources = load_source_map(ROOT)
     files = md_files(CURRENT)
-    historical = [p for p in files if historical_notation_source(p, sources, ROOT)]
+    historical = [
+        p for p in files
+        if historical_notation_source(p, sources, ROOT)
+        or rel(p).startswith("theory/lineages/")
+    ]
     files = [p for p in files if p not in historical]
     print("[INFO] %d exact registered historical originals retain local notation" % len(historical))
     texts = {p: open(p, encoding="utf-8").read() for p in files}

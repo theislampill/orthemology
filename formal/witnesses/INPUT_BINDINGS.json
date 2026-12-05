@@ -1,0 +1,6 @@
+{
+  "inputs/valid-initial-partial-escape-RESULT.md": "c6dc162591a6827b8ae09a3b0be902ee53573435ae5b4f4ecfb1fc66ed835ada",
+  "inputs/valid-initial-escape-effectivity-RESULT.md": "aff8999b9d070355d6ea4712f99ecb7d635480cacc4821794534c71e4272a18e",
+  "inputs/full-polynomial-moment-countermodel-PROOF.md": "08fdec67591a4a0639fa4ca721293bd8c480ec405dcd1a7c5a08d3244aa84c80",
+  "countermodel.py": "7cc30cf19b820541630eb55b0a9305c4e1b707630f7b1ded1b4bff61f69e403b"
+}

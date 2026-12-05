@@ -1,3 +1,0 @@
-PASS 616 exact controls
-Python 3.12.14
-SymPy 1.14.0

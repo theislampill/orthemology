@@ -1,3 +1,5 @@
+> **Reviewed Current Successor Notice (Issue #38 §3.3 Option B):** This file preserves the complete text and arguments of the historical lineage edition (unmodified baseline Git blob `c094a9c44fae26484426df67ac5afd9e2190eb4d` at commit `a7ff0e33`), updating only trailing bibliography path citations to remove deprecated organizational labels and bind exact Git blob identities.
+
 ---
 title: "Graded Representations, Witnessed Revision, and Inquiry Landscapes"
 subtitle: "A conditional mathematical extension of Orthemology"
@@ -1100,9 +1102,9 @@ Their paths identify public sources; the present package does not redistribute a
 
 **[R2] Orthemology, notation registry.** `docs/notation-registry.yaml`. Inspected symbol registry and relevant render entries. Git blob: `6964d65a613d9687d8c00a07b1826fff60e8b70d`. [Pinned source](https://github.com/theislampill/orthemology/blob/f50dc1aee52356cc6adbef342387576b02afc124/docs/notation-registry.yaml).
 
-**[R3] Orthemology, AR8R-T300.** *Lower-order alignment can be blind to causal restoration*. `docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md`. Exact parity construction and scope restrictions. Git blob: `d13c504037255a6bd1a0a8c8d10aa3c6ae7baf3d`. [Pinned source](https://github.com/theislampill/orthemology/blob/f50dc1aee52356cc6adbef342387576b02afc124/docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md).
+**[R3] Orthemology, T300.** *Lower-order alignment can be blind to causal restoration*. Consolidated current owner: `studies/restoration/lower-order-alignment-blind-restoration.md`; historical baseline edition at commit `a7ff0e33` / pinned head `f50dc1aee52356cc6adbef342387576b02afc124`, Git blob: `d13c504037255a6bd1a0a8c8d10aa3c6ae7baf3d`. Exact parity construction and scope restrictions.
 
-**[R4] Orthemology, tensor programme.** *Tensor representations and the Bitter Lesson challenger*. `docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md`. Representation/ontology boundary, distinct controller and representation labels, and unresolved experiment-arm specification. Git blob: `73c1c3dc54d4f3a8ed8358029c492984eab1af87`. [Pinned source](https://github.com/theislampill/orthemology/blob/f50dc1aee52356cc6adbef342387576b02afc124/docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md).
+**[R4] Orthemology, tensor programme.** *Tensor representations and the Bitter Lesson challenger*. Consolidated current owner: `studies/restoration/fibre-factorization-synthesis-and-challenges.md` (§5.3, lines 289–293); historical baseline edition at commit `a7ff0e33` / pinned head `f50dc1aee52356cc6adbef342387576b02afc124`, Git blob: `73c1c3dc54d4f3a8ed8358029c492984eab1af87`. Representation/ontology boundary, distinct controller and representation labels, and unresolved experiment-arm specification.
 
 **[R5] Orthemology, Decision 0033.** *Governed corrective search and transition witness*. `docs/decisions/0033-governed-corrective-search-and-transition-witness.md`. No hidden obligation deletion, separate soundness and admissibility, and fast/slow revision discipline. Git blob: `66f1c9c1a2cda1678b835913e1268eec9345e675`. [Pinned source](https://github.com/theislampill/orthemology/blob/f50dc1aee52356cc6adbef342387576b02afc124/docs/decisions/0033-governed-corrective-search-and-transition-witness.md).
 
