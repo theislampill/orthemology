@@ -74,14 +74,13 @@ For citation identity and commit-specific references, follow [Citing this reposi
 
 ## Inspecting or exporting repaired T20 sources
 
-The [source recovery guide][recovery] documents the maintained resolver:
+Pre-consolidation T20 source-store bundles are preserved permanently in Git history at archival commit `a7ff0e33d1a299db640041c46b1af81ca70851f6`; see [docs/ARCHIVE-PROVENANCE.md](../ARCHIVE-PROVENANCE.md) and the [source recovery guide][recovery] for retrieval commands (the pre-consolidation `scripts/resolve_t20_v6_source.py` helper was retired during lossless consolidation and is preserved in `a7ff0e33d1a2`). To audit the active lossless consolidation ledger and formal library integrity on the current checkout, run:
 
 ```sh
-python -B scripts/resolve_t20_v6_source.py find tensor-realizability
-python -B scripts/resolve_t20_v6_source.py resolve 449a28007af5a4d372d95be4d8f961a3ac577e723760f7a352327a05d4b6e17a
+python -B scripts/verify_lossless_ledger.py
 ```
 
-These find and resolve the exact declared public source. They do not execute its proof or confer new scientific evidence. The guide also documents isolated formal-suite export and its pinned Lean/Mathlib requirements. Follow that actual source-recovery contract, rather than assuming a historical relative command refers to the current checkout.
+This verifies every consolidated row, formal-file import hygiene, and `0`-sorry status across the active tree. It does not execute proofs or confer new scientific evidence. Follow the actual source-recovery contract in `docs/ARCHIVE-PROVENANCE.md` rather than assuming a historical relative command refers to the current checkout.
 
 Held or unavailable identities remain held or unavailable. A public manifest row, transformed locator or archived command is not permission to reconstruct private research or pretend a missing historical execution was observed.
 
@@ -109,14 +108,13 @@ The reviewer adjudicates the recorded answers against the actual source passages
 
 <a id="checking-this-reader-pilot"></a>
 
-From the repository root, with the existing locked Python dependencies:
+From the repository root, with the existing locked Python dependencies (note: pre-consolidation `tests/test_reader_census.py`, `tests/test_reader_pilot.py`, and `scripts/check_reader_pilot.py` were retired at consolidation and are preserved in archival commit `a7ff0e33d1a2`; the active repository link, ledger, and experiment validators are below):
 
 ```sh
-python -B tests/test_reader_census.py
-python -B -O tests/test_reader_census.py
-python -B tests/test_reader_pilot.py
-python -B -O tests/test_reader_pilot.py
-python -B scripts/check_reader_pilot.py
+python -B scripts/check_consolidated_links.py
+python -B scripts/verify_lossless_ledger.py
+python -B scripts/validate_experiment_readiness.py
+python -B scripts/validate_experiment_methods.py
 ```
 
 These checks compare the crosswalk with the frozen candidate/owner population, bind exact sources, preserve composite and edition relationships, and reject specified omissions and mutations. A reader candidate must disposition every owner group and retain an existing catalogue anchor for every work. Compact support records must still expose actual primary sources and reading forms; anchor existence alone does not prove section-to-work identity. **They do not establish complete work coverage or semantic fidelity.** A misleading explanation with valid source links can still pass mechanical checks; source-based reader review is therefore required.
@@ -165,7 +163,7 @@ python scripts/make_manifest.py
 python scripts/generate_current_state.py --check
 python scripts/validate_current_state.py
 python scripts/validate_review_state.py
-python scripts/validate_internal_references.py
+python scripts/check_consolidated_links.py
 ```
 
 These are selected integration checks, not a substitute for the complete [.github/workflows/validate.yml][ci] contract. Preserve the authored state, existing scientific owners and all required gates. [Decision 0014][decision14] explains the source-digest and convergence rules. A passing pilot or a populated set of headings is not the final refactor.

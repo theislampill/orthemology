@@ -56,6 +56,16 @@ fibre defines the certificate unambiguously on the attained profile image.
 The theorem is retained as a bounded historical Restoration-Programme result. Repository inclusion
 records custody and scope; it does not create a new independent theorem origin.
 
+## Controlling `Fable-R1` Specification Erratum (`R-02` / `MED-16`)
+
+While the archival payload hashes above remain frozen verbatim, the kernel-checked Lean `4.32.2` audit (`Fable-R1`, detailed in [fibre-factorization-synthesis-and-challenges.md](fibre-factorization-synthesis-and-challenges.md#61-lean-4322-audit-of-t299-q0-and-v14-intake-repairs)) established four controlling specification clarifications (and explicitly withdrew a fifth):
+
+1. **`D1` — Stipulated Definition vs. Necessary-Only Reading:** Clauses 1–6 above must be read as a **stipulated iff definition** of $L_b$, not merely necessary conditions ($L_b \to \bigwedge_{i=1}^6 c_i$). Under a necessary-only reading, the complete matched profile $B^*$ is *not* sufficient by construction; the abstract factorization theorem (`Certifiable P l ↔ FibreConst P l`) remains valid in either reading, and the stipulated-definition reading restores sufficiency of $B^*$.
+2. **`D2` — Explicit `init` and `obs` Channel Maps:** Stating that before/after observations match on the causal/spontaneous twin requires explicit initial-state (`init`) and observation-channel (`obs`) maps; the twin claim is **channel-relative** (holds on target + disposition, fails if `obs` exposes $b$, and is vacuous if `obs` is coarser).
+3. **`D3` — Model/Background Typing:** The background coordinate $b$ must absorb model identity $(M_{\mathrm{cause}}, M_{\mathrm{spont}})$ as an explicit pair index.
+4. **`D4` — Withdrawn:** Round 1's claimed impossibility for unindexed $Q : \mathrm{St} \to \mathrm{Bool}$ was an artifact of discarding $b$ and is withdrawn.
+5. **`D5` — Operation-Branch Reread Argument:** Clause 4 (whole-field reread) evaluates on the operation branch $a = 1$ ($\operatorname{term}(1, b)$), matching $B^*$; evaluating across both $a \in \{0, 1\}$ breaks $B^*$ sufficiency.
+
 ## Exact repaired causal/spontaneous twin
 
 The repaired historical payload supplies two models that must remain distinct.

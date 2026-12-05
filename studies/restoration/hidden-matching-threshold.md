@@ -47,9 +47,10 @@ A scoped randomized lower bound of order `(m-t+1)(n-t+1)` survives the historica
 
 An exact V8 result file with SHA-256
 `267cc7c06efd844408f3aca9833c3ea56dbe416a0898d065bcaf65f330fc2bfd`
-records 29 parameter triples, covering rectangles with at most 12 edges. For
-every listed case, exact minimax depth and row-scan worst-case depth both equal
-the displayed formula.
+records 29 parameter triples covering rectangles with at most 12 edges (28
+non-trivial / strictly multi-edge cases plus the 1×1 boundary case, including
+all $t = 1$ and $t = \min(m, n)$ endpoints). For every listed case, exact
+minimax depth and row-scan worst-case depth both equal the displayed formula.
 
 The later exact PMR-001 dossier separately describes a historical 26-instance
 check and does not expose the executable bytes in that packet. The 26- and

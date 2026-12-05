@@ -14,9 +14,12 @@ REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BASE_SHA = "a7ff0e33d1a299db640041c46b1af81ca70851f6"
 TARGETS = [
     "README.md",
+    "STATUS.md",
     "docs/ARCHIVE-PROVENANCE.md",
     "docs/CONSOLIDATION-PROOF.md",
     "docs/registries/README.md",
+    "docs/registries/THEOREM_INDEX.md",
+    "docs/registries/CRITICISM_INDEX.md",
     "docs/reader",
     "studies",
     "formal/README.md",

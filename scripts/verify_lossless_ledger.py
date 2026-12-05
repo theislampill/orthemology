@@ -246,6 +246,10 @@ def main() -> int:
     lean_core_dir = os.path.join(REPO_ROOT, "formal", "lean-core")
     lean_core_count = 0
     unresolved_core_imports = []
+    core_blobs = {}
+    post_r0002_dups = []
+
+    STDLIB_ROOTS = {"Mathlib", "Std", "Init", "Lean", "Batteries", "Aesop", "Qq"}
 
     for root, _, files in os.walk(os.path.join(REPO_ROOT, "formal")):
         for f in files:
@@ -273,20 +277,34 @@ def main() -> int:
 
             if os.path.commonpath([os.path.abspath(root), os.path.abspath(lean_core_dir)]) == os.path.abspath(lean_core_dir):
                 lean_core_count += 1
+                core_blobs[blob_sha] = rel_p
                 if blob_sha not in base_lean_shas:
                     unmatched_core_blobs.append(rel_p)
                 for mod in LOCAL_IMPORT_RE.findall(txt):
-                    if mod.startswith(("Mathlib", "Std", "Init", "Lean", "Batteries", "Aesop", "Qq")):
+                    if mod.split(".")[0] in STDLIB_ROOTS:
                         continue
                     expected_mod_path = os.path.join(lean_core_dir, *mod.split(".")) + ".lean"
                     if not os.path.isfile(expected_mod_path):
                         unresolved_core_imports.append((rel_p, mod))
 
-    if bad_lean or injected_sorry or unmatched_core_blobs or unresolved_core_imports:
+    for sub in ("post-r0002-typed-continuity", "post-r0002-ground-handoff"):
+        sub_dir = os.path.join(REPO_ROOT, "formal", sub)
+        if not os.path.isdir(sub_dir):
+            continue
+        for f in sorted(os.listdir(sub_dir)):
+            if not f.endswith(".lean"):
+                continue
+            p = os.path.join(sub_dir, f)
+            raw = open(p, "rb").read()
+            blob_sha = git_blob_sha1(raw)
+            if blob_sha in core_blobs:
+                post_r0002_dups.append((f"formal/{sub}/{f}", core_blobs[blob_sha]))
+
+    if bad_lean or injected_sorry or unmatched_core_blobs or unresolved_core_imports or post_r0002_dups:
         print(
             f"FAIL: formal/ Lean checks failed: midfile_imports={len(bad_lean)}, "
             f"injected_sorry={len(injected_sorry)}, unmatched_core_blobs={len(unmatched_core_blobs)}, "
-            f"unresolved_core_imports={len(unresolved_core_imports)}"
+            f"unresolved_core_imports={len(unresolved_core_imports)}, post_r0002_dups={len(post_r0002_dups)}"
         )
         return 1
 

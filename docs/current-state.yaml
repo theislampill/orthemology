@@ -156,9 +156,9 @@ authored:
     meniscus: MENISCUS_NOT_REACHED
     natural_closure: NATURAL_CLOSURE_NOT_REACHED
 derived:
-  source_tree_digest: c3f9a750ed44ff84e2adb9858c7c2cb315d9da355bb2fa1a059b4d4192f457b4
+  source_tree_digest: 5fb176ada088a0d87e1105caa70cf5dd084785e6bd274a4808b22a3ab013b45c
   source_tree_digest_policy: docs/project-state-inputs.yaml
-  tracked_files: 1075
+  tracked_files: 1163
   decision_ids:
   - '0001'
   - '0002'

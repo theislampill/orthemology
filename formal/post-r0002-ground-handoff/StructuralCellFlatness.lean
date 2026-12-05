@@ -1,4 +1,4 @@
-import formal.footprint.FootprintReceiver
+import FootprintReceiver
 import CornerValueSupport
 
 /-!

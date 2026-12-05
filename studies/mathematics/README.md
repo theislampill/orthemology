@@ -17,12 +17,12 @@
 10. [Statistical Identification and Calibrated Inquiry](statistical-identification-and-calibrated-inquiry.md) — What final judgments identify, linked passive evidence, discrimination limits, and choosing informative inquiries.
 
 ## Tensor Moments, Geometry, Measure, and Continuation
-9. [Tensor Moments and Realizability](tensor-moments-and-realizability.md) — Finite channels, compact/unbounded moment records, scalar hierarchies, coercive polynomial energies, and null ideals.
-10. [Corrective Dynamics and Hidden Coordinates](corrective-dynamics-and-hidden-coordinates.md) — Time-dependent damping, cumulative control, sharp failure with hidden coordinates, and effective recovery.
-11. [Common Repair and Geometric Obstructions](common-repair-and-geometric-obstructions.md) — Dependency blocks, quadratic and smooth additive rigidity, minimax error bounds, joint truth restoration, and Taylor-invisible obstructions.
-12. [Measure, Computability, and Finite Warrant](measure-computability-and-finite-warrant.md) — Diffuse and atomic laws, arithmetical complexity, finite-state decision procedures, strict finite certificates, and effective access boundaries.
-13. [Physical Realisation and Robust Channels](physical-realisation-and-robust-channels.md) — Support changes, robust physical messages, bounded fluid-dynamics bridges, and boundary crossing.
-14. [Stateful Continuation and Viability](stateful-continuation-and-viability.md) — Exact/approximate continuation, robust stateful witnesses, compatible composition, viability, and falsifying tests.
+11. [Tensor Moments and Realizability](tensor-moments-and-realizability.md) — Finite channels, compact/unbounded moment records, scalar hierarchies, coercive polynomial energies, and null ideals.
+12. [Corrective Dynamics and Hidden Coordinates](corrective-dynamics-and-hidden-coordinates.md) — Time-dependent damping, cumulative control, sharp failure with hidden coordinates, and effective recovery.
+13. [Common Repair and Geometric Obstructions](common-repair-and-geometric-obstructions.md) — Dependency blocks, quadratic and smooth additive rigidity, minimax error bounds, joint truth restoration, and Taylor-invisible obstructions.
+14. [Measure, Computability, and Finite Warrant](measure-computability-and-finite-warrant.md) — Diffuse and atomic laws, arithmetical complexity, finite-state decision procedures, strict finite certificates, and effective access boundaries.
+15. [Physical Realisation and Robust Channels](physical-realisation-and-robust-channels.md) — Support changes, robust physical messages, bounded fluid-dynamics bridges, and boundary crossing.
+16. [Stateful Continuation and Viability](stateful-continuation-and-viability.md) — Exact/approximate continuation, robust stateful witnesses, compatible composition, viability, and falsifying tests.
 
 ## Second-Pass Syntheses (Information Geometry, Codebooks, and Operational Histories)
 17. [Information Geometry, Bregman Dynamics, and Uncovered TeX Lineages](information-geometry-and-bregman-dynamics.md) — Observation congruence, Chentsov-Fisher/Bregman geometry, ordered control tensors, and uncovered TeX lineages.

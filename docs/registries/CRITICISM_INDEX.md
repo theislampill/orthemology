@@ -89,4 +89,4 @@ Generated from the exact accepted A4T records. Landing grants no kernel, novelty
 | V4::V4-N11 | Equal token bytes in different engines could cross-authorise | REPAIRED |
 | V4::V4-N12 | Legacy isolated mutation copy omitted its new parser dependency | REPAIRED |
 
-Exact records: [reconciliation/CRITICISM_LINEAGE.jsonl](reconciliation/CRITICISM_LINEAGE.jsonl).
+Exact records: [CRITICISM_LINEAGE.jsonl (archival commit `a7ff0e33d1a2`)](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/reconciliation/CRITICISM_LINEAGE.jsonl).

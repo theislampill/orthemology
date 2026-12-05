@@ -41,10 +41,10 @@ FAILS = []
 
 # per-packet method contract: harness, analysis, endpoints-source, smoke
 GATE = {
-    "FCSP-2": {
-        "dir": "experiments/false-closure-selective-prediction-v2",
+    "FCSP-3": {
+        "dir": "experiments/false-closure-selective-prediction-v3",
         "harness": "harness/run_fcsp.py",
-        "analysis": "analysis/analyze_fcsp2.py",
+        "analysis": "analysis/analyze_fcsp3.py",
         "endpoints_yaml": "ENDPOINTS.yaml",
         "declared_endpoints": ["false_closure_rate", "aurc", "missed_residual_rate",
                                "appropriate_abstention_rate", "route_admissibility_accuracy",
@@ -52,10 +52,10 @@ GATE = {
                                "structure_overhead_ratio_on_controls",
                                "false_closure_worst_case_bound"],
     },
-    "ER-2": {
-        "dir": "experiments/episode-reification-v2",
+    "ER-3": {
+        "dir": "experiments/episode-reification-v3",
         "harness": "harness/run_er.py",
-        "analysis": "analysis/analyze_er2.py",
+        "analysis": "analysis/analyze_er3.py",
         "endpoints_yaml": None,
         "declared_endpoints": ["defect_discovery_contrast", "completion_correctness_contrast",
                                "traceability_rate", "e5_robustness_rate", "cost_ratio",
