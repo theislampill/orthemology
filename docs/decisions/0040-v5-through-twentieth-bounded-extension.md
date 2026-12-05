@@ -22,7 +22,7 @@ source identities. A cutoff is an upper bound, not an assertion that pending
 research is complete. Original evidence and review histories remain intact.
 The two owner-authorized T16 wording corrections are recorded with complete
 prior rows and exact source identities in the
-[fidelity history](../provenance/v5-successors/T20_FIDELITY_CORRECTIONS.json).
+[fidelity history](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-successors/T20_FIDELITY_CORRECTIONS.json).
 Only the conclusion and its dependent statement digests change. All 21 T16
 fresh-science fields remain `NOT_RUN`; no earlier status, receipt or review is
 upgraded.

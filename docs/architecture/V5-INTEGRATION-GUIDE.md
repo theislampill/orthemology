@@ -22,7 +22,7 @@ The current [core](../../theory/orthemic-core-formalization.md), [manuscript](..
 
 ## Historical argument sources
 
-Each source remains historical conditional argument evidence, not a new core definition or kernel-certified theorem. The [28-file disposition record](../provenance/v5-consolidation/HISTORICAL_DISPOSITIONS.json) is exhaustive.
+Each source remains historical conditional argument evidence, not a new core definition or kernel-certified theorem. The [28-file disposition record](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/HISTORICAL_DISPOSITIONS.json) is exhaustive.
 
 - [H-FORMALISATION](../../theory/lineages/h-formalisation/orthing_formalisation_v1.md)
 - [H-CONTINUATION](../../theory/lineages/h-continuation/continuation_complete_orthing.md)
@@ -33,9 +33,9 @@ Each source remains historical conditional argument evidence, not a new core def
 
 ## Modern executable and formal source
 
-The [native replay](../../experiments/orthemology-v5/README.md) contains the V4 reference implementation, unchanged tests, mutation checks, examples and unique Lean sources. The V5 mathematical texts are [CV-R](../../experiments/orthemology-v5/mathematics/REFINEMENT_CALCULUS.md), [CV-C](../../experiments/orthemology-v5/mathematics/DEFECT_COMPUTABILITY.md) and [CV-O](../../experiments/orthemology-v5/mathematics/ABSTRACT_OWOU.md). Formal candidates remain distinct from execution evidence and ordinary arguments.
+The [native replay](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/README.md) contains the V4 reference implementation, unchanged tests, mutation checks, examples and unique Lean sources. The V5 mathematical texts are [CV-R](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/REFINEMENT_CALCULUS.md), [CV-C](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/DEFECT_COMPUTABILITY.md) and [CV-O](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/experiments/orthemology-v5/mathematics/ABSTRACT_OWOU.md). Formal candidates remain distinct from execution evidence and ordinary arguments.
 
-The [theorem catalogue](../provenance/v5-consolidation/THEOREM_INDEX.md), [criticism catalogue](../provenance/v5-consolidation/CRITICISM_INDEX.md), [accepted concept crosswalk](../provenance/v5-consolidation/reconciliation/CONCEPT_CROSSWALK.jsonl) and [obligation record](../provenance/v5-consolidation/reconciliation/RECONCILED_OBLIGATIONS.json) preserve qualified IDs and statuses.
+The [theorem catalogue](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/THEOREM_INDEX.md), [criticism catalogue](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/CRITICISM_INDEX.md), [accepted concept crosswalk](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/reconciliation/CONCEPT_CROSSWALK.jsonl) and [obligation record](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/reconciliation/RECONCILED_OBLIGATIONS.json) preserve qualified IDs and statuses.
 
 ## Provenance, custody and generated artifacts
 
@@ -45,4 +45,4 @@ Retain existing copyright/licence and citation owner decisions. Preserve the cov
 
 All six governed PDFs and their source packages were regenerated from the reviewed source-preparation commit 1db15916a3965ccbba101969341bad4cb44ba22b and independently reproduced. The current source bindings are recorded in docs/publication-profile.yaml and docs/provenance/v5-consolidation/PUBLICATION_SOURCE_REVIEW.json. Original-PDF evidence remains historical in detached custody. Artifact reproduction grants no research, peer-review, release or publication-acceptance credit.
 
-Mapped native formal shadow results and exact original/derived source distinctions are in [FORMAL_SOURCE_AMENDMENT](../provenance/v5-consolidation/FORMAL_SOURCE_AMENDMENT.json). Historical A3F/A3G PARTIAL and all research limitations above are preserved.
+Mapped native formal shadow results and exact original/derived source distinctions are in [FORMAL_SOURCE_AMENDMENT](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-consolidation/FORMAL_SOURCE_AMENDMENT.json). Historical A3F/A3G PARTIAL and all research limitations above are preserved.

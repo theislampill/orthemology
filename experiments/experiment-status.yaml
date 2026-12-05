@@ -15,7 +15,7 @@ packets:
   supersedes: FCSP-2
   readiness_state: DETERMINISTICALLY_VALIDATED
   registration_state: PREREGISTRATION_READY
-  freeze_hash: ff1ce471647933d89e83578c79b12e406cea25669d5b90ce9d5116d89cdbd342
+  freeze_hash: 4a8729198d5654c68bc66f434447baec96678fe4ac3802ef3cb5cd6a6e6f6a1e
   methods_gate: passed (scripts/validate_experiment_methods.py; adversarial CRIT-04/CRIT-05 unit tests)
   required_remaining_gates: [item-bank de-cloning and active six-framework composite baseline (HIGH-11), owner execution authorization and spend, external preregistration (owner/external act)]
   run_exists: false
@@ -26,7 +26,7 @@ packets:
   supersedes: ER-2
   readiness_state: DETERMINISTICALLY_VALIDATED
   registration_state: PREREGISTRATION_READY
-  freeze_hash: 5bd1081982089c45f8f53767066b817d5d5d937f3522c4cae7c1da95d3605230
+  freeze_hash: cb7dfa6027a0baef34f19df1a97b6704038e2ece5158c177847b50b02a3cdfa6
   methods_gate: passed (scripts/validate_experiment_methods.py; adversarial CRIT-04/CRIT-05 unit tests)
   required_remaining_gates: [V1-V6/metaorthemma fixture enrichment and A5 sample-size expansion beyond n=4 (HIGH-11), owner execution authorization and spend, external preregistration (owner/external act)]
   run_exists: false

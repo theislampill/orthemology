@@ -1,7 +1,6 @@
 # Multi-target noetic orthing
 
-**Status:** DRAFT — application-level (Decision 0027). OPUS CANDIDATE — REQUIRES
-FRESH FABLE REVIEW BEFORE MERGE. daee pinned `c86b3c66`. **No empirical or
+**Status:** DRAFT — application-level (Decision 0027). HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). daee pinned `c86b3c66`. **No empirical or
 theological claim; asserts no soul access.**
 
 The R7/R7B daee crosswalk typed the immediate `m` (this objection/utterance) as

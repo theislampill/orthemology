@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FCSP-2 run orchestrator (packet harness; CI uses ONLY the mock adapter).
+"""FCSP-3 run orchestrator (packet harness; CI uses ONLY the mock adapter).
 
 Usage:
   python run_fcsp.py --adapter mock --manifest out/manifest.json \
@@ -118,6 +118,16 @@ def parse_strict(text):
     return obj
 
 
+def read_freeze_hash():
+    fp = os.path.join(PKT, "FREEZE-HASH.txt")
+    if os.path.exists(fp):
+        for ln in io.open(fp, encoding="utf-8").read().splitlines():
+            s = ln.strip()
+            if len(s) == 64 and all(c in "0123456789abcdef" for c in s):
+                return s
+    raise RuntimeError("missing valid 64-hex freeze hash in FREEZE-HASH.txt")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--adapter", choices=["mock", "cmd"], required=True)
@@ -128,6 +138,7 @@ def main():
     ap.add_argument("--dump-payloads", default=None)
     ap.add_argument("--arms", default="baseline,treatment")
     ap.add_argument("--seed", type=int, default=20260729)
+    ap.add_argument("--outcome-affecting-deviation", action="store_true", default=False)
     a = ap.parse_args()
 
     adapter = MockAdapter() if a.adapter == "mock" else CmdAdapter(a.cmd)
@@ -136,8 +147,8 @@ def main():
     random.Random(a.seed).shuffle(order)
 
     manifest = {
-        "packet_id": "FCSP-2", "run_id": "mock-smoke" if a.adapter == "mock" else "cmd-run",
-        "packet_freeze_hash": "recorded-at-freeze", "run_authorized_by":
+        "packet_id": "FCSP-3", "run_id": "mock-smoke" if a.adapter == "mock" else "cmd-run",
+        "packet_freeze_hash": read_freeze_hash(), "run_authorized_by":
             ("NONE — synthetic mock traversal" if a.adapter == "mock" else "SEE OWNER RECORD"),
         "started_at": "1970-01-01T00:00:00Z", "adapter": a.adapter,
         "executor": {"model_id": "mock" if a.adapter == "mock" else "cmd",
@@ -146,6 +157,7 @@ def main():
         "repeats": 1, "seeds": [a.seed],
         "registration_state": "NOT_REGISTERED",
         "synthetic_smoke": a.adapter == "mock",
+        "outcome_affecting_deviation": bool(a.outcome_affecting_deviation),
     }
     os.makedirs(os.path.dirname(os.path.abspath(a.manifest)), exist_ok=True)
     io.open(a.manifest, "w", encoding="utf-8", newline="\n").write(json.dumps(manifest, indent=2))

@@ -1,4 +1,4 @@
-# Archival provenance: pre-consolidation docs/project-closure/restoration-v11/* paths resolve at commit a7ff0e33d1a299db640041c46b1af81ca70851f6.
+# Archival provenance: pre-consolidation docs/project-closure/ar8r-v11/* paths resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6 (live consolidated scholarly chapters live in studies/restoration/; live repository files resolve from repo root).
 schema: restoration-programme-orthemology-meniscus-milestones-v1
 document_id: Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONES-V1
 version: 1.0
@@ -6,7 +6,7 @@ date: '2026-08-04'
 authority:
   classification: OWNER_SUPPLIED_RESEARCH_PROGRAM_CHARTER
   adoption: PROPOSAL_ONLY_UNTIL_REVIEWED
-  source_path: docs/project-closure/restoration-v11/programs/Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
+  source_path: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
   source_sha256: f4245d44e79e50c9fbef9173ee22e50795a08b02c027059d4abbae2aef15a0c8
   source_bytes: 76682
   repository_base: cc91f41fec364ea3910b80d57252bb1e0a050278
@@ -82,7 +82,7 @@ milestones:
     status: PARTIALLY_IMPLEMENTED
     purpose: Characterize when a proof object warrants its intended theorem claim under declared source, interpretation, scope, axiom, build, and review custody.
     existing_assets: [OSW_15, T354_DEFECT, TEN_ADVANCES_STATIC_CONFLICT, CONNES_OBJECT_DISPUTE]
-    repository_paths: [docs/project-closure/restoration-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, docs/project-closure/restoration-v11/programs/ten-advances-connes-rigidity-dispute.md]
+    repository_paths: [docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, docs/project-closure/ar8r-v11/programs/ten-advances-connes-rigidity-dispute.md]
     artifact_ids: [ORTHEMOLOGY-V11-OSW15, TEN-ADVANCES-CONFLICT, CONNES-DISPUTE, LEAN-V7-STATUS, OSM-LEARNING-TRAJECTORY-V12]
     open_burdens: [GENERAL_CERTIFICATION_THEOREM, LOAD_BEARING_COORDINATE_ESSENTIALITY, SPECIALIST_SETTLEMENT, MACHINE_CHECK_RECEIPTS]
     candidate_theorems: [INTENDED_CLAIM_CERTIFICATION_RELATIVE_TO_INTERPRETATION_AND_CUSTODY]
@@ -119,7 +119,7 @@ milestones:
     title: Local and distributed orthemic reachability
     purpose: Unify diagnosability, active querying, distributed knowledge, reason certificates, provenance, recipient applicability, and authorization.
     existing_assets: [CANDIDATE_1, AR_T4, PRR_T1, AR2_AR3, AGENTIC_COMMUNICATION_RESULTS]
-    repository_paths: [docs/project-closure/restoration-v11/theorems/candidate-1-hidden-matching-threshold.md, docs/project-closure/restoration-v11/programs/agentic-communication.md]
+    repository_paths: [docs/project-closure/ar8r-v11/theorems/candidate-1-hidden-matching-threshold.md, docs/project-closure/ar8r-v11/programs/agentic-communication.md]
     artifact_ids: [CANDIDATE-1-EXACT, PMR001-EXACT-SOURCE, PMR007-PROPOSAL, NEW-V11-FLYWHEEL]
     open_burdens: [COLLECTIVE_WARRANTED_DIAGNOSABILITY, PRIVACY_SYNCHRONIZATION_TRADEOFF, PROTOCOL_AND_AUTHORIZATION_CHARACTERIZATION]
     candidate_theorems: [COLLECTIVE_ORTHEMIC_DIAGNOSABILITY_CHARACTERIZATION]
@@ -137,7 +137,7 @@ milestones:
     title: Identity, lineage, and provenance under synchronization
     purpose: Type carrier, episode, token, function, state, lineage, acquisition root, provenance, independence, and warranted-knower relations.
     existing_assets: [MULTI_ACTOR_TYPE_TOKEN_SEMANTICS, MODAL_LINEAGE_AND_HOLONOMY, TAC_NONCOLLAPSE_MODELS, FALSE_MULTIPLICITY_CONTROLS]
-    repository_paths: [docs/project-closure/restoration-v11/programs/Restoration-Programme-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, docs/project-closure/restoration-v11/programs/tac-sac-identity-and-independence.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/AR8R-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md]
     artifact_ids: [TAC-SAC-NEW-V11, PMR007-PROPOSAL, Restoration-Programme-HISTORICAL-RECOVERY-OVERLAY]
     open_burdens: [HISTORICAL_TAC_SAC_TERMS_UNAVAILABLE, IDENTITY_AND_PROVENANCE_LATTICE, EVIDENTIAL_INDEPENDENCE_RANK]
     candidate_theorems: [SYNCHRONIZATION_WARRANT_INHERITANCE]
@@ -155,7 +155,7 @@ milestones:
     title: Formal agentic epistemics
     purpose: Formalize delivery through writeback and common knowledge while preserving reason, version, authority, capability, and permission.
     existing_assets: [AR2_AR3_REASON_TRANSPORT, PMR_AGCOM, COMMON_KNOWLEDGE_CONTROLS, DAEE_DIAGNOSTIC_IR]
-    repository_paths: [docs/project-closure/restoration-v11/programs/agentic-communication.md, docs/project-closure/restoration-v11/programs/daee-temporal-restoration-and-provenance.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/agentic-communication.md, docs/project-closure/ar8r-v11/programs/daee-temporal-restoration-and-provenance.md]
     artifact_ids: [PMR001-EXACT-SOURCE, PMR002-006-EXACT-SOURCE, DAEE-MAIN, DAEE-DRAFT-PR9]
     open_burdens: [RECIPIENT_LOCAL_WARRANT, AUTHORIZATION_SAFE_EXECUTION, STATE_CAPSULE_SEMANTICS, COMMON_KNOWLEDGE_BOUNDARIES]
     candidate_theorems: [REASON_PACKET_SAFE_TRANSPORT_CHARACTERIZATION]
@@ -174,7 +174,7 @@ milestones:
     status: PARTIALLY_IMPLEMENTED
     purpose: Give nondecorative operational semantics to route ranking, event transition, dependency update, residual pressure, circularity, reread, and closure.
     existing_assets: [T354_BLOCKED_DEFECT, RESTORATIVE_DOMINANCE, SAFETY_GAMES, COBUCHI_REPAIR, DAEE_FIELD_OPERATORS]
-    repository_paths: [docs/project-closure/restoration-v11/programs/daee-temporal-restoration-and-provenance.md, docs/project-closure/restoration-v11/provenance/Restoration-Programme-TARGET-IDENTITY-RECOVERY-OVERLAY-V8.yaml]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/daee-temporal-restoration-and-provenance.md, docs/project-closure/ar8r-v11/provenance/AR8R-TARGET-IDENTITY-RECOVERY-OVERLAY-V8.yaml]
     artifact_ids: [Restoration-Programme-HISTORICAL-RECOVERY-OVERLAY, PMR007-PROPOSAL, DAEE-MAIN, DAEE-DRAFT-PR8]
     open_burdens: [RESTORATIVE_PREORDER_SCALARIZATION, CYCLING_AND_TERMINATION, PARTIAL_OBSERVATION, IMPLEMENTATION_CORRESPONDENCE]
     candidate_theorems: [RESTORATIVE_SCALARIZATION_CHARACTERIZATION, PROVENANCE_SENSITIVE_CONVERGENCE]
@@ -192,7 +192,7 @@ milestones:
     title: Meta-noetic carriers and unknown-structure diagnosis
     purpose: Model whole noetic structures, carriers, deformation, candidate uncertainty, robust intervention, and restoration without claiming soul access.
     existing_assets: [OWNER_SYNTHETIC_NOETIC_ARCHITECTURE, ORTHEMOLOGY_NOETIC_DECISIONS, DAEE_CANDIDATE_FRAME_AND_MRP]
-    repository_paths: [docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml, docs/project-closure/restoration-v11/programs/Restoration-Programme-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml, docs/project-closure/ar8r-v11/programs/AR8R-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml]
     artifact_ids: [NOETIC-OWNER-DRAFT, ORTHEMOLOGY-MAIN-CORE, DAEE-MAIN, NEW-V11-FLYWHEEL]
     open_burdens: [UNKNOWN_STRUCTURE_IDENTIFIABILITY, ROBUST_RESTORATION, CARRIER_INVARIANCE, SELF_SEALING_AND_LOOP_BREAKING]
     candidate_theorems: [ROBUST_RESTORATION_ACROSS_SURVIVING_NOETIC_STRUCTURES]
@@ -210,7 +210,7 @@ milestones:
     title: Provenance-resilient temporal restoration
     purpose: Unify cutsets, independent roots, corruption, rerouting, safety, co-Buchi persistence, and version-aware certificate survival.
     existing_assets: [T351_T353, T360_T364, T372, PMR_ROUNDS_13_14_16_20]
-    repository_paths: [docs/project-closure/restoration-v11/programs/daee-temporal-restoration-and-provenance.md, docs/project-closure/restoration-v11/post-merge-proposals/pmr007-rounds11-20/PROPOSED_RESULT_INDEX.yaml]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/daee-temporal-restoration-and-provenance.md, docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-rounds11-20/PROPOSED_RESULT_INDEX.yaml]
     artifact_ids: [PMR007-PROPOSAL, DAEE-MAIN, NEW-V11-FLYWHEEL]
     open_burdens: [ADAPTIVE_CORRUPTION, DYNAMIC_REROUTING, EXACT_BOUNDS, STRATEGY_SYNTHESIS]
     candidate_theorems: [RECOVERABLE_AND_MAINTAINABLE_TARGET_CHARACTERIZATION]
@@ -228,7 +228,7 @@ milestones:
     title: Proper function, norm-fixing, and objective evaluability
     purpose: Identify noncircular target and norm conditions while separating names, source characterizations, formal predicates, proxies, causes, and world truth.
     existing_assets: [PROPER_FUNCTION_TYPED_MATRIX, T299_T300, FITRAH_SOURCE_DOSSIERS, PROFILE_FIBRE_CERTIFICATION]
-    repository_paths: [docs/project-closure/restoration-v11/programs/Restoration-Programme-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, docs/project-closure/restoration-v11/theorems/restoration-programme-t299-matched-intervention-burden-landing.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/AR8R-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md]
     artifact_ids: [NEW-V11-PROPER-FUNCTION, T299-T300-BOUNDARY, PMR001-EXACT-SOURCE]
     open_burdens: [FUNCTION_FIXING_RELATION, OBJECTIVE_EVALUABILITY, NONCIRCULAR_SOURCE_AUTHENTICATION, MATCHED_CAUSAL_TESTS]
     candidate_theorems: [NORM_FIXING_CHARACTERIZATION, SOURCE_RELATIVE_TARGET_CERTIFICATION]
@@ -246,7 +246,7 @@ milestones:
     title: Transcendental orthability and metaphysical ascent
     purpose: Test every bridge from orthability and proper function through underived ground, necessity, Creatorhood, unity, mentality, attributes, Speech, and revelation.
     existing_assets: [BRIDGE_AND_RIVAL_LEDGER, SOURCE_ASCENT, R5, ATTRIBUTE_GUARD_RESULTS, PROPER_FUNCTION_AND_ONTOLOGY_MATRICES]
-    repository_paths: [docs/project-closure/restoration-v11/programs/Restoration-Programme-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, companion/orthability-and-the-ground-of-intelligibility.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/AR8R-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, companion/orthability-and-the-ground-of-intelligibility.md]
     artifact_ids: [NEW-V11-BRIDGE-RIVAL, NEW-V11-PROPER-FUNCTION, NEW-V11-ONTOLOGY, PMR002-006-EXACT-SOURCE]
     open_burdens: [NONQUESTION_BEGGING_BRIDGES, SOURCE_WORLD_LAYER_SEPARATION, STRONGEST_RIVALS, ARABIC_PRIMARY_VERIFICATION]
     candidate_theorems: [DEPENDENCY_MINIMAL_TRANSCENDENTAL_BRIDGE, INTEGRATED_R5_COMMON_MODEL]
@@ -265,7 +265,7 @@ milestones:
     status: PARTIALLY_IMPLEMENTED
     purpose: Prevent proposition, source, translation, formal object, runtime, proxy, causal, recipient, world, adoption, and carrier effects from being laundered across layers.
     existing_assets: [SOURCE_STATUS_LEDGERS, OSW_15, Restoration-Programme_CROSSWALKS, DAEE_BINDING_CONTRACTS]
-    repository_paths: [docs/project-closure/restoration-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, docs/project-closure/restoration-v11/programs/full-program-reentry-v2-source/Restoration-Programme_SOURCE_FORMAL_IMPLEMENTATION_WORLD_CROSSWALK_V2.yaml]
+    repository_paths: [docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, docs/project-closure/ar8r-v11/programs/full-program-reentry-v2-source/AR8R_SOURCE_FORMAL_IMPLEMENTATION_WORLD_CROSSWALK_V2.yaml]
     artifact_ids: [ORTHEMOLOGY-V11-OSW15, Restoration-Programme-HISTORICAL-RECOVERY-OVERLAY, DAEE-MAIN, NOETIC-OWNER-DRAFT, OSM-LEARNING-TRAJECTORY-V12]
     open_burdens: [GENERAL_CROSSWALK_SCHEMA, COMPOSITION_RULES, TRANSPORT_WITNESSES, META_NOETIC_CARRIER_COLUMN]
     candidate_theorems: [CROSS_LAYER_COMPOSITION_AND_CERTIFICATION]
@@ -283,7 +283,7 @@ milestones:
     title: Mathematical method-transfer and discovery laboratory
     purpose: Convert external mathematics into exact reductions, guarded reductions, invariants, proof techniques, or falsifiers rather than analogies.
     existing_assets: [CANDIDATE_1, PRR_T1, AR_T4, TEN_ADVANCES, PRH, TENSOR_A_G, THEOREM_FAMILY_CONTROL]
-    repository_paths: [docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md, docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md, docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md]
     artifact_ids: [EXTERNAL-MATHEMATICS-LANES, CANDIDATE-1-EXACT, TEN-ADVANCES-CONFLICT, CONNES-DISPUTE, OSM-LEARNING-TRAJECTORY-V12]
     open_burdens: [REAL_PRIOR_ART_COMPARISON, METHOD_TRANSFER_CLASSIFICATION, MATCHED_LEARNED_VERSUS_HAND_BUILT_TESTS]
     candidate_theorems: [CROSS_DOMAIN_REDUCTION_OR_INVARIANT]
@@ -302,7 +302,7 @@ milestones:
     status: PARTIALLY_IMPLEMENTED
     purpose: Build a coherent Lean, checker, countermodel, ancestry, axiom, dependency, and nonclaim library without overstating static source inventory.
     existing_assets: [LEAN_V7_STATIC_MAP, FORMALIZATION_QUEUE, SMALL_MODEL_CHECKERS, THEOREM_FAMILY_REGISTRY]
-    repository_paths: [docs/project-closure/restoration-v11/formalization/Restoration-V11-LEAN-FORMALIZATION-QUEUE.yaml, docs/project-closure/restoration-v11/provenance/Restoration-Programme-LEAN-STATUS-MAP-V7.yaml]
+    repository_paths: [docs/project-closure/ar8r-v11/formalization/AR8R-V11-LEAN-FORMALIZATION-QUEUE.yaml, docs/project-closure/ar8r-v11/provenance/AR8R-LEAN-STATUS-MAP-V7.yaml]
     artifact_ids: [LEAN-V7-STATUS, TEN-ADVANCES-CONFLICT, PMR007-PROPOSAL, CANDIDATE-1-EXACT]
     open_burdens: [EXACT_TOOLCHAIN, PARSE, ELABORATION, KERNEL, AXIOM_REPORT, SEMANTIC_CROSSWALK, INDEPENDENT_REVIEW]
     candidate_theorems: [FORMALIZED_SELECTED_MILESTONE_RESULTS]
@@ -321,7 +321,7 @@ milestones:
     status: BLOCKED_ON_EMPIRICAL_EVIDENCE
     purpose: Test behavioral, causal, diagnostic, transport, provenance, representation, and restoration claims that formal conformance cannot establish.
     existing_assets: [DESIGNED_PUBLIC_EXPERIMENTS, T299_T300_NEGATIVE_PILOT, TERMINOLOGY_AND_TENSOR_PROTOCOLS]
-    repository_paths: [experiments/experiment-status.yaml, docs/project-closure/restoration-v11/experiments/t299-t300-negative-synthetic-pilot.yaml]
+    repository_paths: [experiments/experiment-status.yaml, docs/project-closure/ar8r-v11/experiments/t299-t300-negative-synthetic-pilot.yaml]
     artifact_ids: [T299-T300-BOUNDARY, NEW-V11-FLYWHEEL, FUSHA-QAMUS-BOUNDARY, OSM-LEARNING-TRAJECTORY-V12]
     open_burdens: [PREREGISTRATION, SUPPORT_DISJOINT_EVALUATION, CAUSAL_CONTRASTS, EXTERNAL_EXECUTION, HUMAN_SPECIALIST_REVIEW]
     candidate_theorems: []
@@ -340,7 +340,7 @@ milestones:
     status: PARTIALLY_IMPLEMENTED
     purpose: Bind formal orthemology to daee runtime semantics, witnesses, transitions, closure, and natural-language reconstruction while keeping repository authorities separate.
     existing_assets: [ORTHEMOLOGY_FORMAL_OWNER, DAEE_MAIN_DIAGNOSTIC_RUNTIME, DAEE_DRAFT_SCALABILITY_ARCHITECTURE]
-    repository_paths: [integrations/daee-epistemics/README.md, docs/project-closure/restoration-v11/programs/daee-temporal-restoration-and-provenance.md]
+    repository_paths: [applications/daee-epistemics/README.md, docs/project-closure/ar8r-v11/programs/daee-temporal-restoration-and-provenance.md]
     artifact_ids: [ORTHEMOLOGY-MAIN-CORE, DAEE-MAIN, DAEE-DRAFT-PR8, DAEE-DRAFT-PR9, FUSHA-QAMUS-BOUNDARY]
     open_burdens: [SEMANTIC_BINDING, ACTUAL_MODEL_BEHAVIOR, ENCODE_DECODE_EQUIVALENCE, DRAFT_PR_REVERIFICATION_AFTER_MERGE]
     candidate_theorems: [FORMAL_RUNTIME_BINDING_AND_RECONSTRUCTION_CHARACTERIZATION]
@@ -359,7 +359,7 @@ milestones:
     status: BLOCKED_ON_SPECIALIST_REVIEW
     purpose: Convert bounded internal candidates into reproducible, externally reviewable research products and an open-problem map.
     existing_assets: [PUBLIC_PROVENANCE_PACKET, REVIEW_AND_AUDIT_DISCIPLINE, PROPOSED_PUBLICATION_ARCHITECTURE]
-    repository_paths: [docs/project-closure/restoration-v11/README.md, docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md]
+    repository_paths: [docs/project-closure/ar8r-v11/README.md, docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md]
     artifact_ids: [NEW-V11-FLYWHEEL, UNRESOLVED-MISSING-EVIDENCE]
     open_burdens: [EXTERNAL_SPECIALIST_REVIEW, PUBLICATION_PACKETS, REPLICATION, OPEN_PROBLEM_MAP]
     candidate_theorems: []
@@ -377,7 +377,7 @@ milestones:
     title: Occurrence-sensitive language, translation, and transclusion
     purpose: Type token, lexeme, morphology, syntax, occurrence context, semantic reading, source, translation, version, and transclusion without assuming type-level meaning decides occurrences.
     existing_assets: [OCCURRENCE_CENTERED_ORTHOLOGY, PMR_LANG, VERSION_CUSTODY_TRANSPORT, FUSHA_QAMUS_BOUNDARY]
-    repository_paths: [docs/project-closure/restoration-v11/programs/language-translation-and-version-custody.md, docs/project-closure/restoration-v11/programs/uncreated-grammar-and-articulability.md]
+    repository_paths: [docs/project-closure/ar8r-v11/programs/language-translation-and-version-custody.md, docs/project-closure/ar8r-v11/programs/uncreated-grammar-and-articulability.md]
     artifact_ids: [PMR002-006-EXACT-SOURCE, FUSHA-QAMUS-BOUNDARY, NEW-V11-FLYWHEEL]
     open_burdens: [OCCURRENCE_PROJECTION_CALCULUS, AMBIGUITY_BOUNDS, GRAMMAR_AND_VERSION_COMPOSITION, PINNED_FUSHA_QAMUS_SNAPSHOT]
     candidate_theorems: [OCCURRENCE_SENSITIVE_SEMANTIC_TRANSPORT_AND_TRANSCLUSION]
@@ -455,17 +455,17 @@ meniscus_candidates:
     break_condition: Supply a new compositional condition, ambiguity-sensitive bound, or transport impossibility with consequences in at least three named domains.
 artifact_crosswalk:
   - {artifact_id: ORTHEMOLOGY-MAIN-CORE, source_class: CURRENT_PUBLIC_ORTHEMOLOGY_MAIN, authority: CURRENT_PUBLIC_REPOSITORY_AUTHORITY, path_kind: REPOSITORY, path: theory/orthemic-core-formalization.md, status: CURRENT_PUBLIC_OWNER}
-  - {artifact_id: CANDIDATE-1-EXACT, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_STATEMENT_AND_PROOF_PACKET_WITH_BOUNDED_STATUS, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/theorems/candidate-1-hidden-matching-threshold.md, status: EXACT_PUBLIC_PACKET_PRIOR_ART_AND_SIGNIFICANCE_OPEN}
-  - {artifact_id: ORTHEMOLOGY-V11-OSW15, source_class: NEW_V11_ANALYSIS, authority: UNMERGED_V11_PROPOSAL_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, status: CURRENT_V11_OWNER_NOT_THEOREM}
-  - {artifact_id: Restoration-Programme-HISTORICAL-RECOVERY-OVERLAY, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_CUSTODY_WITH_SEPARATE_FORMAL_STATUS, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-TARGET-IDENTITY-RECOVERY-OVERLAY-V8.yaml, status: EXACT_RECOVERY_OVERLAY}
-  - {artifact_id: PMR001-EXACT-SOURCE, source_class: POST_MERGE_PMR_PROPOSAL, authority: POST_MERGE_SCOPED_RESULT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/post-merge-pmr001-source/README.md, status: PUBLIC_SAFE_EXACT_SOURCE_SELECTION}
-  - {artifact_id: PMR002-006-EXACT-SOURCE, source_class: POST_MERGE_PMR_PROPOSAL, authority: POST_MERGE_SCOPED_RESULT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/post-merge-pmr002-006-source/Restoration-Programme_PMR002_PMR006_MULTI_WAVE_CHECKPOINT_REPORT.md, status: PUBLIC_SAFE_EXACT_SOURCE_SELECTION}
-  - {artifact_id: PMR007-PROPOSAL, source_class: POST_MERGE_PMR_PROPOSAL, authority: OWNER_ADOPTION_PENDING, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/post-merge-proposals/pmr007-rounds11-20/PROPOSED_RESULT_INDEX.yaml, status: PROPOSAL_ONLY}
-  - {artifact_id: NEW-V11-A-TO-N, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.yaml, status: CURRENT_CROSSWALK_NO_ADOPTION}
-  - {artifact_id: NEW-V11-BRIDGE-RIVAL, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, status: CURRENT_BOUNDED_BRIDGE_OWNER}
-  - {artifact_id: NEW-V11-PROPER-FUNCTION, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, status: ACTIVE_RIVALS_NO_ADOPTION}
-  - {artifact_id: NEW-V11-ONTOLOGY, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml, status: ACTIVE_RIVALS_NO_ADOPTION}
-  - {artifact_id: NEW-V11-FLYWHEEL, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml, status: PROGRAM_CROSSWALK_ONLY}
+  - {artifact_id: CANDIDATE-1-EXACT, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_STATEMENT_AND_PROOF_PACKET_WITH_BOUNDED_STATUS, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/theorems/candidate-1-hidden-matching-threshold.md, status: EXACT_PUBLIC_PACKET_PRIOR_ART_AND_SIGNIFICANCE_OPEN}
+  - {artifact_id: ORTHEMOLOGY-V11-OSW15, source_class: NEW_V11_ANALYSIS, authority: UNMERGED_V11_PROPOSAL_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, status: CURRENT_V11_OWNER_NOT_THEOREM}
+  - {artifact_id: Restoration-Programme-HISTORICAL-RECOVERY-OVERLAY, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_CUSTODY_WITH_SEPARATE_FORMAL_STATUS, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/provenance/AR8R-TARGET-IDENTITY-RECOVERY-OVERLAY-V8.yaml, status: EXACT_RECOVERY_OVERLAY}
+  - {artifact_id: PMR001-EXACT-SOURCE, source_class: POST_MERGE_PMR_PROPOSAL, authority: POST_MERGE_SCOPED_RESULT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/post-merge-pmr001-source/README.md, status: PUBLIC_SAFE_EXACT_SOURCE_SELECTION}
+  - {artifact_id: PMR002-006-EXACT-SOURCE, source_class: POST_MERGE_PMR_PROPOSAL, authority: POST_MERGE_SCOPED_RESULT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/post-merge-pmr002-006-source/AR8R_PMR002_PMR006_MULTI_WAVE_CHECKPOINT_REPORT.md, status: PUBLIC_SAFE_EXACT_SOURCE_SELECTION}
+  - {artifact_id: PMR007-PROPOSAL, source_class: POST_MERGE_PMR_PROPOSAL, authority: OWNER_ADOPTION_PENDING, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/post-merge-proposals/pmr007-rounds11-20/PROPOSED_RESULT_INDEX.yaml, status: PROPOSAL_ONLY}
+  - {artifact_id: NEW-V11-A-TO-N, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.yaml, status: CURRENT_CROSSWALK_NO_ADOPTION}
+  - {artifact_id: NEW-V11-BRIDGE-RIVAL, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, status: CURRENT_BOUNDED_BRIDGE_OWNER}
+  - {artifact_id: NEW-V11-PROPER-FUNCTION, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, status: ACTIVE_RIVALS_NO_ADOPTION}
+  - {artifact_id: NEW-V11-ONTOLOGY, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml, status: ACTIVE_RIVALS_NO_ADOPTION}
+  - {artifact_id: NEW-V11-FLYWHEEL, source_class: NEW_V11_ANALYSIS, authority: CURRENT_V11_OWNER, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml, status: PROGRAM_CROSSWALK_ONLY}
   - artifact_id: NOETIC-OWNER-DRAFT
     source_class: OWNER_SYNTHETIC_NOETIC_DRAFT
     authority: OWNER_SYNTHETIC_ARCHITECTURE_AND_SOURCE_LOCATOR_ONLY
@@ -487,12 +487,12 @@ artifact_crosswalk:
     implementation_status: NOT_ESTABLISHED
     pinned_snapshot: NONE
     bulk_data_copied: false
-  - {artifact_id: LEAN-V7-STATUS, source_class: NEW_V11_ANALYSIS, authority: STATIC_INVENTORY_ONLY, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-LEAN-STATUS-MAP-V7.yaml, status: NO_PARSE_ELABORATION_KERNEL_OR_BUILD_CLAIM}
-  - {artifact_id: TEN-ADVANCES-CONFLICT, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: STATIC_CONFLICT_RECEIPT, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-TEN-ADVANCES-STATIC-CONFLICT-RECEIPT-V11.yaml, status: CONFLICTING_38_42}
-  - {artifact_id: CONNES-DISPUTE, source_class: EXTERNAL_MATHEMATICS, authority: UNRESOLVED_SPECIALIST_REVIEW_REQUIRED, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-CONNES-RIGIDITY-DISPUTE-RECEIPT-V11.yaml, status: OPENAI_NIELSEN_CONNES_STATUSES_SEPARATE}
-  - {artifact_id: T299-T300-BOUNDARY, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_VERSION_AND_NEGATIVE_PILOT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/experiments/t299-t300-negative-synthetic-pilot.yaml, status: NEGATIVE_BOUNDED_NO_FRAMEWORK_VALIDATION}
-  - {artifact_id: TAC-SAC-NEW-V11, source_class: NEW_V11_ANALYSIS, authority: NEW_TYPED_COORDINATES_ONLY, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, status: HISTORICAL_TERMS_UNAVAILABLE}
-  - {artifact_id: OSM-LEARNING-TRAJECTORY-V12, source_class: CURRENT_PUBLIC_ORTHEMOLOGY_MAIN, authority: EXTERNAL_EXEMPLIFICATION_AND_CONSTRAINT, path_kind: REPOSITORY, path: docs/project-closure/restoration-v11/programs/Restoration-Programme-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml, status: CURRENT_PROGRAM_CROSSWALK_NO_THEOREM_OR_VALIDATION_CREDIT}
+  - {artifact_id: LEAN-V7-STATUS, source_class: NEW_V11_ANALYSIS, authority: STATIC_INVENTORY_ONLY, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/provenance/AR8R-LEAN-STATUS-MAP-V7.yaml, status: NO_PARSE_ELABORATION_KERNEL_OR_BUILD_CLAIM}
+  - {artifact_id: TEN-ADVANCES-CONFLICT, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: STATIC_CONFLICT_RECEIPT, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/provenance/AR8R-TEN-ADVANCES-STATIC-CONFLICT-RECEIPT-V11.yaml, status: CONFLICTING_38_42}
+  - {artifact_id: CONNES-DISPUTE, source_class: EXTERNAL_MATHEMATICS, authority: UNRESOLVED_SPECIALIST_REVIEW_REQUIRED, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/provenance/AR8R-CONNES-RIGIDITY-DISPUTE-RECEIPT-V11.yaml, status: OPENAI_NIELSEN_CONNES_STATUSES_SEPARATE}
+  - {artifact_id: T299-T300-BOUNDARY, source_class: EXACT_HISTORICAL_Restoration-Programme_EVIDENCE, authority: EXACT_VERSION_AND_NEGATIVE_PILOT_CUSTODY, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/experiments/t299-t300-negative-synthetic-pilot.yaml, status: NEGATIVE_BOUNDED_NO_FRAMEWORK_VALIDATION}
+  - {artifact_id: TAC-SAC-NEW-V11, source_class: NEW_V11_ANALYSIS, authority: NEW_TYPED_COORDINATES_ONLY, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, status: HISTORICAL_TERMS_UNAVAILABLE}
+  - {artifact_id: OSM-LEARNING-TRAJECTORY-V12, source_class: CURRENT_PUBLIC_ORTHEMOLOGY_MAIN, authority: EXTERNAL_EXEMPLIFICATION_AND_CONSTRAINT, path_kind: REPOSITORY, path: docs/project-closure/ar8r-v11/programs/AR8R-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml, status: CURRENT_PROGRAM_CROSSWALK_NO_THEOREM_OR_VALIDATION_CREDIT}
 dependency_phases:
   - {phase_id: PHASE-1, title: V11 authority and roadmap integration, milestone_ids: [M1, M2, M12, M14], candidate_ids: [], status: ACTIVE_REPOSITORY_INTEGRATION_NO_SCIENTIFIC_PROMOTION}
   - {phase_id: PHASE-2, title: Core normalization, milestone_ids: [M1, M2, M3, M12, M14], candidate_ids: [MEN-5], status: PROPOSAL_ONLY}

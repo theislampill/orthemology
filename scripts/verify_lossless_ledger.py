@@ -300,11 +300,56 @@ def main() -> int:
             if blob_sha in core_blobs:
                 post_r0002_dups.append((f"formal/{sub}/{f}", core_blobs[blob_sha]))
 
-    if bad_lean or injected_sorry or unmatched_core_blobs or unresolved_core_imports or post_r0002_dups:
+    # Transitive local import closure check across ALL formal/ roots (CRIT-01 / R-03 countermeasure)
+    ALLOWED_EXTERNAL_IMPORTS = {
+        ("formal/post-r0002-ground-handoff/IntermediateRoute.lean", "SelectedOutputControls"),
+    }
+    formal_roots = [
+        "type-theory",
+        "certificate-frontier",
+        "lean-core",
+        "post-r0002-typed-continuity",
+        "post-r0002-ground-handoff",
+    ]
+    root_modules: dict[str, set[str]] = {}
+    for fr in formal_roots:
+        fr_dir = os.path.join(REPO_ROOT, "formal", fr)
+        mods: set[str] = set()
+        if os.path.isdir(fr_dir):
+            for r_cur, _, fs_cur in os.walk(fr_dir):
+                for fn in fs_cur:
+                    if fn.endswith(".lean"):
+                        rel_m = os.path.relpath(os.path.join(r_cur, fn), fr_dir).replace("\\", "/")[:-5]
+                        mods.add(rel_m.replace("/", "."))
+        root_modules[fr] = mods
+
+    unresolved_formal_imports = []
+    for fr in formal_roots:
+        fr_dir = os.path.join(REPO_ROOT, "formal", fr)
+        if not os.path.isdir(fr_dir):
+            continue
+        for r_cur, _, fs_cur in os.walk(fr_dir):
+            for fn in sorted(fs_cur):
+                if not fn.endswith(".lean"):
+                    continue
+                p_cur = os.path.join(r_cur, fn)
+                rel_cur = os.path.relpath(p_cur, REPO_ROOT).replace("\\", "/")
+                txt_cur = open(p_cur, "r", encoding="utf-8", errors="replace").read()
+                for mod in LOCAL_IMPORT_RE.findall(txt_cur):
+                    if mod.split(".")[0] in STDLIB_ROOTS:
+                        continue
+                    if mod in root_modules[fr] or mod in root_modules["lean-core"]:
+                        continue
+                    if (rel_cur, mod) in ALLOWED_EXTERNAL_IMPORTS:
+                        continue
+                    unresolved_formal_imports.append((rel_cur, mod))
+
+    if bad_lean or injected_sorry or unmatched_core_blobs or unresolved_core_imports or post_r0002_dups or unresolved_formal_imports:
         print(
             f"FAIL: formal/ Lean checks failed: midfile_imports={len(bad_lean)}, "
             f"injected_sorry={len(injected_sorry)}, unmatched_core_blobs={len(unmatched_core_blobs)}, "
-            f"unresolved_core_imports={len(unresolved_core_imports)}, post_r0002_dups={len(post_r0002_dups)}"
+            f"unresolved_core_imports={len(unresolved_core_imports)}, post_r0002_dups={len(post_r0002_dups)}, "
+            f"unresolved_formal_imports={len(unresolved_formal_imports)} ({unresolved_formal_imports[:5]})"
         )
         return 1
 
@@ -314,36 +359,45 @@ def main() -> int:
         print("FAIL: formal/lean-core/dependencies/StatisticalRepair.lean does not match path-bound StatisticalRepair.lean")
         return 1
 
-    # Verify disambiguated CertificateCompleteness editions and AuxiliaryCertificates provider (F01)
+    # Verify disambiguated CertificateCompleteness editions, AuxiliaryCertificates, and canonical valid RobustBinaryRepair (CRIT-02)
     expected_editions = {
         "formal/lean-core/CertificateCompleteness.lean": (
             "00a1b081562fc33f99a78dff001f7040e706032659a632932049d566e84107c8",
-            "namespace JointCertificates",
+            ("namespace JointCertificates",),
         ),
         "formal/lean-core/AuxiliaryCertificates.lean": (
             "c2c3ebad5fdb7040827f71d4f007bfad410b91188c06da553227a0df7ebc65c5",
-            "namespace AuxiliaryCertificates",
+            ("namespace AuxiliaryCertificates",),
         ),
         "formal/lean-core/orthemic-certificate/CertificateCompleteness.lean": (
             "94ad1e2f7d6e7ef106b108a79459a4b5103b15867711bebb7daea76005934953",
-            "namespace OrthemicCertificate",
+            ("namespace OrthemicCertificate",),
+        ),
+        "formal/lean-core/RobustBinaryRepair.lean": (
+            "1762b3ce9b4c3d11826eb724c1d15468d8ddda69666da3e06f332979288b4c31",
+            (
+                "def robustReport (l u e : ℝ) : ℝ := 1/2 + (l+u)/2*e - (u-l)/2*e^2",
+                "excessZero l e q ≤ eta ∧ excessOne u e q ≤ eta",
+            ),
         ),
     }
-    for rel_ed, (exp_sha256, exp_marker) in expected_editions.items():
+    for rel_ed, (exp_sha256, exp_markers) in expected_editions.items():
         ed_path = os.path.join(REPO_ROOT, rel_ed)
         if not os.path.isfile(ed_path):
-            print(f"FAIL: Missing required disambiguated Lean edition: {rel_ed}")
+            print(f"FAIL: Missing required canonical Lean edition: {rel_ed}")
             return 1
         ed_raw = open(ed_path, "rb").read()
-        if hashlib.sha256(ed_raw).hexdigest() != exp_sha256 or exp_marker not in ed_raw.decode("utf-8", errors="replace"):
-            print(f"FAIL: Wrong Lean edition or namespace at {rel_ed} (expected {exp_sha256[:12]} / {exp_marker!r})")
+        ed_txt = ed_raw.decode("utf-8", errors="replace")
+        if hashlib.sha256(ed_raw).hexdigest() != exp_sha256 or not all(m in ed_txt for m in exp_markers):
+            print(f"FAIL: Wrong Lean edition or algebraic markers at {rel_ed} (expected {exp_sha256[:12]})")
             return 1
 
     print(
         f"[PASS] 0 mid-file imports, 0 injected sorry, 100% path-bound baseline-blob identity, "
-        f"verified disambiguated CertificateCompleteness/AuxiliaryCertificates editions, and "
-        f"0 unresolved qualified local imports across {lean_core_count} formal/lean-core/ modules "
-        f"({len(active_pairs)} active formal/ Lean declaration pairs)"
+        f"verified canonical CertificateCompleteness/AuxiliaryCertificates/RobustBinaryRepair editions, "
+        f"0 cross-directory duplicates, and 0 undocumented unresolved transitive local imports across all "
+        f"{sum(len(v) for v in root_modules.values())} formal/ Lean modules ({lean_core_count} in lean-core/, "
+        f"{len(ALLOWED_EXTERNAL_IMPORTS)} documented external import, {len(active_pairs)} active declaration pairs)"
     )
     return 0
 

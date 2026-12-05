@@ -1,6 +1,6 @@
 # Current DAEE runtime correspondence — boundaries (R7D, Phase G)
 
-**Label:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE.
+**Label:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main).
 
 This note fixes the boundaries under which the current `daee-epistemics` runtime objects
 (`CURRENT-RUNTIME-CROSSWALK.yaml`) are read against Orthemology. All adjudication is

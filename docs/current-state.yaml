@@ -155,10 +155,21 @@ authored:
     integrated_champion: NO_INTEGRATED_CHAMPION
     meniscus: MENISCUS_NOT_REACHED
     natural_closure: NATURAL_CLOSURE_NOT_REACHED
+  archival_path_provenance:
+    baseline_commit: a7ff0e33d1a299db640041c46b1af81ca70851f6
+    policy: Pre-consolidation paths recorded in authored.v5_research_successors, authored.v5_research_continuations,
+      and authored.review_state resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6
+      (Decision 0041); derived.schemas basenames resolve under schemas/ and derived.validator_scripts
+      basenames resolve under scripts/.
+    live_successors:
+      v5_research_successors_and_continuations: studies/README.md
+      result_index: docs/reader/RESULT-INDEX.md
+      formal_library: formal/README.md
+      archive_provenance: docs/ARCHIVE-PROVENANCE.md
 derived:
-  source_tree_digest: 5fb176ada088a0d87e1105caa70cf5dd084785e6bd274a4808b22a3ab013b45c
+  source_tree_digest: a8ca88f425d00be81d80c736e61c06ca353f3e64283e8e1fb69fc83c8bae2e67
   source_tree_digest_policy: docs/project-state-inputs.yaml
-  tracked_files: 1163
+  tracked_files: 1170
   decision_ids:
   - '0001'
   - '0002'

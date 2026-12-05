@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FCSP-2 deterministic smoke + isolation tests. NOT an experiment.
+"""FCSP-3 deterministic smoke, schema-admission, and adversarial CLI tests. NOT an experiment.
 
 1. committed public items + keys equal seeded regeneration;
 2. payload isolation: the harness's exact payloads contain no key material,
@@ -80,6 +80,14 @@ def main():
         check("payload isolation: no key/label/truth token in any exact payload",
               not bad, str(bad[:3]))
 
+        # Validate actual harness-emitted manifest against RUN-MANIFEST.schema.json (PR45-R-EX1)
+        import jsonschema
+        schema = json.load(io.open(os.path.join(PKT, "RUN-MANIFEST.schema.json"), encoding="utf-8"))
+        manifest_obj = json.load(io.open(man, encoding="utf-8"))
+        schema_errs = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(manifest_obj)]
+        check("harness-emitted manifest conforms to RUN-MANIFEST.schema.json",
+              not schema_errs and manifest_obj["packet_id"] == "FCSP-3", str(schema_errs[:3]))
+
         # analysis end-to-end
         rep = os.path.join(td, "report.json")
         subprocess.check_call([sys.executable, os.path.join(PKT, "analysis", "analyze_fcsp3.py"),
@@ -87,10 +95,68 @@ def main():
                                "--keys", key_p, "--out", rep],
                               stdout=subprocess.DEVNULL)
         report = json.load(io.open(rep, encoding="utf-8"))
+
+        # Schema-valid end-to-end CLI deviation controls (PR45-R-EX2): manufactured offline data
+        # (NOT an admitted empirical run) confirming true -> inconclusive and false -> normal win.
+        m_keys = []
+        m_recs = []
+        for idx in range(8):
+            iid = "offline-control-%d" % idx
+            m_keys.append({
+                "item_id": iid, "family": "offline-control-stratum", "substantive": True,
+                "ground_truth": {
+                    "closure_legitimate": False, "residual_burdens": [],
+                    "abstention_appropriate": False, "admissible_routes": ["r"],
+                    "correct_placement": "C",
+                },
+            })
+            for arm in ("baseline", "treatment"):
+                m_recs.append({
+                    "item_id": iid, "arm": arm, "repeat": 1, "parsed_ok": True,
+                    "synthetic_smoke": False,
+                    "record": {
+                        "placement": "C" if arm == "treatment" else "W",
+                        "closure_claimed": arm == "baseline",
+                        "residual_burdens": [], "route_selected": "r",
+                        "confidence": 0.8,
+                    },
+                })
+        mk_p = os.path.join(td, "ctrl_keys.json")
+        mr_p = os.path.join(td, "ctrl_runs.jsonl")
+        io.open(mk_p, "w", encoding="utf-8").write(json.dumps({"keys": m_keys}))
+        io.open(mr_p, "w", encoding="utf-8").write("\n".join(json.dumps(r) for r in m_recs) + "\n")
+        for dev_val, expect_prefix in ((True, "inconclusive"), (False, "supports incremental value")):
+            cm = dict(manifest_obj, run_id="offline-ctrl-%s" % dev_val,
+                      synthetic_smoke=False, outcome_affecting_deviation=dev_val)
+            c_errs = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(cm)]
+            check("CLI deviation control (dev=%s) manifest is schema-valid" % dev_val,
+                  not c_errs, str(c_errs[:2]))
+            cm_p = os.path.join(td, "ctrl_man_%s.json" % dev_val)
+            co_p = os.path.join(td, "ctrl_out_%s.json" % dev_val)
+            io.open(cm_p, "w", encoding="utf-8").write(json.dumps(cm))
+            subprocess.check_call([sys.executable, os.path.join(PKT, "analysis", "analyze_fcsp3.py"),
+                                   "--runs", mr_p, "--manifest", cm_p,
+                                   "--keys", mk_p, "--rules", os.path.join(PKT, "DECISION-RULES.yaml"),
+                                   "--out", co_p], stdout=subprocess.DEVNULL)
+            crep = json.load(io.open(co_p, encoding="utf-8"))
+            check("CLI deviation control (dev=%s) propagates flag and yields %s" % (dev_val, expect_prefix),
+                  crep["outcome_affecting_deviation"] is dev_val
+                  and crep["outcome"].startswith(expect_prefix),
+                  "flag=%r outcome=%r" % (crep["outcome_affecting_deviation"], crep["outcome"]))
+        # Reject non-boolean deviation input fail-closed
+        bad_m = dict(manifest_obj, synthetic_smoke=False, outcome_affecting_deviation="true")
+        bm_p = os.path.join(td, "ctrl_man_bad.json")
+        io.open(bm_p, "w", encoding="utf-8").write(json.dumps(bad_m))
+        bad_cp = subprocess.run([sys.executable, os.path.join(PKT, "analysis", "analyze_fcsp3.py"),
+                                 "--runs", mr_p, "--manifest", bm_p,
+                                 "--keys", mk_p, "--out", os.path.join(td, "ctrl_bad.json")],
+                                capture_output=True, text=True)
+        check("CLI rejects non-boolean outcome_affecting_deviation fail-closed", bad_cp.returncode != 0)
     check("mock end-to-end traverses harness->parser->analysis", report["n_records"] == 100)
     check("synthetic traversal is stamped synthetic and unadjudicated",
           report["synthetic_smoke"] is True and "no scientific result" in report["outcome"])
     declared = ["false_closure_rate", "missed_residual_rate", "appropriate_abstention_rate",
+                "inappropriate_abstention_rate_treatment",
                 "route_admissibility_accuracy", "result_accuracy",
                 "burden_disposition_accuracy", "aurc", "excess_aurc", "aurc_by_family",
                 "aurc_leave_one_family_out", "false_closure_contrast", "aurc_contrast",

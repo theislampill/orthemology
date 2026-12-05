@@ -6,7 +6,7 @@
 
 | Claim locus | Source | R3 status | Notes |
 |---|---|---|---|
-| Every Qurʾānic citation in the Atharī paper (29 āyāt) | `references/quran-loci.yaml` | **PRIMARY-TEXT-VERIFIED** | verified against the Uthmānī text; **the R2 bare "20:11" was wrong — corrected to 20:11–12 corpus-wide**; 2:120/3:61/55:1–3 marked `inference` (school-internal reading), the rest `direct`; validator in CI |
+| Every Qurʾānic citation in the Atharī paper (26 registry entries / 31 āyāt; earlier "29 āyāt" summary reconciled to `references/quran-loci.yaml` and `references/source-status.yaml`) | `references/quran-loci.yaml` | **PRIMARY-TEXT-VERIFIED** | verified against the Uthmānī text; **the R2 bare "20:11" was wrong — corrected to 20:11–12 corpus-wide**; 2:120/3:61/55:1–3 marked `inference` (school-internal reading), the rest `direct`; validator in CI |
 | Muslim 2708 (refuge in the perfect words) | hadeethenc.com hadith 5932; dorar.net sharḥ | **PRIMARY-TEXT-VERIFIED** | exact wording confirmed ("أعوذ بكلمات الله التامات من شر ما خلق"); sunnah.com blocks automated access |
 
 ## Classical layer (all works exist; no phantom source found)

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""ER-2 frozen analysis — corrected scoring + complete inference.
+"""ER-3 frozen analysis — corrected scoring + complete inference.
 
 Usage:
-  python analyze_er2.py --runs runs.jsonl --manifest manifest.json \
+  python analyze_er3.py --runs runs.jsonl --manifest manifest.json \
       --keys ../fixtures/KEYS.json --facts-root ../fixtures --out report.json
 
 Scoring repairs (audit B6/B7):
@@ -26,6 +26,8 @@ import io
 import json
 import os
 import random
+
+PKT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 PERMS = 10000
 BOOTS = 2000
@@ -233,12 +235,24 @@ def main():
     _, fp_pool = arch_pooled(treat, keys, "false_positive_on_legit")
     endpoints["treatment_false_positive_rate"] = fp_pool
 
+    # Typed manifest admission & deviation propagation (PR45-R-EX2 repair)
+    schema_path = os.path.join(PKT, "RUN-MANIFEST.schema.json")
+    try:
+        import jsonschema
+        schema = json.load(io.open(schema_path, encoding="utf-8"))
+        jsonschema.Draft202012Validator(schema).validate(manifest)
+    except ImportError:
+        pass
+    raw_dev = manifest.get("outcome_affecting_deviation", False)
+    if not isinstance(raw_dev, bool):
+        raise ValueError("manifest.outcome_affecting_deviation must be a boolean")
+
     report = {"schema": "orthemology-er3-report-v1", "packet_id": "ER-3",
               "synthetic_smoke": synthetic, "run_id": manifest.get("run_id"),
               "n_records": len(records), "failed_run_rate": fails,
               "unit_of_inference": "case (paired across arms); archetypes are strata; "
               "repeats averaged within case",
-              "endpoints": endpoints, "outcome_affecting_deviation": bool(manifest.get("outcome_affecting_deviation", False))}
+              "endpoints": endpoints, "outcome_affecting_deviation": raw_dev}
 
     if synthetic:
         report["outcome"] = ("SYNTHETIC SMOKE TRAVERSAL — endpoints computed, decision rules "

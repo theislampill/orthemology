@@ -1,6 +1,6 @@
-# Archival provenance: pre-consolidation docs/project-closure/restoration-v11/* paths resolve at commit a7ff0e33d1a299db640041c46b1af81ca70851f6.
+# Archival provenance: pre-consolidation docs/project-closure/ar8r-v11/* paths resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6 (live consolidated scholarly chapters live in studies/restoration/).
 schema_version: 1
-catalog: Restoration-V11-EVIDENCE-CATALOG.yaml
+catalog: docs/project-closure/ar8r-v11/AR8R-V11-EVIDENCE-CATALOG.yaml
 terminal_disposition_required: true
 items:
 - item_id: V8DL-001
@@ -12,7 +12,7 @@ items:
 - item_id: V8DL-002
   disposition: SUPERSEDED_EXACT_VERSION
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t228-strict-progress-coinductive-collapse.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t228-strict-progress-coinductive-collapse.md
   basis: Exact pre-renumbering strict-progress payload; canonical authority is T228 and this T227-labeled file
     receives zero additional credit.
   remaining_burden: Retain for custody only; do not restore over later authority.
@@ -55,120 +55,120 @@ items:
 - item_id: V8DL-009
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply a lost payload.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-010
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply a lost payload.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-011
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply a lost payload.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-012
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply a lost payload.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-013
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply a lost payload.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-014
   disposition: SUPERSEDED_EXACT_VERSION
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Historical campaign-state snapshot superseded by later segment and V8 authority.
   remaining_burden: Retain for custody only; do not restore over later authority.
 - item_id: V8DL-015
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source dossier depends on supplied private source material; only bounded non-verbatim findings may be summarized
     publicly.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: V8DL-016
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-017
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-018
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-019
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-020
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-021
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-022
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-023
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-024
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-025
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status and non-verbatim
     conclusions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-026
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Source dossier depends on supplied private source material; only bounded non-verbatim findings may be summarized
     publicly.
   remaining_burden: Keep local; publish no raw private content or locator.
@@ -283,7 +283,7 @@ items:
 - item_id: V8DL-045
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
@@ -349,28 +349,28 @@ items:
 - item_id: V8DL-055
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-056
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-057
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-058
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
@@ -395,441 +395,441 @@ items:
 - item_id: V8DL-062
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external review or
     adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: V8DL-063
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Conversation-native recovery artifact; raw transcript-derived content remains local and private.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: V8DL-064
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Conversation-native recovery artifact; raw transcript-derived content remains local and private.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: V8DL-065
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Conversation-native recovery artifact; raw transcript-derived content remains local and private.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-001
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Ninety-five-message private corpus used for cross-checking; bytes cannot enter the public repository.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-002
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Visible command/output history used to recover exact research artifacts; raw logs and browser identifiers
     remain private.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-003
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/governance/INCIDENT-AR7-FALSE-MENISCUS-CLOSURE.md
+  owner_path: docs/project-closure/ar8r-v11/governance/INCIDENT-AR7-FALSE-MENISCUS-CLOSURE.md
   basis: Requires a campaign-level fail-closed reconciliation rule in addition to existing episode-level closure
     semantics.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-004
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/theorems/candidate-1-hidden-matching-threshold.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/candidate-1-hidden-matching-threshold.md
   basis: Exact deterministic theorem and proof are recoverable; randomized complexity, exhaustive prior art, external
     review, and adoption remain open.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-005
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t299-matched-intervention-burden-landing.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md
   basis: Repaired exact theorem authority used with the negative synthetic pilot.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-006
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t300-lower-order-alignment-blind-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md
   basis: Repaired exact theorem authority used with the negative synthetic pilot.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-007
   disposition: SUPERSEDED_EXACT_VERSION
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t299-matched-intervention-burden-landing.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md
   basis: Preserved for version custody; must not be merged with repaired wording.
   remaining_burden: Retain for custody only; do not restore over later authority.
 - item_id: Restoration-Programme-LANE-008
   disposition: SUPERSEDED_EXACT_VERSION
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t300-lower-order-alignment-blind-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md
   basis: Preserved for version custody; must not be merged with repaired wording.
   remaining_burden: Retain for custody only; do not restore over later authority.
 - item_id: Restoration-Programme-LANE-009
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Historical packet explicitly lacked a counted cold audit; retain as a research program, not an admitted
     theorem.
   remaining_burden: Supply the missing independent audit and rereview before theorem adoption.
 - item_id: Restoration-Programme-LANE-010
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact theorem packet exists, but the historical independent-audit record reports no counted cold audit.
   remaining_burden: Supply the missing independent audit and rereview before theorem adoption.
 - item_id: Restoration-Programme-LANE-011
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Preserve the representation-learning protocol and anti-hand-authored-taxonomy warning without inventing
     the missing seventh A-G definition.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-012
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/agentic-communication.md
+  owner_path: docs/project-closure/ar8r-v11/programs/agentic-communication.md
   basis: Preserve multi-agent receipt, authorization, provenance, acknowledgment, and common-knowledge burdens as
     a program unless separately audited.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-013
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/language-translation-and-version-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/language-translation-and-version-custody.md
   basis: Preserve translation-fibre, occurrence-meaning, version-applicability, and authority boundaries.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-014
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tac-sac-identity-and-independence.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   basis: Keep identity, state, function, lineage, provenance root, and evidential independence distinct; historical
     terms remain unassigned without exact source.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-015
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/uncreated-grammar-and-articulability.md
+  owner_path: docs/project-closure/ar8r-v11/programs/uncreated-grammar-and-articulability.md
   basis: Preserve grammar/articulability questions and nonbridge constraints; do not treat program theorem labels
     as admitted results.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-016
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   basis: Preserve rival architectures, plural realization, common-bearer guards, epistemic unification, and transcendental-ascent
     burdens without claiming a champion.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-017
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   basis: Preserve exact coverage and scope ceilings; no external review, source specialist confirmation, or adoption.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-018
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-THEOREM-FAMILY-REGISTRY-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-THEOREM-FAMILY-REGISTRY-V1.yaml
   basis: Prevent repeated formal skeletons from receiving duplicate independent origin or novelty credit.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-019
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
   basis: Preserve 18 exact target recoveries, T150 replacement-only, T354 blocked, T366 reconstruction-only, and
     22 unresolved identities.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-020
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Cross-checks Candidate 1, the false-meniscus incident, the T299/T300 pilot, tensor debate, Bitter Lesson,
     and family-registry omissions.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-021
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Retain proper-function, defeater, integration, and noncollapse burdens across theological, epistemic, and
     agentic lanes.
   remaining_burden: Publish only the bounded status summary; retain exact private bytes locally.
 - item_id: Restoration-Programme-LANE-022
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
   basis: Exactly 22 historical identities remain without exact payload; none may receive invented wording or repository-ready
     status.
   remaining_burden: Complete the named packet and all V11 validation gates.
 - item_id: Restoration-Programme-LANE-023
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: The full locator-bearing index remains private; V8 classified 464 mandatory first-party appearances and
     recovered 65 exact downloaded files.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-024
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Sixty-five files were recovered and rehashed; 399 appearances ended in exact unavailable or boundary dispositions
     rather than inferred absence.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-025
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: The private locator ledger establishes the breadth of referenced artifacts; filename absence from current
     main is a search lead, not automatic publication authority.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-LANE-026
   disposition: PRIVATE_LOCAL_EVIDENCE
   publication_state: EXCLUDED
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   basis: Commands, outputs, heredocs, writes, audits, repairs, errors, and artifact references were searched; raw
     bodies remain private.
   remaining_burden: Keep local; publish no raw private content or locator.
 - item_id: Restoration-Programme-HIST-T89
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   basis: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported by this row.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-HIST-T99
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   basis: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported by this row.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-HIST-T100
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   basis: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported by this row.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-HIST-T244
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   basis: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported by this row.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-E-ARGUMENT
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Exact Candidate E member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-E-FORMAL
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Exact Candidate E member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-E-AUDIT
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Exact Candidate E member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-E-NOVELTY
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   basis: Exact Candidate E member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-G-ARGUMENT
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact Candidate G member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-G-THEOREM
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact Candidate G member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-G-FORMAL
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact Candidate G member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-G-AUDIT
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact Candidate G member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CAND-G-NOVELTY
   disposition: DEFERRED_INSUFFICIENT_AUDIT
   publication_state: DEFERRED
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   basis: Exact Candidate G member custody; no counted cold audit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: T228-CANONICAL
   disposition: PUBLIC_INTEGRATE
   publication_state: INTEGRATED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t228-strict-progress-coinductive-collapse.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t228-strict-progress-coinductive-collapse.md
   basis: Canonical T228 bytes; supersedes the pre-renumber T227-labelled copy.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: T228-REREVIEW
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t227-t228-validation-receipt.yaml
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t227-t228-validation-receipt.yaml
   basis: Confirms T228 canonical precedence without duplicate credit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-REP-CONTROLLERS
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Bounded representation/controller custody with no predictive or tensor promotion.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-REP-CONTROLLER-RESULT
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Bounded representation/controller custody with no predictive or tensor promotion.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-REP-PREREG
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Bounded representation/controller custody with no predictive or tensor promotion.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-REP-P186
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Bounded representation/controller custody with no predictive or tensor promotion.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-REP-AUDIT77
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   basis: Bounded representation/controller custody with no predictive or tensor promotion.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: T296
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/prh-higher-order-and-causal-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/programs/prh-higher-order-and-causal-restoration.md
   basis: Audited parity counterexample with zero general novelty and bounded PRH consequence.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-P478
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/prh-higher-order-and-causal-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/programs/prh-higher-order-and-causal-restoration.md
   basis: Protocol ready and unrun; zero empirical-result credit.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-R5-P480
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/restoration-programme-r5-minimal-nonintegration-control.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ar8r-r5-minimal-nonintegration-control.md
   basis: Exact rival-control custody and defeat conditions; not a universal theorem.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CORR-AGCOM
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   basis: Program routing and burden authority; not theorem admission.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CORR-FRONTIER
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   basis: Program routing and burden authority; not theorem admission.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CORR-ACTIVATION
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   basis: Program routing and burden authority; not theorem admission.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CORR-SCOPE
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   basis: Program routing and burden authority; not theorem admission.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-CORR-MEMORY
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   basis: Program routing and burden authority; not theorem admission.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-PMR-BOUNDARY
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/programs/post-merge-pmr-boundary.md
+  owner_path: docs/project-closure/ar8r-v11/programs/post-merge-pmr-boundary.md
   basis: Separates exact PMR-001 through PMR-006 sources and the ten admitted scoped PMR-007 proposals through Round 20 V2 from historical Restoration-Programme and adopted theory.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-SOURCE-DELTA-46
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
   basis: Preserves source-status row count and hash without importing private source text.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-SOURCE-CROSSWALK-27
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
   basis: Preserves typed crosswalk count and anti-promotion boundaries.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-PIECE-COUNT
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PIECE-COUNT-DISPOSITION-V5.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PIECE-COUNT-DISPOSITION-V5.yaml
   basis: Preserves 914 as a derived scalar, not exact identity recovery.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-RENUMBER-P307-P322
   disposition: PUBLIC_SUMMARY
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-P307-P322-RENAMING-CROSSWALK-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-P307-P322-RENAMING-CROSSWALK-V2.yaml
   basis: Preserves zero theorem, novelty, and duration credit under pending custody review.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-SOURCE-UNIVERSE
   disposition: PUBLIC_INTEGRATE
   publication_state: INTEGRATED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-UNIVERSE-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-UNIVERSE-RECEIPT-V2.yaml
   basis: Preserves V7/V8 structural closure and adds terminal public-safe dispositions for 1,007 V11 attachment rows,
     187 V11 download rows, 10 V11 archive instances, and 506 distinct V11 archive-member hashes.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: Restoration-Programme-HR-P236P242-T236-V1
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
   basis: Preserves an exact visible-Activity payload under a collision-safe recovery identity while leaving canonical V5 T236 unchanged.
   remaining_burden: Owner review of the historical identity collision and any present mathematical revalidation remain open; no current-theory adoption is implied.
 - item_id: Restoration-Programme-FLYWHEEL-CROSSWALK
   disposition: PUBLIC_INTEGRATE
   publication_state: INTEGRATED
-  owner_path: docs/project-closure/restoration-v11/programs/Restoration-Programme-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/AR8R-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml
   basis: Names typed contributions and anti-laundering boundaries across source, language, communication, representation,
     restoration, candidates, Track T, R5, and provenance.
   remaining_burden: Retain stated scope and owner/adoption boundary.
 - item_id: OSM-LEARNING-TRAJECTORY-V12
   disposition: PUBLIC_INTEGRATE
   publication_state: INTEGRATED
-  owner_path: docs/project-closure/restoration-v11/programs/Restoration-Programme-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/AR8R-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml
   basis: Reconnects an already integrated external source to the milestone and flywheel programs under explicit no-transfer gates.
   remaining_burden: Fresh independent Fable review, exact formal-relation classification, and any separately justified proof or countermodel work remain open.
 - item_id: PMR007-DEEP-BL-BV-SEMANTIC-REISSUE
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PMR007-DEEP-BL-BV-CUSTODY-REISSUE-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PMR007-DEEP-BL-BV-CUSTODY-REISSUE-V1.yaml
   basis: Preserves 22 public-safe reissue files while recording that only 2 of 28 response-linked originals survive and that the other 26 are regenerated custody copies.
   remaining_burden: Original BL-BV bytes, individual BL-BU packets, executable BV reproduction, external review, and owner adoption remain open; no historical identity, novelty, champion, meniscus, or closure follows.
 - item_id: PMR007-DEEP-BW-CJ-SEMANTIC-REISSUE
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PMR007-DEEP-BW-CJ-CUSTODY-REISSUE-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PMR007-DEEP-BW-CJ-CUSTODY-REISSUE-V1.yaml
   basis: Preserves 40 byte-exact public reissue files and fourteen proposal identities while rejecting the V1 CI/CJ false-pass, rejecting V2's tautological repetition, and recording bounded V3 finite-signature witnesses with mutation controls.
   remaining_burden: Original ephemeral bytes, per-result independent audit, architecture implementations, source/world bridges, external review, and owner adoption remain open; no historical identity, novelty, champion, meniscus, or closure follows.
 - item_id: Restoration-Programme-EXTERNAL-CHALLENGERS-A-B
   disposition: PUBLIC_INTEGRATE
   publication_state: MATERIALIZED_PUBLIC_PROPOSAL_NOT_ADOPTED
-  owner_path: docs/project-closure/restoration-v11/post-merge-proposals/external-challenges/README.md
+  owner_path: docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/README.md
   basis: Preserves bounded challenge evidence, exact source hashes, independent defects, finite corroboration, and a separately labeled standalone Lean repair without promoting any challenged claim.
   remaining_burden: Factorial implementation, family coverage, independent per-result review, generalized-theorem ancestry, source/world transfer, and owner adoption remain open.
 v11_task6_and_pdf_addendum_decisions:
@@ -902,8 +902,8 @@ v11_task6_and_pdf_addendum_decisions:
     - FRESH_INDEPENDENT_WHOLE_DIFF_REVIEW_REQUIRED_BEFORE_PUBLICATION
 v11_task7a_milestone_architecture_decision:
   action: INTEGRATE_AS_OWNER_PROGRAM_CHARTER_AND_NONADOPTIVE_PROJECTION
-  charter_path: programs/Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
-  projection_path: programs/Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
+  charter_path: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
+  projection_path: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
   authority: PROPOSAL_ONLY_UNTIL_REVIEWED
   milestone_count: 18
   meniscus_candidate_count: 9
@@ -917,14 +917,14 @@ v11_task7a_milestone_architecture_decision:
   private_corpus_effect: EXCLUDED
   remaining_burden: Independent scientific work, evidence, formalization, prior art, specialist review, audit, repair, rereview, and owner adoption remain milestone-specific.
 v13_two_thread_closure_decision:
-  source_universe_owner: provenance/Restoration-Programme-SOURCE-UNIVERSE-RECEIPT-V2.yaml
+  source_universe_owner: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-UNIVERSE-RECEIPT-V2.yaml
   source_ledgers_bound: 5
   terminal_maps: 4
   attachment_rows_accounted: 1007
   download_rows_accounted: 187
   archive_instances_accounted: 10
   distinct_archive_member_hashes_accounted: 506
-  historical_collision_receipt: provenance/Restoration-Programme-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
+  historical_collision_receipt: docs/project-closure/ar8r-v11/provenance/AR8R-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
   collision_safe_recovery_identity: Restoration-Programme-HR-P236P242-T236-v1
   canonical_v5_modified: false
   publication_state_migration:

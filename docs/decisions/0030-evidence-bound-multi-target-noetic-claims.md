@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-21 · **Authority:** R7D owner authorization (Opus candidate pass) · **Status:** proposed-candidate · **Reopens nothing:** Decisions 0001–0029 stand (amends the Decision 0027 target map).
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE.
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main).
 
 ## Problem
 

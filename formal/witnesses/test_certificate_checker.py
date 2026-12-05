@@ -3,6 +3,8 @@ import copy
 import importlib.util
 import itertools
 import random
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -97,6 +99,21 @@ class CertificateTests(unittest.TestCase):
             self.assertFalse(C.verify_positive(bad))
         with self.assertRaises(ValueError): C.normalise(1, c(0), (0,))
         with self.assertRaises(ValueError): C.certify(1, c(0), c(1))
+
+    def test_cli_rejects_duplicate_json_keys(self):
+        # RV07 regression control: actual CLI must reject top-level and nested duplicate JSON keys.
+        for payload in (
+            '{"arity":0,"left":["c",0],"right":["c",0],"arity":1}',
+            '{"arity":0,"left":["c",0],"right":{"a":1,"a":2}}',
+        ):
+            cp = subprocess.run(
+                [sys.executable, str(PATH), 'decide'],
+                input=payload,
+                capture_output=True,
+                text=True,
+            )
+            self.assertNotEqual(cp.returncode, 0)
+            self.assertIn('duplicate JSON key', cp.stderr)
 
     def test_random_normalisation_and_separation(self):
         rng = random.Random(501031)

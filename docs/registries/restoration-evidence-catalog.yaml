@@ -1,4 +1,4 @@
-# Archival provenance: pre-consolidation docs/project-closure/restoration-v11/* paths resolve at commit a7ff0e33d1a299db640041c46b1af81ca70851f6.
+# Archival provenance: pre-consolidation docs/project-closure/ar8r-v11/* paths resolve verbatim at immutable Git commit a7ff0e33d1a299db640041c46b1af81ca70851f6 (live consolidated scholarly chapters live in studies/restoration/).
 schema_version: 1
 authority:
   repository_base: cc91f41fec364ea3910b80d57252bb1e0a050278
@@ -30,7 +30,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 2: Restoration-Programme_T227_STRICT_PROGRESS_COINDUCTIVE_COLLAPSE.md'
   repository_relevance: Exact pre-renumbering strict-progress payload; canonical authority is T228 and this
     T227-labeled file receives zero additional credit.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t228-strict-progress-coinductive-collapse.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t228-strict-progress-coinductive-collapse.md
   sha256: d2a65f07ffdc18cf5eb1613717d9b9dca8d04ff741f55f4da100e63da1867aea
   bytes: 3330
 - item_id: V8DL-003
@@ -108,7 +108,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 9: CYCLE_53_P307_P314_AUDIT_CUSTODY_REPAIR.md'
   repository_relevance: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply
     a lost payload.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 43d4bab012203d8c6f17cb91561bc53a43d63b25f595990f5835ecad747b2e35
   bytes: 986
 - item_id: V8DL-010
@@ -120,7 +120,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 10: IDENTITY_AND_CUSTODY_DISPOSITION.yaml'
   repository_relevance: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply
     a lost payload.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: c4ee019508508c22067c6ced50a49a99e9a62f0de02291c4a3e8c82e5e721016
   bytes: 784
 - item_id: V8DL-011
@@ -132,7 +132,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 11: P307_P314_CONTRAST_COLD_AUDIT_113.md'
   repository_relevance: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply
     a lost payload.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: edacb2e4a147a86f32861db8dc850cf077eeefc08247fee555ed7c58d4fdc0d0
   bytes: 6029
 - item_id: V8DL-012
@@ -144,7 +144,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 12: P307_P314_CONTRAST_CUSTODY_REREVIEW_114.md'
   repository_relevance: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply
     a lost payload.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 1f026c7d4dd924f4fa15532540d766c7809adc7b2b8a896963de3ce0275dfb8a
   bytes: 2386
 - item_id: V8DL-013
@@ -156,7 +156,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 13: RENAMING_CROSSWALK.yaml'
   repository_relevance: Custody and contrast-audit evidence for identities that remain unresolved; it does not supply
     a lost payload.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 4b7f236152aa0e5083f105cbbe576dd0ade72a262dc6b06a502e8de83b1c6f3f
   bytes: 1193
 - item_id: V8DL-014
@@ -167,7 +167,7 @@ items:
   recommended_disposition: SUPERSEDED_EXACT_VERSION
   public_locator: 'V8 downloaded-file inventory row 14: Restoration-Programme_CURRENT_STATE.yaml'
   repository_relevance: Historical campaign-state snapshot superseded by later segment and V8 authority.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 25dc8cad6bcafeb89e68b3f092672558e09ab871b07393daac3370de1f66319c
   bytes: 1581
 - item_id: V8DL-015
@@ -179,7 +179,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 15: ASFAHANI_FULL_ARGUMENT_AND_SOURCE_DOSSIER.md'
   repository_relevance: Source dossier depends on supplied private source material; only bounded non-verbatim findings
     may be summarized publicly.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 697144922acaa3fc94da14b40611c8fd1add99867aacaf3e3a2eda405e9e897f
   bytes: 20507
 - item_id: V8DL-016
@@ -191,7 +191,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 16: CANONICAL_SOURCE_FORMAL_DAEE_LEAN_CROSSWALK_V1.md'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: ec17af8ae2c3b1c5a60a6b1d784e0f5386dbebe9944fa4c0fbcafd2dc2da5c78
   bytes: 25814
 - item_id: V8DL-017
@@ -203,7 +203,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 17: CANONICAL_SOURCE_FORMAL_DAEE_LEAN_CROSSWALK_V1.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 05b8cc557e897f33a5c6a01b0d6bb1761ebd438d83242d3b08e2f337d14c6f0c
   bytes: 42740
 - item_id: V8DL-018
@@ -215,7 +215,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 18: NEW_SOURCE_STATUS_DELTA_LEDGER_V1.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: a8173daed449fda622e2077b2fa06b761bc8d7c15d0bcbd8a3b4c0574f6a8062
   bytes: 23421
 - item_id: V8DL-019
@@ -227,7 +227,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 19: NEW_SOURCES_PRIOR_CORPUS_CROSSWALK_V1.md'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 3d69d0a2d336a0e179b423bbef0a546ba2b7467d787d937bc16a183547a8e231
   bytes: 11543
 - item_id: V8DL-020
@@ -239,7 +239,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 20: p597_p620_admission_validation.json'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 69bacd69913c0fc3a9face918bb070702398c5823405a3f3f502954897d31ed6
   bytes: 4804
 - item_id: V8DL-021
@@ -251,7 +251,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 21: P597_P620_BURDEN_DERIVATION.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 41921b2352ed22533954c2c0d551295ec729afaa7cff2698704e541bf8d93c71
   bytes: 6692
 - item_id: V8DL-022
@@ -263,7 +263,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 22: P597_P620_COUNTER_DERIVATION.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 0df6f792f4980f44ca5da4aefba3ef0b9eec9d3cd7994343406351ab0eb5130e
   bytes: 1598
 - item_id: V8DL-023
@@ -275,7 +275,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 23: P597_P620_TIMING_RECONCILIATION.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 6757a32cf4fb966fd138e83a0b139ba603414994703710e81cfe12da06637770
   bytes: 1952
 - item_id: V8DL-024
@@ -287,7 +287,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 24: SUPPLIED_SUBSTANTIVE_CORPUS_COVERAGE_MATRIX_V1.md'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: ad13ea134adff90174c7b6e15c754834a4c86c1b3b57f65711cb193790d1ddc8
   bytes: 6049
 - item_id: V8DL-025
@@ -299,7 +299,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 25: SUPPLIED_SUBSTANTIVE_CORPUS_COVERAGE_MATRIX_V1.yaml'
   repository_relevance: Source/formal/daee/Lean crosswalk or P597-P620 custody evidence; publish only bounded status
     and non-verbatim conclusions.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: a22cc1e67f4f11eabeed8404e82d598a61c0ee89f0eb13d51eb02c8e3181b4b8
   bytes: 26962
 - item_id: V8DL-026
@@ -311,7 +311,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 26: UJAYRI_FULL_ARGUMENT_AND_SOURCE_DOSSIER.md'
   repository_relevance: Source dossier depends on supplied private source material; only bounded non-verbatim findings
     may be summarized publicly.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   sha256: 57a8641f6ef80678e2d88d4b0284c15a9627a77d0fdb7f77d8c7c01d80322745
   bytes: 31755
 - item_id: V8DL-027
@@ -526,7 +526,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 45: Restoration-Programme_CAMPAIGN_ACCOMPLISHMENT_STATEMENT_TEN_ADVANCES_V1.md'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: bbb0bb9c9f54ac7a3988ab359a5e407b7b67cd98fe897f435e25777dd1561ec1
   bytes: 539
 - item_id: V8DL-046
@@ -643,7 +643,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 55: TEN_ADVANCES_CUSTODY_AND_COVERAGE_MATRIX_V2.yaml'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: d54c69090cf517ff8fbbbc7f9f6c6f289dde4750b0a0b7a2a40d53008611c200
   bytes: 20091
 - item_id: V8DL-056
@@ -655,7 +655,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 56: TEN_ADVANCES_FORMALIZATION_SCOPE_AUDIT_V2.yaml'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: 87ae701083e63bdd09a6a0c5fac028f91d26fbbe34f95b2b04f694e1c6629b03
   bytes: 27214
 - item_id: V8DL-057
@@ -667,7 +667,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 57: TEN_ADVANCES_REASONING_PROVENANCE_AUDIT_V1.yaml'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: 5a3e866339418b79398f20f74d3a78009aad36ceacdfe2c1405339cb4b7c9004
   bytes: 4607
 - item_id: V8DL-058
@@ -679,7 +679,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 58: TEN_ADVANCES_TO_ORTHEMOLOGY_PACKAGING_BENCHMARK_V2.yaml'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: e0a324c272b2fc97507cdafc123a6b331f05b0f63048a95cc8e9ae94eff7d401
   bytes: 2463
 - item_id: V8DL-059
@@ -727,7 +727,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 62: UPDATED_SOURCE_PRESERVING_R5_PORTFOLIO_TEN_ADVANCES_V2.yaml'
   repository_relevance: Ten Advances custody, scope, provenance, or packaging evidence; it does not establish external
     review or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
   sha256: 569b24604dff224d24e18a1cffb731f80c70b35ced96e5e8740bef75d6a5cda1
   bytes: 2808
 - item_id: V8DL-063
@@ -739,7 +739,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 63: Restoration-Programme_CONVERSATION_ARTIFACT_REFERENCE_CATALOG_V1.yaml'
   repository_relevance: Conversation-native recovery artifact; raw transcript-derived content remains local and
     private.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: cec1e9f0a7e16cc53726612aab2dd32aff464f0eb8e429efb2f438d7315ed28f
   bytes: 15823
 - item_id: V8DL-064
@@ -751,7 +751,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 64: Restoration-Programme_CONVERSATION_NATIVE_PAYLOAD_RECOVERY_V1.md'
   repository_relevance: Conversation-native recovery artifact; raw transcript-derived content remains local and
     private.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 90fa284e3d0413d0740fbfae5315ca1133b2cc3168c53f669f275fcede2ad493
   bytes: 13304
 - item_id: V8DL-065
@@ -763,7 +763,7 @@ items:
   public_locator: 'V8 downloaded-file inventory row 65: Restoration-Programme_CONVERSATION_NATIVE_PAYLOAD_RECOVERY_V1.yaml'
   repository_relevance: Conversation-native recovery artifact; raw transcript-derived content remains local and
     private.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: d4e684dee280121ce533c3c283bfe63e89d59df3e26358880d5eee6348ca7b2e
   bytes: 82468
 - item_id: Restoration-Programme-LANE-001
@@ -775,7 +775,7 @@ items:
   public_locator: V7 canonical transcript custody receipt
   repository_relevance: Ninety-five-message private corpus used for cross-checking; bytes cannot enter the public
     repository.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 276de89622784766d20f1943fd4ab79f7af3dd05d81e1d71feee9f7d6f01c989
 - item_id: Restoration-Programme-LANE-002
   title: V7 Activity corpus
@@ -786,7 +786,7 @@ items:
   public_locator: 'V7 Activity index: 44 controls, 43 assessed logs and one exact unavailable boundary'
   repository_relevance: Visible command/output history used to recover exact research artifacts; raw logs and browser
     identifiers remain private.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: f7c7b9cdee590a422da7b06dabfc8bc3a75aebf071ac47db9e2696210ae8e762
 - item_id: Restoration-Programme-LANE-003
   title: False zero-burden and premature meniscus incident
@@ -797,7 +797,7 @@ items:
   public_locator: Recovered incident packet; exact SHA-256
   repository_relevance: Requires a campaign-level fail-closed reconciliation rule in addition to existing episode-level
     closure semantics.
-  owner_path: docs/project-closure/restoration-v11/governance/INCIDENT-AR7-FALSE-MENISCUS-CLOSURE.md
+  owner_path: docs/project-closure/ar8r-v11/governance/INCIDENT-AR7-FALSE-MENISCUS-CLOSURE.md
   sha256: 56e723ba35ec29098079e6f4d75841a7793382d00b9da12d90849d35ac338d3a
 - item_id: Restoration-Programme-LANE-004
   title: Candidate 1 hidden-matching threshold theorem
@@ -808,7 +808,7 @@ items:
   public_locator: Recovered Candidate 1 proof and audit packet; exact SHA-256
   repository_relevance: Exact deterministic theorem and proof are recoverable; randomized complexity, exhaustive
     prior art, external review, and adoption remain open.
-  owner_path: docs/project-closure/restoration-v11/theorems/candidate-1-hidden-matching-threshold.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/candidate-1-hidden-matching-threshold.md
   sha256: 558061bf28fc4ead94f8b3b2aa0d67826fc1180500190ab3c17a5128fe349088
 - item_id: Restoration-Programme-LANE-005
   title: T299 repaired theorem payload
@@ -818,7 +818,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: Later repaired frozen packet and proof location
   repository_relevance: Repaired exact theorem authority used with the negative synthetic pilot.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t299-matched-intervention-burden-landing.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md
   sha256: c2b70f73a3b490ae12311802615c788df07fd1734d725686fc8b912faea304c7
 - item_id: Restoration-Programme-LANE-006
   title: T300 repaired theorem payload
@@ -828,7 +828,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: Later repaired frozen packet and proof location
   repository_relevance: Repaired exact theorem authority used with the negative synthetic pilot.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t300-lower-order-alignment-blind-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md
   sha256: c06e384f57ecfc289df9c221cbdb696d312a9187de14794882c8c9fb7e62d3e7
 - item_id: Restoration-Programme-LANE-007
   title: T299 pre-repair payload
@@ -838,7 +838,7 @@ items:
   recommended_disposition: SUPERSEDED_EXACT_VERSION
   public_locator: Cold-audit frozen input preceding repair
   repository_relevance: Preserved for version custody; must not be merged with repaired wording.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t299-matched-intervention-burden-landing.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t299-matched-intervention-burden-landing.md
   sha256: 4b64280cbf8fe51324cb2d55836eca396f47f4adbd757f648f40448bdf0ce12d
 - item_id: Restoration-Programme-LANE-008
   title: T300 pre-repair payload
@@ -848,7 +848,7 @@ items:
   recommended_disposition: SUPERSEDED_EXACT_VERSION
   public_locator: Cold-audit frozen input preceding repair
   repository_relevance: Preserved for version custody; must not be merged with repaired wording.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t300-lower-order-alignment-blind-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t300-lower-order-alignment-blind-restoration.md
   sha256: e115e04782125f6ad0e23b28bb96da7fbc1820ae7bb090fe048652271c9f8892
 - item_id: Restoration-Programme-LANE-009
   title: Candidate E proper-function partition
@@ -859,7 +859,7 @@ items:
   public_locator: Candidate E exact packet and independent-audit finding
   repository_relevance: Historical packet explicitly lacked a counted cold audit; retain as a research program,
     not an admitted theorem.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
 - item_id: Restoration-Programme-LANE-010
   title: Candidate G derivational unification
   source_surface: RECOVERED_ARCHIVE_MEMBER
@@ -869,7 +869,7 @@ items:
   public_locator: Candidate G theorem packet and audit boundary
   repository_relevance: Exact theorem packet exists, but the historical independent-audit record reports no counted
     cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: 781eb3cba34cc9c79b077d417abb9eb0c83c5274e234922ff895560521c637e6
 - item_id: Restoration-Programme-LANE-011
   title: Tensor representations and Bitter Lesson discipline
@@ -880,7 +880,7 @@ items:
   public_locator: 'V7 transcript topic receipt: tensor, permutation checks, missingness, kill conditions'
   repository_relevance: Preserve the representation-learning protocol and anti-hand-authored-taxonomy warning without
     inventing the missing seventh A-G definition.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   campaign_epoch: CROSS_EPOCH_NAVIGATION_ONLY
 - item_id: Restoration-Programme-LANE-012
   title: Agentic communication program
@@ -891,7 +891,7 @@ items:
   public_locator: Agentic communication and language addendum; exact SHA-256
   repository_relevance: Preserve multi-agent receipt, authorization, provenance, acknowledgment, and common-knowledge
     burdens as a program unless separately audited.
-  owner_path: docs/project-closure/restoration-v11/programs/agentic-communication.md
+  owner_path: docs/project-closure/ar8r-v11/programs/agentic-communication.md
   sha256: 1857fed8ed1e7f00255930392d643f734bfb0d9f7fbf21d6b1913892ace856d8
   campaign_epoch: LATER_PMR_CHARTER
 - item_id: Restoration-Programme-LANE-013
@@ -902,7 +902,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Agentic communication and language addendum; exact SHA-256
   repository_relevance: Preserve translation-fibre, occurrence-meaning, version-applicability, and authority boundaries.
-  owner_path: docs/project-closure/restoration-v11/programs/language-translation-and-version-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/language-translation-and-version-custody.md
   sha256: 1857fed8ed1e7f00255930392d643f734bfb0d9f7fbf21d6b1913892ace856d8
   campaign_epoch: LATER_PMR_CHARTER
 - item_id: Restoration-Programme-LANE-014
@@ -914,7 +914,7 @@ items:
   public_locator: V7 topic receipt and downloaded PRH/SAC custody analyses
   repository_relevance: Keep identity, state, function, lineage, provenance root, and evidential independence distinct;
     historical terms remain unassigned without exact source.
-  owner_path: docs/project-closure/restoration-v11/programs/tac-sac-identity-and-independence.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tac-sac-identity-and-independence.md
   campaign_epoch: CROSS_EPOCH_NAVIGATION_ONLY
 - item_id: Restoration-Programme-LANE-015
   title: Uncreated grammar and articulability
@@ -925,7 +925,7 @@ items:
   public_locator: Uncreated-grammar addendum; exact SHA-256
   repository_relevance: Preserve grammar/articulability questions and nonbridge constraints; do not treat program
     theorem labels as admitted results.
-  owner_path: docs/project-closure/restoration-v11/programs/uncreated-grammar-and-articulability.md
+  owner_path: docs/project-closure/ar8r-v11/programs/uncreated-grammar-and-articulability.md
   sha256: 1857fed8ed1e7f00255930392d643f734bfb0d9f7fbf21d6b1913892ace856d8
   campaign_epoch: LATER_PMR_CHARTER
 - item_id: Restoration-Programme-LANE-016
@@ -937,7 +937,7 @@ items:
   public_locator: Portfolio and source-ascent custody receipt
   repository_relevance: Preserve rival architectures, plural realization, common-bearer guards, epistemic unification,
     and transcendental-ascent burdens without claiming a champion.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-n-r5-track-t-and-source-ascent.md
   campaign_epoch: CROSS_EPOCH_NAVIGATION_ONLY
 - item_id: Restoration-Programme-LANE-017
   title: Ten Advances custody and formalization scope
@@ -948,7 +948,7 @@ items:
   public_locator: Ten Advances custody matrices in V8 download inventory
   repository_relevance: Preserve exact coverage and scope ceilings; no external review, source specialist confirmation,
     or adoption.
-  owner_path: docs/project-closure/restoration-v11/programs/ten-advances-and-source-custody.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ten-advances-and-source-custody.md
 - item_id: Restoration-Programme-LANE-018
   title: Theorem-family deduplication and false multiplicity
   source_surface: V8_DOWNLOADED_AND_V7
@@ -958,7 +958,7 @@ items:
   public_locator: V8 family/ancestry and false-multiplicity records
   repository_relevance: Prevent repeated formal skeletons from receiving duplicate independent origin or novelty
     credit.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-THEOREM-FAMILY-REGISTRY-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-THEOREM-FAMILY-REGISTRY-V1.yaml
 - item_id: Restoration-Programme-LANE-019
   title: V8 exact/reconstruction/replacement identity authority
   source_surface: CURRENT_MAIN_V8_PACKET
@@ -968,7 +968,7 @@ items:
   public_locator: Current main Restoration-Programme V8 identity index
   repository_relevance: Preserve 18 exact target recoveries, T150 replacement-only, T354 blocked, T366 reconstruction-only,
     and 22 unresolved identities.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
 - item_id: Restoration-Programme-LANE-020
   title: Institutional-memory correction
   source_surface: SUPPLIED_CORRECTION_PACKET
@@ -978,7 +978,7 @@ items:
   public_locator: Pre-PMR institutional-memory correction; exact SHA-256
   repository_relevance: Cross-checks Candidate 1, the false-meniscus incident, the T299/T300 pilot, tensor debate,
     Bitter Lesson, and family-registry omissions.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 78adca85a7ca206704dc1bf05d9abe1a74047bea65936fedaadb81966b80a8a0
 - item_id: Restoration-Programme-LANE-021
   title: Proper functionalism and epistemic unification
@@ -989,7 +989,7 @@ items:
   public_locator: 'V7 topic receipt: proper function and distributed epistemic integration'
   repository_relevance: Retain proper-function, defeater, integration, and noncollapse burdens across theological,
     epistemic, and agentic lanes.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
 - item_id: Restoration-Programme-LANE-022
   title: Historical unresolved identity set
   source_surface: CURRENT_MAIN_V8_PACKET
@@ -999,7 +999,7 @@ items:
   public_locator: Current main V8 unresolved ledger
   repository_relevance: Exactly 22 historical identities remain without exact payload; none may receive invented
     wording or repository-ready status.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-CANONICAL-THEOREM-ORIGIN-REGISTRY-V6.yaml
 - item_id: Restoration-Programme-LANE-023
   title: Whole-thread attachment surface
   source_surface: V7_ATTACHMENT_INDEX
@@ -1009,7 +1009,7 @@ items:
   public_locator: 'V7 attachment index: 1,127 visible rows; exact SHA-256'
   repository_relevance: The full locator-bearing index remains private; V8 classified 464 mandatory first-party
     appearances and recovered 65 exact downloaded files.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 671bdfbfe22d95fa806e90577bc3e6a7d9118efb954d31305c3433c07fca2d2c
 - item_id: Restoration-Programme-LANE-024
   title: First-party attachment custody closure
@@ -1020,7 +1020,7 @@ items:
   public_locator: 'V8 first-party custody ledger: 464 rows; exact SHA-256'
   repository_relevance: Sixty-five files were recovered and rehashed; 399 appearances ended in exact unavailable
     or boundary dispositions rather than inferred absence.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: fb1a1df318ad7a1e235891ed739fe4b7bff9c997c79430d27c9cfee108ac82d9
 - item_id: Restoration-Programme-LANE-025
   title: Activity file-reference universe
@@ -1031,7 +1031,7 @@ items:
   public_locator: 'V8 Activity file-reference ledger: 17,293 appearances; exact SHA-256'
   repository_relevance: The private locator ledger establishes the breadth of referenced artifacts; filename absence
     from current main is a search lead, not automatic publication authority.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: f561114d0c3af1218e6fc144a6fdf35009dd4483d19be2835e5f75d48006a547
 - item_id: Restoration-Programme-LANE-026
   title: Structured Activity assessment
@@ -1042,7 +1042,7 @@ items:
   public_locator: 'V8 Activity assessment ledger: 1,490 rows across 43 structurally parsed flyouts; exact SHA-256'
   repository_relevance: Commands, outputs, heredocs, writes, audits, repairs, errors, and artifact references were
     searched; raw bodies remain private.
-  owner_path: docs/project-closure/restoration-v11/Restoration-V11-DEFERRED-AND-EXCLUDED.md
+  owner_path: docs/project-closure/ar8r-v11/AR8R-V11-DEFERRED-AND-EXCLUDED.md
   sha256: 4aa36d103767bbfd065cb2e138a54f7b482cf7aa09aade1b6183639bca064821
 - item_id: Restoration-Programme-HIST-T89
   title: 'T89: Source provenance does not entail translation truth'
@@ -1053,7 +1053,7 @@ items:
   public_locator: V5 theorem-origin registry record T89
   repository_relevance: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported
     by this row.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   sha256: 843a7b7b238cfccc6b45934644f0568cc84e7826ebeddd9528511bf37111b440
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-HIST-T99
@@ -1065,7 +1065,7 @@ items:
   public_locator: V5 theorem-origin registry record T99
   repository_relevance: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported
     by this row.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   sha256: 843a7b7b238cfccc6b45934644f0568cc84e7826ebeddd9528511bf37111b440
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-HIST-T100
@@ -1077,7 +1077,7 @@ items:
   public_locator: V5 theorem-origin registry record T100
   repository_relevance: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported
     by this row.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   sha256: 843a7b7b238cfccc6b45934644f0568cc84e7826ebeddd9528511bf37111b440
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-HIST-T244
@@ -1089,7 +1089,7 @@ items:
   public_locator: V5 theorem-origin registry record T244
   repository_relevance: Exact bounded historical ledger statement and audit disposition; proof bytes are not imported
     by this row.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SELECTED-HISTORICAL-BOUNDARY-RECORDS-V1.yaml
   sha256: 843a7b7b238cfccc6b45934644f0568cc84e7826ebeddd9528511bf37111b440
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-E-ARGUMENT
@@ -1100,7 +1100,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate E argument SHA-256 receipt
   repository_relevance: Exact Candidate E member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   sha256: 17fcba74e46f016ffe8c4d84c5248f4692e03052ac30dd3df1789f62a94cc14a
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-E-FORMAL
@@ -1111,7 +1111,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate E formal SHA-256 receipt
   repository_relevance: Exact Candidate E member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   sha256: 774d241695b4e8df5865008918d4e601a2e26f6d9c31bea034b3351c14b810c3
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-E-AUDIT
@@ -1122,7 +1122,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate E audit SHA-256 receipt
   repository_relevance: Exact Candidate E member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   sha256: 895b1d65c37af6661c8fe8b3f8a020053e12c7b40d34750b7b3544001c06d19b
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-E-NOVELTY
@@ -1133,7 +1133,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate E novelty SHA-256 receipt
   repository_relevance: Exact Candidate E member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/proper-function-and-candidate-e.md
+  owner_path: docs/project-closure/ar8r-v11/programs/proper-function-and-candidate-e.md
   sha256: 34be7fd80c8f97ab348859291b412a7fc0a59e6fce418b1de289b2a9014c468e
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-G-ARGUMENT
@@ -1144,7 +1144,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate G argument SHA-256 receipt
   repository_relevance: Exact Candidate G member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: cb6021b4a7a1363ba77ece8e1c8e9d6d9a1b923ec9a27ed6bd14fccb2f822f7f
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-G-THEOREM
@@ -1155,7 +1155,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate G theorem SHA-256 receipt
   repository_relevance: Exact Candidate G member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: 781eb3cba34cc9c79b077d417abb9eb0c83c5274e234922ff895560521c637e6
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-G-FORMAL
@@ -1166,7 +1166,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate G formal SHA-256 receipt
   repository_relevance: Exact Candidate G member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: 6b3828ec336a3c2ce442232b4b1fc4c8a00920b481485f82573a569a59c50930
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-G-AUDIT
@@ -1177,7 +1177,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate G audit SHA-256 receipt
   repository_relevance: Exact Candidate G member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: 910e43e7547caf7988080201b652350c03cb8144bbc9566758e08cd708385326
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CAND-G-NOVELTY
@@ -1188,7 +1188,7 @@ items:
   recommended_disposition: DEFERRED_INSUFFICIENT_AUDIT
   public_locator: Candidate G novelty SHA-256 receipt
   repository_relevance: Exact Candidate G member custody; no counted cold audit.
-  owner_path: docs/project-closure/restoration-v11/programs/candidate-g-derivational-unification.md
+  owner_path: docs/project-closure/ar8r-v11/programs/candidate-g-derivational-unification.md
   sha256: 1cb9a1b6b745835fb82e475e4e58367040a61891418a40658f828523f5f95754
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: T228-CANONICAL
@@ -1199,7 +1199,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: Canonical T228 repaired payload hash
   repository_relevance: Canonical T228 bytes; supersedes the pre-renumber T227-labelled copy.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t228-strict-progress-coinductive-collapse.md
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t228-strict-progress-coinductive-collapse.md
   sha256: 25c94b9b0b52f814ea02931a2e1b7370ac8866a32fd7bbd48925671c9f11c9ec
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: T228-REREVIEW
@@ -1210,7 +1210,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: T228 identity-custody rereview hash
   repository_relevance: Confirms T228 canonical precedence without duplicate credit.
-  owner_path: docs/project-closure/restoration-v11/theorems/restoration-programme-t227-t228-validation-receipt.yaml
+  owner_path: docs/project-closure/ar8r-v11/theorems/ar8r-t227-t228-validation-receipt.yaml
   sha256: c94f951b83fb3c87fd32669ecf4f99a84e9b66649a2fec8ada09f14e968f5669
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-REP-CONTROLLERS
@@ -1221,7 +1221,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Search-controller registry A-G hash receipt
   repository_relevance: Bounded representation/controller custody with no predictive or tensor promotion.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   sha256: a433c729296f55191308ef9adb1cedae123a8c03c73d07c990de18154bb2aafc
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-REP-CONTROLLER-RESULT
@@ -1232,7 +1232,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Historical controller evaluation hash receipt
   repository_relevance: Bounded representation/controller custody with no predictive or tensor promotion.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   sha256: a4386a97bf5f0a43f95737286a6812766602f77e3a5080daa2ddddfd6da5ac39
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-REP-PREREG
@@ -1243,7 +1243,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Representation diagnostic preregistration A-F hash receipt
   repository_relevance: Bounded representation/controller custody with no predictive or tensor promotion.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   sha256: 037ca6517428a18f2b5397815cd8cfa3faac32e659a69b70260089a6836e5bc9
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-REP-P186
@@ -1254,7 +1254,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: P186 underpowered representation diagnostic hash receipt
   repository_relevance: Bounded representation/controller custody with no predictive or tensor promotion.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   sha256: 9f70ce3e8d9f9b85107cf06e1cbe5b5cd08bd8dfcd6df037ecac99ec64f98979
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-REP-AUDIT77
@@ -1265,7 +1265,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: P186 representation diagnostic audit 77 hash receipt
   repository_relevance: Bounded representation/controller custody with no predictive or tensor promotion.
-  owner_path: docs/project-closure/restoration-v11/programs/tensor-and-bitter-lesson.md
+  owner_path: docs/project-closure/ar8r-v11/programs/tensor-and-bitter-lesson.md
   sha256: 41a7a2cfe93f593132da5d5e8d3a8238907901ccc3d44b79cca284014f908672
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: T296
@@ -1276,7 +1276,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: T296 exact theorem hash
   repository_relevance: Audited parity counterexample with zero general novelty and bounded PRH consequence.
-  owner_path: docs/project-closure/restoration-v11/programs/prh-higher-order-and-causal-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/programs/prh-higher-order-and-causal-restoration.md
   sha256: 39f604bceaa31eede474226ebdec642cfe1d683188fe9a2a012101d0d16ec9a9
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-P478
@@ -1287,7 +1287,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: P478 protocol hash
   repository_relevance: Protocol ready and unrun; zero empirical-result credit.
-  owner_path: docs/project-closure/restoration-v11/programs/prh-higher-order-and-causal-restoration.md
+  owner_path: docs/project-closure/ar8r-v11/programs/prh-higher-order-and-causal-restoration.md
   sha256: 35b4305a1d24462755dcc89cb790ef8d046a71fbab042d08f3326ec4f8a54d74
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-R5-P480
@@ -1298,7 +1298,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: P480 R5 control hash
   repository_relevance: Exact rival-control custody and defeat conditions; not a universal theorem.
-  owner_path: docs/project-closure/restoration-v11/programs/restoration-programme-r5-minimal-nonintegration-control.md
+  owner_path: docs/project-closure/ar8r-v11/programs/ar8r-r5-minimal-nonintegration-control.md
   sha256: 19251d19bf7187defc47667895c011bf9007127c745aa8ababad21edec7b0fa4
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-CORR-AGCOM
@@ -1309,7 +1309,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 'Supplied correction hash: 1857fed8ed1e7f00255930392d643f734bfb0d9f7fbf21d6b1913892ace856d8'
   repository_relevance: Program routing and burden authority; not theorem admission.
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   sha256: 1857fed8ed1e7f00255930392d643f734bfb0d9f7fbf21d6b1913892ace856d8
   campaign_epoch: LATER_PMR_OR_CORRECTION
 - item_id: Restoration-Programme-CORR-FRONTIER
@@ -1320,7 +1320,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 'Supplied correction hash: e64517b2036fc2b5f3c07153a86f6eeee53dfc8b21c2f63a9769f8dcea848991'
   repository_relevance: Program routing and burden authority; not theorem admission.
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   sha256: e64517b2036fc2b5f3c07153a86f6eeee53dfc8b21c2f63a9769f8dcea848991
   campaign_epoch: LATER_PMR_OR_CORRECTION
 - item_id: Restoration-Programme-CORR-ACTIVATION
@@ -1331,7 +1331,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 'Supplied correction hash: 1eb9726475b99da97aa710ed318bb1f274e805eb600f0e0e10e90aa59b106633'
   repository_relevance: Program routing and burden authority; not theorem admission.
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   sha256: 1eb9726475b99da97aa710ed318bb1f274e805eb600f0e0e10e90aa59b106633
   campaign_epoch: LATER_PMR_OR_CORRECTION
 - item_id: Restoration-Programme-CORR-SCOPE
@@ -1342,7 +1342,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 'Supplied correction hash: 3389322a773d3610ed30590dff941452305612d4f95c05759e230761518a722d'
   repository_relevance: Program routing and burden authority; not theorem admission.
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   sha256: 3389322a773d3610ed30590dff941452305612d4f95c05759e230761518a722d
   campaign_epoch: LATER_PMR_OR_CORRECTION
 - item_id: Restoration-Programme-CORR-MEMORY
@@ -1353,7 +1353,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 'Supplied correction hash: 78adca85a7ca206704dc1bf05d9abe1a74047bea65936fedaadb81966b80a8a0'
   repository_relevance: Program routing and burden authority; not theorem admission.
-  owner_path: docs/project-closure/restoration-v11/programs/program-surface-and-correction-custody.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/program-surface-and-correction-custody.yaml
   sha256: 78adca85a7ca206704dc1bf05d9abe1a74047bea65936fedaadb81966b80a8a0
   campaign_epoch: LATER_PMR_OR_CORRECTION
 - item_id: Restoration-Programme-PMR-BOUNDARY
@@ -1364,7 +1364,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Current PMR boundary receipt hash
   repository_relevance: Separates exact PMR-001 through PMR-006 sources and the ten admitted scoped PMR-007 proposals through Round 20 V2 from historical Restoration-Programme and adopted theory; later exact packets are indexed by the companion post-merge catalog.
-  owner_path: docs/project-closure/restoration-v11/programs/post-merge-pmr-boundary.md
+  owner_path: docs/project-closure/ar8r-v11/programs/post-merge-pmr-boundary.md
   sha256: bae107b932c7a9bfd410163b8890c6a94dff048e4a81b0935ebc9a93a0257887
   campaign_epoch: LATER_PMR
 - item_id: Restoration-Programme-SOURCE-DELTA-46
@@ -1375,7 +1375,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 46-row source-status delta receipt
   repository_relevance: Preserves source-status row count and hash without importing private source text.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
   sha256: a8173daed449fda622e2077b2fa06b761bc8d7c15d0bcbd8a3b4c0574f6a8062
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-SOURCE-CROSSWALK-27
@@ -1386,7 +1386,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: 27-row source/formal crosswalk receipt
   repository_relevance: Preserves typed crosswalk count and anti-promotion boundaries.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-FORMAL-CROSSWALK-RECEIPT-V2.yaml
   sha256: 05b8cc557e897f33a5c6a01b0d6bb1761ebd438d83242d3b08e2f337d14c6f0c
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-PIECE-COUNT
@@ -1397,7 +1397,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Piece-count disposition hash
   repository_relevance: Preserves 914 as a derived scalar, not exact identity recovery.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PIECE-COUNT-DISPOSITION-V5.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PIECE-COUNT-DISPOSITION-V5.yaml
   sha256: b31be40f8ca37c1170dac246d6f27634aefe3d50ff0287ec04414893606b1fd7
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-RENUMBER-P307-P322
@@ -1408,7 +1408,7 @@ items:
   recommended_disposition: PUBLIC_SUMMARY
   public_locator: Renaming-crosswalk hash
   repository_relevance: Preserves zero theorem, novelty, and duration credit under pending custody review.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-P307-P322-RENAMING-CROSSWALK-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-P307-P322-RENAMING-CROSSWALK-V2.yaml
   sha256: 4b7f236152aa0e5083f105cbbe576dd0ade72a262dc6b06a502e8de83b1c6f3f
   campaign_epoch: HISTORICAL_Restoration-Programme
 - item_id: Restoration-Programme-SOURCE-UNIVERSE
@@ -1420,7 +1420,7 @@ items:
   public_locator: V11 source-universe receipt and sanitized row maps
   repository_relevance: Preserves the V7/V8 structural maps and additionally accounts for all 1,007 V11 attachment rows,
     187 V11 download rows, 10 V11 archive instances, and 506 distinct V11 archive-member hashes without private content.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-SOURCE-UNIVERSE-RECEIPT-V2.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-SOURCE-UNIVERSE-RECEIPT-V2.yaml
   campaign_epoch: V13_TWO_THREAD_CLOSURE
 - item_id: Restoration-Programme-HR-P236P242-T236-V1
   title: Collision-safe recovery of the earlier finite positive-Horn coinductive truth residual guard
@@ -1431,7 +1431,7 @@ items:
   public_locator: P236-P242 visible Activity heredoc and collision receipt
   repository_relevance: Preserves an exact 1,408-byte historical payload under a fresh recovery identity because V5 already
     assigns T236 to a different theorem. Canonical V5 remains unchanged and the recovery receives no new theorem or novelty credit.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-HISTORICAL-ID-COLLISION-RECEIPT-P236-P242-V1.yaml
   sha256: 6e5f8fde52bd69c4c8e678b0ab7f0e2d5345ff4cf261cf143a7ecbb3c64835c5
   campaign_epoch: HISTORICAL_Restoration-Programme_COLLISION_RECOVERY_V13
 - item_id: Restoration-Programme-FLYWHEEL-CROSSWALK
@@ -1443,7 +1443,7 @@ items:
   public_locator: V11 program flywheel crosswalk
   repository_relevance: Names typed contributions and anti-laundering boundaries across source, language, communication,
     representation, restoration, candidates, Track T, R5, and provenance.
-  owner_path: docs/project-closure/restoration-v11/programs/Restoration-Programme-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/AR8R-RESEARCH-FLYWHEEL-CROSSWALK-V1.yaml
   campaign_epoch: V11_RECONCILIATION
 - item_id: OSM-LEARNING-TRAJECTORY-V12
   title: OSM learning-trajectory convergence crosswalk
@@ -1453,7 +1453,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: DOI 10.1038/s41586-024-08548-w and source-status row LAT-1
   repository_relevance: Reconnects the already integrated endpoint-versus-trajectory and latent-state source to the V11 milestone and flywheel owners without transferring empirical, normative, human, metaphysical, theorem, or meniscus credit.
-  owner_path: docs/project-closure/restoration-v11/programs/Restoration-Programme-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml
+  owner_path: docs/project-closure/ar8r-v11/programs/AR8R-OSM-LEARNING-TRAJECTORY-CONVERGENCE-CROSSWALK-V12.yaml
   source_access_copy_sha256: 0d097cba7bbb25a949e2bf95af28b5a2259bd8d60b0e5fac5a74cdf7d05aa814
   source_access_copy_bytes: 137824
   campaign_epoch: V12_PROGRAM_INTEGRATION
@@ -1465,7 +1465,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: Deep BL-BV semantic reissue receipt and 22-file public source surface
   repository_relevance: Preserves the visible Deep BL-BV dispositions while keeping 26 regenerated response-linked files separate from the two exact originals and from the exact Deep A-BK snapshot.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PMR007-DEEP-BL-BV-CUSTODY-REISSUE-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PMR007-DEEP-BL-BV-CUSTODY-REISSUE-V1.yaml
   sha256: 41548bcf31610e77b8cee2cd4a2b4687fda2bd100ba0a0298fe5eeca7bca944d
   campaign_epoch: POST_MERGE_PMR007_SEMANTIC_REISSUE
 - item_id: PMR007-DEEP-BW-CJ-SEMANTIC-REISSUE
@@ -1476,7 +1476,7 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: Deep BW-CJ semantic reissue receipt, 40-file public source surface, rejected V2 attempt, and bounded V3 intake checker
   repository_relevance: Preserves fourteen proposal identities, rejects the V1 false-pass and V2 tautological repetition, and records only constructed V3 finite-signature witnesses without adoption or source-world transfer.
-  owner_path: docs/project-closure/restoration-v11/provenance/Restoration-Programme-PMR007-DEEP-BW-CJ-CUSTODY-REISSUE-V1.yaml
+  owner_path: docs/project-closure/ar8r-v11/provenance/AR8R-PMR007-DEEP-BW-CJ-CUSTODY-REISSUE-V1.yaml
   campaign_epoch: POST_MERGE_PMR007_SEMANTIC_REISSUE
 - item_id: Restoration-Programme-EXTERNAL-CHALLENGERS-A-B
   title: Bounded common-intervention external challenge custody
@@ -1486,43 +1486,43 @@ items:
   recommended_disposition: PUBLIC_INTEGRATE
   public_locator: post-merge-proposals/external-challenges
   repository_relevance: Preserves a sound bounded collision core, explicit coverage gaps, finite ancestry corroboration, the original Lean failure, and a standalone repaired draft without theory promotion.
-  owner_path: docs/project-closure/restoration-v11/post-merge-proposals/external-challenges/README.md
+  owner_path: docs/project-closure/ar8r-v11/post-merge-proposals/external-challenges/README.md
   campaign_epoch: POST_MERGE_EXTERNAL_CHALLENGE_REVIEW
 v11_task7_public_owners:
   hash_policy: INCLUDED_IN_FINAL_V11_SHA256SUMS_AND_RELEASE_MANIFEST
   owners:
-    - {path: programs/deferred-candidate-source/README.md, source_class: CURRENT_PUBLIC_OWNER, authority: CUSTODY_WRAPPER_ONLY, adoption_effect: NONE}
-    - {path: provenance/Restoration-Programme-DEEP-CONTEXT-SOURCE-RECEIPT-V11.yaml, source_class: RECOVERED_CONTEXT, authority: BYTE_CUSTODY, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.md, source_class: CURRENT_PUBLIC_OWNER, authority: HUMAN_READABLE_STATUS_OVERLAY, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: CURRENT_STATUS_OVERLAY, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: BRIDGE_STATUS_OWNER, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.md, source_class: CURRENT_PUBLIC_OWNER, authority: HUMAN_READABLE_COMPATIBILITY_OWNER, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: COMPATIBILITY_OWNER, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, source_class: NEW_V11, authority: TYPED_RESEARCH_MATRIX, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml, source_class: NEW_V11, authority: LIVE_RIVAL_MATRIX, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, source_class: NEW_V11, authority: NONCOLLAPSE_REGISTRY, adoption_effect: NONE}
-    - {path: programs/Restoration-Programme-FULL-PROGRAM-REENTRY-COMPATIBILITY-RESOLUTION-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: COMPATIBILITY_CORRECTION, adoption_effect: NONE}
-    - {path: formalization/Restoration-V11-LEAN-FORMALIZATION-QUEUE.md, source_class: NEW_V11, authority: HUMAN_READABLE_QUEUE_ONLY, adoption_effect: NONE}
-    - {path: formalization/Restoration-V11-LEAN-FORMALIZATION-QUEUE.yaml, source_class: NEW_V11, authority: QUEUE_ONLY, adoption_effect: NONE}
-    - {path: formalization/Restoration-Programme-PMR007-TEN-RESULT-FORMALIZATION-MAP-V11.yaml, source_class: LATER_PMR_RESULT, authority: PROPOSAL_FORMALIZATION_MAP, adoption_effect: PENDING}
-    - {path: provenance/Restoration-Programme-TWO-THREAD-SYNTHESIS-RECEIPT-V11.yaml, source_class: CUSTODY_RECEIPT, authority: HASH_COUNT_ONLY, adoption_effect: NONE}
-    - {path: provenance/Restoration-Programme-TEN-ADVANCES-STATIC-CONFLICT-RECEIPT-V11.yaml, source_class: RECOVERED_CONTEXT, authority: CONFLICT_RECEIPT, adoption_effect: NONE}
-    - {path: provenance/Restoration-Programme-THEOREM-FAMILY-RELATION-CROSSWALK-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: V5_RELATION_INDEX, adoption_effect: NONE}
-    - {path: programs/ten-advances-connes-rigidity-dispute.md, source_class: NEW_V11, authority: UNRESOLVED_DISPUTE_OWNER, adoption_effect: NONE}
-    - {path: provenance/Restoration-Programme-CONNES-RIGIDITY-DISPUTE-RECEIPT-V11.yaml, source_class: CUSTODY_RECEIPT, authority: PUBLIC_SAFE_DISPUTE_RECEIPT, adoption_effect: NONE}
-    - {path: provenance/Restoration-Programme-LEAN-STATUS-MAP-V7.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: STATIC_STATUS_PLUS_OPEN_AUDIT, adoption_effect: NONE}
-    - {path: governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.md, source_class: NEW_V11, authority: HUMAN_READABLE_GOVERNANCE_GATE, adoption_effect: NONE}
-    - {path: governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, source_class: NEW_V11, authority: GOVERNANCE_GATE, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/deferred-candidate-source/README.md, source_class: CURRENT_PUBLIC_OWNER, authority: CUSTODY_WRAPPER_ONLY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-DEEP-CONTEXT-SOURCE-RECEIPT-V11.yaml, source_class: RECOVERED_CONTEXT, authority: BYTE_CUSTODY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.md, source_class: CURRENT_PUBLIC_OWNER, authority: HUMAN_READABLE_STATUS_OVERLAY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-THREE-TRACK-A-TO-N-ARCHITECTURE-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: CURRENT_STATUS_OVERLAY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-TRANSCENDENTAL-BRIDGE-AND-RIVAL-LEDGER-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: BRIDGE_STATUS_OWNER, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.md, source_class: CURRENT_PUBLIC_OWNER, authority: HUMAN_READABLE_COMPATIBILITY_OWNER, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R_TRANSCENDENTAL_ORTHABILITY_AND_SOURCE_ASCENT_V2.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: COMPATIBILITY_OWNER, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-PROPER-FUNCTION-TYPED-MATRIX-V11.yaml, source_class: NEW_V11, authority: TYPED_RESEARCH_MATRIX, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-ONTOLOGY-AND-REPRESENTATION-ALTERNATIVES-MATRIX-V11.yaml, source_class: NEW_V11, authority: LIVE_RIVAL_MATRIX, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-TAC-SAC-TYPED-COORDINATE-AND-COUNTERMODEL-REGISTRY-V11.yaml, source_class: NEW_V11, authority: NONCOLLAPSE_REGISTRY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/AR8R-FULL-PROGRAM-REENTRY-COMPATIBILITY-RESOLUTION-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: COMPATIBILITY_CORRECTION, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/formalization/AR8R-V11-LEAN-FORMALIZATION-QUEUE.md, source_class: NEW_V11, authority: HUMAN_READABLE_QUEUE_ONLY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/formalization/AR8R-V11-LEAN-FORMALIZATION-QUEUE.yaml, source_class: NEW_V11, authority: QUEUE_ONLY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/formalization/AR8R-PMR007-TEN-RESULT-FORMALIZATION-MAP-V11.yaml, source_class: LATER_PMR_RESULT, authority: PROPOSAL_FORMALIZATION_MAP, adoption_effect: PENDING}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-TWO-THREAD-SYNTHESIS-RECEIPT-V11.yaml, source_class: CUSTODY_RECEIPT, authority: HASH_COUNT_ONLY, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-TEN-ADVANCES-STATIC-CONFLICT-RECEIPT-V11.yaml, source_class: RECOVERED_CONTEXT, authority: CONFLICT_RECEIPT, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-THEOREM-FAMILY-RELATION-CROSSWALK-V11.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: V5_RELATION_INDEX, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/programs/ten-advances-connes-rigidity-dispute.md, source_class: NEW_V11, authority: UNRESOLVED_DISPUTE_OWNER, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-CONNES-RIGIDITY-DISPUTE-RECEIPT-V11.yaml, source_class: CUSTODY_RECEIPT, authority: PUBLIC_SAFE_DISPUTE_RECEIPT, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/provenance/AR8R-LEAN-STATUS-MAP-V7.yaml, source_class: CURRENT_PUBLIC_OWNER, authority: STATIC_STATUS_PLUS_OPEN_AUDIT, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.md, source_class: NEW_V11, authority: HUMAN_READABLE_GOVERNANCE_GATE, adoption_effect: NONE}
+    - {path: docs/project-closure/ar8r-v11/governance/ORTHEMOLOGICAL-SPECIFICATION-WARRANT-OSW-15.yaml, source_class: NEW_V11, authority: GOVERNANCE_GATE, adoption_effect: NONE}
 v11_task7a_owner_program_charter:
   source_class: OWNER_SUPPLIED_RESEARCH_PROGRAM_CHARTER
   authority: PROPOSAL_ONLY_UNTIL_REVIEWED
   charter:
-    path: programs/Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
+    path: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONE-ARCHITECTURE-V1.md
     sha256: f4245d44e79e50c9fbef9173ee22e50795a08b02c027059d4abbae2aef15a0c8
     bytes: 76682
     preservation: VERBATIM_MINUS_TEXT_GIT_ATTRIBUTE
   projection:
-    path: programs/Restoration-Programme-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
+    path: docs/project-closure/ar8r-v11/programs/AR8R-ORTHEMOLOGY-MENISCUS-MILESTONES-V1.yaml
     milestone_count: 18
     meniscus_candidate_count: 9
     dependency_phase_count: 6

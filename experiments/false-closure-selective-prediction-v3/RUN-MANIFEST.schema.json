@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "fcsp2-run-manifest.schema.json",
-  "title": "FCSP-2 run manifest (one per authorized run; none exists in this repository)",
+  "$id": "fcsp3-run-manifest.schema.json",
+  "title": "FCSP-3 run manifest (one per authorized run; none exists in this repository)",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -20,7 +20,7 @@
   ],
   "properties": {
     "packet_id": {
-      "const": "FCSP-2"
+      "const": "FCSP-3"
     },
     "packet_freeze_hash": {
       "type": "string",
@@ -117,6 +117,11 @@
         "cmd",
         "provider"
       ]
+    },
+    "outcome_affecting_deviation": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether an outcome-affecting protocol deviation occurred; absent defaults to false in analyze_fcsp3.py, and true triggers the mandatory inconclusive gate."
     }
   }
 }

@@ -19,7 +19,7 @@ source, a permissive axiom or an unrelated declaration readback.
 ## Owners and limits
 
 The [architecture](../architecture/V5-RESEARCH-CONTINUATIONS.md) states the claim
-boundaries and [provenance index](../provenance/v5-research-continuations/README.md)
+boundaries and [provenance index](https://github.com/theislampill/orthemology/blob/a7ff0e33d1a299db640041c46b1af81ca70851f6/docs/provenance/v5-research-continuations/README.md)
 links the actual source/review material. Existing occurrence-centred core,
 terminology, verdict, multi-actor, application and historical v5 owners retain
 their roles. The obligation crosswalk adds exact successor links without

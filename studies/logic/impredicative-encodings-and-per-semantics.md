@@ -6,6 +6,8 @@
 
 *Part 1 of Encodings and Witnesses: erased terms, Church numbers, pair-state compiler, generic probe, fixed scalar-fusion witness, Full-PER semantics, and homogeneous-PER countermodel.*
 
+> **Classical Type-Theory & Realizability Ancestry (`MED-14`):** The combinatory/lambda conversion calculus, reducibility/computability predicates, partial equivalence relation (PER) / realizability semantics, intensional-vs.-extensional type-theory boundaries, and Lean meta-theory used across `studies/logic/` build on established classical literature: G. Kreisel (1959, *Interpretation of Analysis by Means of Constructive Functionals of Finite Types*); W. W. Tait (1967, *Intensional Interpretations of Functionals of Finite Type I*); A. S. Troelstra (1973, *Metamathematical Investigation of Intuitionistic Arithmetic and Analysis*); P. Martin-Löf (1975/1984, *Intuitionistic Type Theory*); H. P. Barendregt (1984, *The Lambda Calculus: Its Syntax and Semantics*); R. L. Constable et al. (1986, *Implementing Mathematics with the Nuprl Proof Development System*); T. Streicher (1991, *Semantics of Type Theory*); M. Hofmann (1995, *Extensional Concepts in Intensional Type Theory*); and M. Carneiro (2019, *The Type Theory of Lean*). Programme-specific contributions lie strictly in the bounded formal separation witnesses and audited Lean 4 models documented in these chapters.
+
 ---
 
 ## 1. Erased terms and the identity judgment

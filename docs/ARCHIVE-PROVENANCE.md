@@ -25,7 +25,7 @@ git ls-tree -r --name-only a7ff0e33d1a299db640041c46b1af81ca70851f6
 |---|---:|---|
 | `research/` (`t20-v6-20261012`, `t20-live-20261009`, `source-fidelity`) | 8,433 | [studies/](../studies/README.md) (`mathematics/`, `foundations/`, `epistemology/`, `logic/`) and [formal/](../formal/README.md) |
 | `experiments/orthemology-v5-successors/`, `orthemology-v5-continuations/`, `orthemology-v5/` | 3,541 | [studies/](../studies/README.md), [formal/](../formal/README.md), [theory/lineages/](../theory/lineages/h-ics-v5/README.md), and [artifacts/](../artifacts/) |
-| `docs/project-closure/` (`restoration-v11`, `r3`, `r4`, `r7e-sol`, `reader-refactor-issue-35`, etc.) | 2,896 | [studies/restoration/](../studies/restoration/README.md) and [docs/decisions/](decisions/) |
+| `docs/project-closure/` (`ar8r-v11` [sanitized as `restoration-v11` in historical summaries], `r3`, `r4`, `r7e-sol`, `reader-refactor-issue-35`, etc.) | 2,896 | [studies/restoration/](../studies/restoration/README.md) and [docs/decisions/](decisions/) |
 | `docs/provenance/v5-*/` (raw tranche manifests and JSON ledgers) | 423 | Git history at `a7ff0e33d1a299db640041c46b1af81ca70851f6` |
 
 ## Epistemic Boundary

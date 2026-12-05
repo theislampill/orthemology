@@ -1,7 +1,6 @@
 # Dynamic orthing and latent-state learning
 
-**Status:** DRAFT — application-level extension (Decision 0024). OPUS CANDIDATE —
-REQUIRES FRESH FABLE REVIEW BEFORE MERGE. Establishes no empirical, human, or
+**Status:** DRAFT — application-level extension (Decision 0024). HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). Establishes no empirical, human, or
 metaphysical claim. The OSM/CSCG source is used for its reported abstract
 computational structure only (Sun et al., *Nature* 2025,
 doi:10.1038/s41586-024-08548-w). The retained access copy is custody evidence

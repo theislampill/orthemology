@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-21 · **Authority:** R7B owner authorization (Opus candidate pass) · **Status:** proposed-candidate · **Reopens nothing:** Decisions 0001–0024 stand. This **extends** the Decision 0021 daee application with the longitudinal/social structure it was missing, and adjudicates the daee gradient/field vocabulary. Application-level; no school-neutral core primitive is added.
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE. daee
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). daee
 statements are pinned to commit `c86b3c6673147b8802fe222373a165a37d4d24a8`. Status
 layers: **[direct]** daee says it; **[crosswalk]** this project's typed reading;
 **[creed-internal]** a claim the daee analysis presupposes. No empirical or

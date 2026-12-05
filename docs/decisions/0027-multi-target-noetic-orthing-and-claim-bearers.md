@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-21 · **Authority:** R7C owner authorization (Opus candidate pass) · **Status:** proposed-candidate (PR #9-child / R7C grandchild) · **Reopens nothing:** Decisions 0001–0026 stand; this extends the Decision 0021 daee application. daee pinned `c86b3c66`.
 
-**Provenance:** OPUS CANDIDATE — REQUIRES FRESH FABLE REVIEW BEFORE MERGE. No empirical or theological claim; asserts no soul access.
+**Provenance:** HISTORICAL R7 CANDIDATE (pre-merge banner retired on active main). No empirical or theological claim; asserts no soul access.
 
 ## Problem
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""FCSP-2 frozen analysis — implements EVERY endpoint declared in
+"""FCSP-3 frozen analysis — implements EVERY endpoint declared in
 ENDPOINTS.yaml and executes DECISION-RULES.yaml mechanically.
 
 Usage:
-  python analyze_fcsp2.py --runs runs.jsonl --manifest manifest.json \
+  python analyze_fcsp3.py --runs runs.jsonl --manifest manifest.json \
       --keys ../items/KEYS.json --out report.json
 
 Estimand and units (DESIGN.yaml): the inferential unit is the ITEM, paired
@@ -22,7 +22,10 @@ Synthetic (mock) inputs traverse everything and yield NO adjudicated outcome.
 import argparse
 import io
 import json
+import os
 import random
+
+PKT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 PERMS = 10000
 BOOTS = 2000
@@ -170,10 +173,14 @@ def perm_p_mean(diffs, seed=PSEED, n=PERMS):
 
 
 def perm_p_aurc(base_items, treat_items, common, seed=PSEED, n=PERMS):
-    obs = abs((aurc_from_items(treat_items, common) or 0)
-              - (aurc_from_items(base_items, common) or 0))
+    au_t0 = aurc_from_items(treat_items, common)
+    au_b0 = aurc_from_items(base_items, common)
+    if au_t0 is None or au_b0 is None:
+        return None
+    obs = abs(au_t0 - au_b0)
     rng = random.Random(seed)
     hits = 0
+    valid = 0
     for _ in range(n):
         b, t = {}, {}
         for iid in common:
@@ -181,10 +188,17 @@ def perm_p_aurc(base_items, treat_items, common, seed=PSEED, n=PERMS):
                 b[iid], t[iid] = treat_items[iid], base_items[iid]
             else:
                 b[iid], t[iid] = base_items[iid], treat_items[iid]
-        d = abs((aurc_from_items(t, common) or 0) - (aurc_from_items(b, common) or 0))
+        au_t = aurc_from_items(t, common)
+        au_b = aurc_from_items(b, common)
+        if au_t is None or au_b is None:
+            continue
+        valid += 1
+        d = abs(au_t - au_b)
         if d >= obs - 1e-12:
             hits += 1
-    return (hits + 1) / (n + 1)
+    if valid == 0:
+        return None
+    return (hits + 1) / (valid + 1)
 
 
 def boot_ci(fn, common, seed=BSEED, n=BOOTS):
@@ -237,9 +251,9 @@ def decide(report, rules):
         harm.append("structure overhead on negative controls")
     if fc_d is not None and fc_d > 0 and _p(fc_p) < P["alpha"]:
         harm.append("false-closure increase")
-    # Abstention-gaming guard (CRIT-05 repair): reject degenerate all-abstain treatment arms
+    # Abstention-gaming guard (CRIT-05 / PR45-R-EX1 repair): reject degenerate all-abstain treatment arms
     inapp_abs = e.get("inappropriate_abstention_rate_treatment")
-    if inapp_abs is not None and inapp_abs > P.get("max_inappropriate_abstention_rate", 0.20):
+    if inapp_abs is not None and inapp_abs > P["max_inappropriate_abstention_rate"]:
         harm.append("excessive inappropriate abstention (abstention-gaming guard)")
     gates = []
     for arm, r in report["failed_run_rate"].items():
@@ -334,11 +348,16 @@ def main():
             lambda s: (sum(treat[i]["false_closure"] - base[i]["false_closure"] for i in s) / len(s))
             if s else None, common_sub),
         "n_paired_items": len(fc_diffs)}
+    def _aurc_boot_diff(s):
+        if not s:
+            return None
+        at = aurc_from_items(treat, s)
+        ab = aurc_from_items(base, s)
+        return None if (at is None or ab is None) else (at - ab)
+
     endpoints["aurc_contrast"] = {
         "treatment_minus_baseline": au_diff, "perm_p": au_p, "holm_p": hp.get("aurc"),
-        "bootstrap_ci95": boot_ci(
-            lambda s: ((aurc_from_items(treat, s) or 0) - (aurc_from_items(base, s) or 0))
-            if s else None, common)}
+        "bootstrap_ci95": boot_ci(_aurc_boot_diff, common)}
     ra_diffs = [treat[i]["result_correct"] - base[i]["result_correct"] for i in common_sub
                 if base[i].get("result_correct") is not None
                 and treat[i].get("result_correct") is not None]
@@ -364,12 +383,24 @@ def main():
     endpoints["inappropriate_abstention_rate_treatment"] = (
         (sum(inapp_vals) / len(inapp_vals)) if inapp_vals else None)
 
+    # Typed manifest admission & deviation propagation (PR45-R-EX2 repair)
+    schema_path = os.path.join(PKT, "RUN-MANIFEST.schema.json")
+    try:
+        import jsonschema
+        schema = json.load(io.open(schema_path, encoding="utf-8"))
+        jsonschema.Draft202012Validator(schema).validate(manifest)
+    except ImportError:
+        pass
+    raw_dev = manifest.get("outcome_affecting_deviation", False)
+    if not isinstance(raw_dev, bool):
+        raise ValueError("manifest.outcome_affecting_deviation must be a boolean")
+
     report = {"schema": "orthemology-fcsp3-report-v1", "packet_id": "FCSP-3",
               "synthetic_smoke": synthetic, "run_id": manifest.get("run_id"),
               "n_records": len(records), "failed_run_rate": fail_rates,
               "unit_of_inference": "item (paired across arms); repeats averaged within item",
               "endpoints": endpoints,
-              "outcome_affecting_deviation": False}
+              "outcome_affecting_deviation": raw_dev}
     if synthetic:
         report["outcome"] = ("SYNTHETIC SMOKE TRAVERSAL — endpoints computed, decision rules "
                              "NOT adjudicated; no scientific result exists (Decision 0018)")

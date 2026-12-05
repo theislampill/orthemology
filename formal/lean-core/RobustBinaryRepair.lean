@@ -11,7 +11,7 @@ def excessOne (a e q : ℝ) : ℝ := (1-q)^2 - (a*(1/2-e)^2+(1-a)*(1/2)^2)
 def RobustGood (l u e eta q : ℝ) : Prop :=
   0 ≤ q ∧ q ≤ 1 ∧ ∀ a, l ≤ a → a ≤ u → excessZero a e q ≤ eta ∧ excessOne a e q ≤ eta
 
-def robustReport (l u e : ℝ) : ℝ := 1/2 + (l+u)/2*e + (u-l)/2*e^2
+def robustReport (l u e : ℝ) : ℝ := 1/2 + (l+u)/2*e - (u-l)/2*e^2
 def robustValue (l u e : ℝ) : ℝ := excessZero l e (robustReport l u e)
 
 lemma excessZero_expand (a e q : ℝ) :

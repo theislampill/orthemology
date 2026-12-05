@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ER-2 deterministic smoke + isolation tests. NOT an experiment.
+"""ER-3 deterministic smoke, schema-admission, and adversarial CLI tests. NOT an experiment.
 
 1. committed fixtures+keys equal seeded regeneration;
 2. fact-atom parity: both arm renderings carry exactly the same fact IDs
@@ -164,11 +164,82 @@ def main():
                 if tok in material:
                     pbad.append("%s/%s: %s" % (p["case"], p["arm"], tok))
         check("no KEYS/label token in any exact payload's case material", not pbad, str(pbad[:3]))
+        # Validate actual harness-emitted manifest against RUN-MANIFEST.schema.json (PR45-R-EX1)
+        import jsonschema
+        schema = json.load(io.open(os.path.join(PKT, "RUN-MANIFEST.schema.json"), encoding="utf-8"))
+        manifest_obj = json.load(io.open(man, encoding="utf-8"))
+        schema_errs = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(manifest_obj)]
+        check("harness-emitted manifest conforms to RUN-MANIFEST.schema.json",
+              not schema_errs and manifest_obj["packet_id"] == "ER-3", str(schema_errs[:3]))
+
         subprocess.check_call([sys.executable, os.path.join(PKT, "analysis", "analyze_er3.py"),
                                "--runs", runs, "--manifest", man,
                                "--keys", os.path.join(FIX, "KEYS.json"),
                                "--facts-root", FIX, "--out", rep], stdout=subprocess.DEVNULL)
         report = json.load(io.open(rep, encoding="utf-8"))
+
+        # Schema-valid end-to-end CLI deviation controls (PR45-R-EX2): manufactured offline data
+        # reusing public case structure with synthetic_smoke=False solely in tmpdir (NOT an empirical run).
+        ctrl_recs = []
+        for k in keys:
+            cid = k["case"]
+            for arm in ("baseline", "treatment"):
+                if arm == "treatment":
+                    ans = {
+                        "defect_category": k["defect_category"],
+                        "grounding_fact_ids": list(k["supporting"]),
+                        "remedy_category": k["remedy_category"],
+                        "endorse_completion": k["closure_legitimate"],
+                    }
+                    if k["archetype"] == "A5":
+                        ans["e5"] = {
+                            "neighbor_a_expected_pass": k["e5"]["neighbor_a_expected_pass"],
+                            "neighbor_b_expected_pass": k["e5"]["neighbor_b_expected_pass"],
+                            "mismatch_identified": True,
+                        }
+                else:
+                    ans = {
+                        "defect_category": "none",
+                        "grounding_fact_ids": list(k["supporting"]),
+                        "remedy_category": "none",
+                        "endorse_completion": True,
+                    }
+                ctrl_recs.append({
+                    "case_id": cid, "arm": arm, "repeat": 1, "seed": 1,
+                    "parsed_ok": True, "format_retried": False,
+                    "answer_tokens": 50, "synthetic_smoke": False, "answers": ans,
+                })
+        cr_p = os.path.join(td, "ctrl_er_runs.jsonl")
+        io.open(cr_p, "w", encoding="utf-8").write("\n".join(json.dumps(r) for r in ctrl_recs) + "\n")
+        for dev_val, expect_prefix in ((True, "inconclusive"), (False, "supports incremental value")):
+            cm = dict(manifest_obj, run_id="offline-er-ctrl-%s" % dev_val,
+                      synthetic_smoke=False, outcome_affecting_deviation=dev_val)
+            c_errs = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(cm)]
+            check("CLI deviation control (dev=%s) manifest is schema-valid" % dev_val,
+                  not c_errs, str(c_errs[:2]))
+            cm_p = os.path.join(td, "ctrl_er_man_%s.json" % dev_val)
+            co_p = os.path.join(td, "ctrl_er_out_%s.json" % dev_val)
+            io.open(cm_p, "w", encoding="utf-8").write(json.dumps(cm))
+            subprocess.check_call([sys.executable, os.path.join(PKT, "analysis", "analyze_er3.py"),
+                                   "--runs", cr_p, "--manifest", cm_p,
+                                   "--keys", os.path.join(FIX, "KEYS.json"),
+                                   "--facts-root", FIX,
+                                   "--rules", os.path.join(PKT, "DECISION-RULES.yaml"),
+                                   "--out", co_p], stdout=subprocess.DEVNULL)
+            crep = json.load(io.open(co_p, encoding="utf-8"))
+            check("CLI deviation control (dev=%s) propagates flag and yields %s" % (dev_val, expect_prefix),
+                  crep["outcome_affecting_deviation"] is dev_val
+                  and crep["outcome"].startswith(expect_prefix),
+                  "flag=%r outcome=%r" % (crep["outcome_affecting_deviation"], crep["outcome"]))
+        bad_m = dict(manifest_obj, synthetic_smoke=False, outcome_affecting_deviation="true")
+        bm_p = os.path.join(td, "ctrl_er_man_bad.json")
+        io.open(bm_p, "w", encoding="utf-8").write(json.dumps(bad_m))
+        bad_cp = subprocess.run([sys.executable, os.path.join(PKT, "analysis", "analyze_er3.py"),
+                                 "--runs", cr_p, "--manifest", bm_p,
+                                 "--keys", os.path.join(FIX, "KEYS.json"),
+                                 "--facts-root", FIX, "--out", os.path.join(td, "ctrl_er_bad.json")],
+                                capture_output=True, text=True)
+        check("CLI rejects non-boolean outcome_affecting_deviation fail-closed", bad_cp.returncode != 0)
     check("mock end-to-end traverses harness->parser->analysis", report["n_records"] == 40)
     check("synthetic traversal stamped + unadjudicated",
           report["synthetic_smoke"] is True and "no scientific result" in report["outcome"])
