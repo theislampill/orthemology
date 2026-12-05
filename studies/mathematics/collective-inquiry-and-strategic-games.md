@@ -1038,6 +1038,13 @@ Null actual capture does not admit ratio conditioning under μ alone, though a s
 
 These weaker-additivity concentration and access results do not extend the entropy or finite-mediator theorems of §§6.1–6.4 beyond their countably additive hypotheses. The source research assessment and its quantitative review retain distinct historical scopes; no new execution, primary inspection, general priority or kernel validation is claimed. Effective witness search and budget refusal remain separately treated in [Measure, computability and finite warrant](measure-computability-and-finite-warrant.md#51-the-effective-search-and-its-premises). [N250A-246] [N250A-247] [N250A-249]
 
+## Post-R-0002 Addendum: Repair-Resistant Transversals, Partial-Inventory Transport, and Deployment-Law Sensitivity
+
+1. **Repair-Resistant Transversals (`REPAIR_RESISTANT_TRANSVERSALS`):** Under finite monotone Horn repair closure, a system admits a **repair-resistant transversal criterion** characterizing which dependency cuts survive repair closures (classical closure/transversal ancestry explicit; safe repairs, exhaustive lawful scheduling, and persistent service remain explicit premises rather than consequences of a static certificate).
+2. **Partial-Inventory Source Transport:** Under partial inventory, restriction fibres retain full unused-key marginals, yielding an arbitrary-family finite LP, an unrestricted completion-flow lift, an exact one-unused-key capacity formula, and a future-law optimization discriminator (without conferring source authentication or posterior truth).
+3. **Silent Random-Time Sensing Boundary:** Silent exact random-time sensing supports hybrid expected-Nash service under all-profile noninterference, but **neither finite-grid probes nor immediate disclosure inherit this guarantee**.
+4. **Deployment-Law Sensitivity & Owner-Local Reduction:** In finite vector games, independent mixtures with identical marginals can have opposite restoration properties, and joint concavity of an independently mixed team payoff eliminates genuine payoff interactions ([n-person-noetic-field-games-and-topology.md](n-person-noetic-field-games-and-topology.md) §1). For finite-kernel owner-local complete-deviation reduction preserving mixed Nash equilibria, see [finite-kernel-calibration-and-institutional-handoffs.md](finite-kernel-calibration-and-institutional-handoffs.md) §4.
+
 ---
 
 ## Archival Provenance

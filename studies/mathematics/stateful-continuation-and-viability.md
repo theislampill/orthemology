@@ -1388,6 +1388,13 @@ The results identify a claim-specific gap between a coherent description and a p
 
 The full source attribution and edition-boundary apparatus for this chapter is maintained in [Physical Realisation and Continuation — Sources and Attribution](physical-realisation-sources.md).
 
+## Post-R-0002 Addendum: Held-Command Cones, Memory-Corner Divergence, and Hidden-Integrity Quotients
+
+1. **Exact Held-Command Protected Cones & Quiescent Stopping:** Supplied protected cones (including boundary starts) admit exact held-command realization with sharp certificate-specific hold bounds under exact observations and same-cone common-policy premises. In the strict-cone finite-precision positive-tolerance regime (incorporating rational arithmetic, certified sensing/command errors, timing jitter, and fixed-target uncertainty), **exact quiescent stopping is essential**; finite-precision tolerance does not eliminate the stopping requirement.
+2. **Memory-Corner Divergence & Physical Continuation-Loss Counterexample (Negative Finding):** Exact-continuation hold budgets **diverge near excluded cone corners**—this is an intrinsic structural obstruction, not merely an approximation artifact. Furthermore, an explicit physical counterexample **starts winning and loses robust exact-restoration continuation even while every true component strictly improves under an unchanged target**. Regular memory/clock and fixed-period discrete-memory extensions remain valid only away from excluded corners.
+3. **Hidden-Integrity Budget Quotient (`HIDDEN_INTEGRITY_BUDGET_QUOTIENT`):** Under a full cardinality-ball initial corruption family, the future-control quotient **retains the exact count of distinct initial faults even after repair** (whereas correlated initial-fault families can break this invariance, and free vs. paid repair games follow distinct recursions).
+4. **Cross-References:** For protected projection paths, TV-duality source-drift deadline windows, and open 4-probe injectivity, see [protected-acquisition-and-finite-value-control.md](protected-acquisition-and-finite-value-control.md); for stopping-safe empirical row calibration and finite-kernel sensitivity, see [finite-kernel-calibration-and-institutional-handoffs.md](finite-kernel-calibration-and-institutional-handoffs.md).
+
 ---
 
 ## Archival Provenance

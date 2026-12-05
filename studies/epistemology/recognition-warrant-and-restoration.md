@@ -1214,6 +1214,11 @@ The following references identify substantive predecessors by title and exact Gi
 
 The reports identify Tracy, Hart and Martens (2011), *Death and Science*, DOI 10.1371/journal.pone.0017349; Järnefelt, Canfield and Kelemen (2015), *Cognition* 140:72–88, DOI 10.1016/j.cognition.2015.02.005; and Dervic et al. (2004), *Religious Affiliation and Suicide Attempt*, DOI 10.1176/appi.ajp.161.12.2303. These bibliographic identifiers and reported access levels are inherited; their presence is not a new primary-reading claim.
 
+## Post-R-0002 Addendum: Occurrence Coarsening and Retained Attribution Competence
+
+1. **Occurrence Coarsening Criterion (`OCCURRENCE_COARSENING_RESULT`):** Reduced original-mode participation yields incidence-component closure and an exact conservative coarsening criterion for occurrence-sensitive semantic records. This operates as a representation guard under the inherited affirmative premises of this lineage, not as a countermodel to them.
+2. **Retained Attribution Competence & Quantitative Activation Barriers (`Q1`/`Q2`):** Grounded in Ibn al-Qayyim's *al-Manār* and Ibn Taymiyya's contextual interpretation account (see [transcendental-metaphysics-and-classical-sources.md](../foundations/transcendental-metaphysics-and-classical-sources.md)), retained attribution competence is distinct from compiler-certified collection membership. On the formal activation side, `Q1` establishes quantitative degree/coefficient/precision activation barriers beyond all-orders flatness, and `Q2` establishes per-realised-branch (not seed-averaged) bounded-error reset and action-cost obstructions (note: `Q3_LOGARITHMIC_DEGREE_CLASSIFICATION` remains challenged/unpromoted).
+
 ---
 
 ## Archival Provenance
