@@ -165,11 +165,20 @@ def verify_positive(certificate):
     return _json_equal(certificate, expected)
 
 
+def _reject_duplicate_keys(pairs):
+    obj = {}
+    for k, v in pairs:
+        if k in obj:
+            raise ValueError(f"duplicate JSON key: {k!r}")
+        obj[k] = v
+    return obj
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if len(argv) != 1 or argv[0] not in ('decide','certify','verify'):
         raise SystemExit('usage: certificate_checker.py decide|certify|verify < input.json')
-    data = json.load(sys.stdin)
+    data = json.load(sys.stdin, object_pairs_hook=_reject_duplicate_keys)
     if argv[0] == 'verify':
         result = {'accepted': verify_positive(data)}
     else:

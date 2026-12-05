@@ -1,0 +1,15 @@
+schema: orthemology-experiment-packet-status-v1
+packet_id: ER-3
+title: episode-reification incremental-value test v3 (manuscript 13.2; supersedes defective frozen ER-2)
+readiness_state: DETERMINISTICALLY_VALIDATED
+registration_state: PREREGISTRATION_READY
+required_pre_run_human_review: episode-schema fixture enrichment (V1-V6/metaorthemma) and A5 sample-size expansion (HIGH-11)
+readiness_evidence:
+  methods_gate: scripts/validate_experiment_methods.py (repaired analyzer CRIT-04/CRIT-05 + adversarial unit tests)
+  deterministic_validation: tests/test_smoke.py
+  no_run_exists: true
+required_remaining_gates:
+  - enrich treatment fixtures with genuine V1-V6/metaorthemma episode structures and expand A5 sample size beyond n=4 (min two-sided perm p=0.125) if E5 inference is retained (HIGH-11)
+  - owner authorization of execution (model/human auditor time, spend, run responsibility)
+  - external preregistration (owner/external act; required before any confirmatory run)
+licensed_now: nothing — no result, no adoption, no empirical claim

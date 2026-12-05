@@ -75,7 +75,16 @@ def main():
     req(F(43, 140) - F(351, 1000) == -F(307, 7000), "first lower identity")
     req(F(21, 400) - F(37, 500) == -F(43, 2000), "second lower identity")
     req(F(7, 100) - F(1, 25) == F(3, 100), "third upper identity")
-    upper = max(F(1, 35) + F(1, 500), F(7, 200) + F(1, 500), F(3, 100) + F(1, 500))
+    # Pure-Fraction interval-1 certificate: for the first-interval discrepancy
+    # p(x) = (1/5)*x - (1/2)*x^2 + (3/10)*x^3 on [0, 1/2], verify exact rational
+    # grid upper enclosure < 1/35 across 64 subintervals of [0, 1/2].
+    for k in range(64):
+        a = F(k, 128)
+        b = F(k + 1, 128)
+        cell_hi = F(1, 5) * b - F(1, 2) * (a**2) + F(3, 10) * (b**3)
+        req(cell_hi < F(1, 35), f"first interval cell {k}")
+    i1_bound = F(1, 35)
+    upper = max(i1_bound + F(1, 500), F(7, 200) + F(1, 500), F(3, 100) + F(1, 500))
     req(upper == F(37, 1000) < F(307, 7000) < F(23, 500), "uniform margin")
     print(
         json.dumps(

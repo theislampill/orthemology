@@ -12,8 +12,8 @@
 5. [Sovereignty, Practical Conformance, and Edition Scope](sovereignty-conformance-and-edition-scope.md) — Essential ownership, non-necessitating exercise, modal-union consequence, conclusion, and edition scope.
 
 ## Objective Normativity and Corrective Cognition
-5. [Objective Normativity and Proper Function](objective-normativity-and-proper-function.md) — Correction through time, limits of self-authorization, intelligibility, proper function, wise direction, and truth-calibrated revision.
-6. [Interventions, Intrinsic Reasons, and Rival Comparisons](interventions-intrinsic-reasons-and-rivals.md) — What interventions distinguish, intrinsic reasons, authority and disclosure, wise ends, and strongest inspected rivals.
+6. [Objective Normativity and Proper Function](objective-normativity-and-proper-function.md) — Correction through time, limits of self-authorization, intelligibility, proper function, wise direction, and truth-calibrated revision.
+7. [Interventions, Intrinsic Reasons, and Rival Comparisons](interventions-intrinsic-reasons-and-rivals.md) — What interventions distinguish, intrinsic reasons, authority and disclosure, wise ends, and strongest inspected rivals.
 
 ## Second-Pass Synthesis (Transcendental Metaphysics and Classical Sources)
 8. [Transcendental Metaphysics, Classical Philosophical Sources, and Later Foundations](transcendental-metaphysics-and-classical-sources.md) — Classical primary-source analyses (Avicenna, Iṣfahāniyya, Ibn Taymiyya), modal-grounding refinements, and later foundational arguments.

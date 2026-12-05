@@ -22,19 +22,19 @@ except ImportError as e:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FAILS = []
 
-# current v2 packet file contracts (R7): harness + hidden-key split + complete analysis
-FCSP2_REQUIRED = ["README.md", "STATUS.yaml", "PROTOCOL.md", "DESIGN.yaml", "ENDPOINTS.yaml",
+# current v3 packet file contracts (repaired CRIT-04/CRIT-05 analyzers + adversarial smoke tests)
+FCSP3_REQUIRED = ["README.md", "STATUS.yaml", "PROTOCOL.md", "DESIGN.yaml", "ENDPOINTS.yaml",
                   "DECISION-RULES.yaml", "RUN-MANIFEST.schema.json", "OUTPUT.schema.json",
                   "DEVIATION-LEDGER.md", "FREEZE-HASH.txt", "items/PUBLIC-ITEMS.json",
                   "items/KEYS.json", "baselines/BASELINE-ARM.md", "treatments/TREATMENT-ARM.md",
-                  "harness/run_fcsp.py", "analysis/analyze_fcsp2.py",
+                  "harness/run_fcsp.py", "analysis/analyze_fcsp3.py",
                   "simulation/design_sensitivity.py", "scripts" + "/" + "generate_items.py",
                   "tests" + "/" + "test_smoke.py"]
-ER2_REQUIRED = ["README.md", "STATUS.yaml", "PROTOCOL.md", "E1-E5-SPEC.yaml",
+ER3_REQUIRED = ["README.md", "STATUS.yaml", "PROTOCOL.md", "E1-E5-SPEC.yaml",
                 "BASELINE-TREATMENT-CONTRACT.md", "RUN-MANIFEST.schema.json",
                 "OUTPUT.schema.json", "SCORING-RUBRIC.md", "DECISION-RULES.yaml",
                 "DEVIATION-LEDGER.md", "FREEZE-HASH.txt", "fixtures/KEYS.json",
-                "harness/run_er.py", "analysis/analyze_er2.py",
+                "harness/run_er.py", "analysis/analyze_er3.py",
                 "scripts" + "/" + "generate_cases.py", "tests" + "/" + "test_smoke.py"]
 
 PREREG_ALLOW = ("not externally", "none is externally", "externally registered",
@@ -117,7 +117,7 @@ def main():
         check("%s index freeze hash matches the packet file" % pid,
               p.get("freeze_hash") == recorded)
 
-    for pid, required in (("FCSP-2", FCSP2_REQUIRED), ("ER-2", ER2_REQUIRED)):
+    for pid, required in (("FCSP-3", FCSP3_REQUIRED), ("ER-3", ER3_REQUIRED)):
         p = packets.get(pid)
         check("%s present in the index" % pid, p is not None)
         if not p:
@@ -133,7 +133,7 @@ def main():
         check("%s deviation ledger has no entries before a run" % pid,
               "No entries" in read(p["path"] + "DEVIATION-LEDGER.md"))
 
-    for pid in ("FCSP-1", "ER-1"):
+    for pid in ("FCSP-2", "ER-2", "FCSP-1", "ER-1"):
         p = packets.get(pid)
         check("%s present in the index" % pid, p is not None)
         if not p:
