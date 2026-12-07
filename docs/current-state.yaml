@@ -167,7 +167,7 @@ authored:
       formal_library: formal/README.md
       archive_provenance: docs/ARCHIVE-PROVENANCE.md
 derived:
-  source_tree_digest: a8ca88f425d00be81d80c736e61c06ca353f3e64283e8e1fb69fc83c8bae2e67
+  source_tree_digest: 5931adce6903baf92e2eced6a537c0e905ca7b57bdee2d7a533d1ab484311e26
   source_tree_digest_policy: docs/project-state-inputs.yaml
   tracked_files: 1170
   decision_ids:

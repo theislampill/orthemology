@@ -78,7 +78,7 @@ A recovered instruction can be genuine, accurately copied, and issued by an auth
 
 ## Honesty Notes
 
-- **No empirical experiment has validated the framework.** Public experiment packets in [experiments/experiment-status.yaml](experiments/experiment-status.yaml) (`FCSP-2`, `ER-2` `READY_TO_RUN`; terminology `Pilot-0 v2` `READY_FOR_HUMAN_MATCHING_REVIEW`) have **not been run**, none is externally registered, and no coined term is adopted. The recovered Restoration-Programme synthetic pilot (`T299`/`T300`) recorded a bounded negative result.
+- **No empirical experiment has validated the framework.** See the [canonical experiment registry](experiments/experiment-status.yaml) for current packets, readiness, and remaining gates; deterministic validation is not readiness to run. The public experiment packets have **not been run**, none is externally registered, and no coined term is adopted. The recovered Restoration-Programme synthetic pilot (`T299`/`T300`) recorded a bounded negative result.
 - **Coined vocabulary is candidate terminology**, gated on an unrun comparative benchmark; every document can be read with ordinary-language substitutes.
 - **Metaphysical/theological companions are firewalled** in [companion/](companion/README.md): philosophical conclusions are conditional on labelled premises, creed-internal material is explicitly Atharī-school-labelled, and no engineering evidence supports any metaphysical claim.
 - **Related-work claims carry per-claim verification statuses** in [docs/sourcing/CURRENT-SOURCING-LEDGER.md](docs/sourcing/CURRENT-SOURCING-LEDGER.md).
